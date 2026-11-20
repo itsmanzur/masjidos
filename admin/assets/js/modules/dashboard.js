@@ -215,6 +215,26 @@
 		'</section>';
 	}
 
+	function locationWarningBanner() {
+		var state = window.itmms.state || {};
+		var data = window.itmms.data || {};
+		var ob = state.onboarding || data.onboarding || null;
+		if ( ! ob || ob.location_confirmed !== false ) {
+			return '';
+		}
+		var city = ( state.settings && state.settings.city ) || 'Dhaka';
+		return '<div class="itmms-banner itmms-banner--warning" role="alert">' +
+			'<div class="itmms-banner__text">' +
+				'<strong>' + esc( __( 'Location not set.', 'masjidos' ) ) + '</strong> ' +
+				esc( sprintf( __( 'Prayer times are currently calculated for %s (default). Set your masjid location so the times are correct.', 'masjidos' ), city ) ) +
+			'</div>' +
+			'<div class="itmms-banner__actions">' +
+				'<button type="button" class="itmms-btn itmms-btn-primary itmms-btn-sm"' + navAttrs( 'settings', { settingsTab: 'profile' } ) + '>' + esc( __( 'Set Location', 'masjidos' ) ) + '</button>' +
+				'<button type="button" class="itmms-btn itmms-btn-sm" data-location-confirm>' + esc( __( 'Keep this location', 'masjidos' ) ) + '</button>' +
+			'</div>' +
+		'</div>';
+	}
+
 	function onboardingChecklistCard() {
 		var state = window.itmms.state || {};
 		var data = window.itmms.data || {};
@@ -350,6 +370,7 @@
 				'<div class="itmms-arabic">&#1576;&#1616;&#1587;&#1618;&#1605;&#1616; &#1575;&#1604;&#1604;&#1617;&#1614;&#1607;&#1616;</div>' +
 			'</div>' +
 
+			locationWarningBanner() +
 			onboardingChecklistCard() +
 
 			'<button type="button" class="itmms-ticker itmms-ticker--action"' + navAttrs( 'announcements' ) + '>' +
@@ -584,6 +605,30 @@
 				} ).catch( function () {
 					btn.disabled = false;
 					btn.textContent = __( 'Create Page (1-Click)', 'masjidos' );
+				} );
+			} );
+		} );
+
+		app.querySelectorAll( '[data-location-confirm]' ).forEach( function ( btn ) {
+			btn.addEventListener( 'click', function () {
+				var api = window.itmms.api;
+				if ( ! api ) {
+					return;
+				}
+				btn.disabled = true;
+				api( 'onboarding/confirm-location', { method: 'POST', body: '{}' } ).then( function ( res ) {
+					if ( res && res.onboarding ) {
+						window.itmms.state.onboarding = res.onboarding;
+						if ( window.itmms.data ) {
+							window.itmms.data.onboarding = res.onboarding;
+						}
+					}
+					if ( window.itmms.render ) {
+						window.itmms.render();
+					}
+				} ).catch( function ( error ) {
+					btn.disabled = false;
+					window.itmms.toast( ( error && error.message ) || __( 'Could not save. Please try again.', 'masjidos' ), 'error' );
 				} );
 			} );
 		} );

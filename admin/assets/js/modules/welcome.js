@@ -386,6 +386,7 @@
 			if ( tzEl && tzEl.value.trim() ) {
 				payload.timezone = tzEl.value.trim();
 			}
+			payload.location_confirmed = true;
 			if ( methodEl ) {
 				payload.calculation_method = methodEl.value;
 			}

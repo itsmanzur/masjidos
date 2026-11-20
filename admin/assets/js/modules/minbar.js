@@ -776,7 +776,7 @@
 		app.querySelectorAll( '[data-pick-media]' ).forEach( function ( btn ) {
 			btn.addEventListener( 'click', function () {
 				if ( ! window.wp || ! window.wp.media ) {
-					window.alert( __( 'Media library unavailable.', 'masjidos' ) );
+					window.itmms.toast( __( 'Media library unavailable.', 'masjidos' ), 'warning' );
 					return;
 				}
 				var target = app.querySelector( btn.getAttribute( 'data-target' ) );
@@ -878,7 +878,7 @@
 					switchTab( 'minbar', 'replace' );
 				} ).catch( function ( error ) {
 					button.disabled = false;
-					window.alert( error.message );
+					window.itmms.toast( error.message, 'error' );
 				} );
 			} );
 		} );
@@ -896,7 +896,7 @@
 		app.querySelectorAll( '[data-delete-khutbah]' ).forEach( function ( button ) {
 			button.addEventListener( 'click', function () {
 				var id = Number( button.getAttribute( 'data-delete-khutbah' ) );
-				if ( ! window.confirm( __( 'Delete this khutbah permanently?', 'masjidos' ) ) ) {
+				if ( ! window.itmms.confirmClick( button, __( 'Delete this khutbah permanently?', 'masjidos' ) ) ) {
 					return;
 				}
 				button.disabled = true;
@@ -911,7 +911,7 @@
 					switchTab( 'minbar', 'replace' );
 				} ).catch( function ( error ) {
 					button.disabled = false;
-					window.alert( error.message );
+					window.itmms.toast( error.message, 'error' );
 				} );
 			} );
 		} );
@@ -1023,7 +1023,7 @@
 					switchTab( 'minbar', 'replace' );
 				} ).catch( function ( error ) {
 					btn.disabled = false;
-					window.alert( error.message );
+					window.itmms.toast( error.message, 'error' );
 				} );
 			} );
 		} );
@@ -1039,7 +1039,7 @@
 		app.querySelectorAll( '[data-delete-plan]' ).forEach( function ( btn ) {
 			btn.addEventListener( 'click', function () {
 				var id = btn.getAttribute( 'data-delete-plan' );
-				if ( ! window.confirm( __( 'Delete this plan?', 'masjidos' ) ) ) {
+				if ( ! window.itmms.confirmClick( btn, __( 'Delete this plan?', 'masjidos' ) ) ) {
 					return;
 				}
 				api( 'minbar/plans/' + id, { method: 'DELETE' } ).then( function ( res ) {
@@ -1077,7 +1077,7 @@
 					render();
 					switchTab( 'minbar', 'replace' );
 				} ).catch( function ( error ) {
-					window.alert( error.message );
+					window.itmms.toast( error.message, 'error' );
 				} );
 			} );
 		} );
@@ -1216,7 +1216,7 @@
 		app.querySelectorAll( '[data-ai-assist]' ).forEach( function ( btn ) {
 			btn.addEventListener( 'click', function () {
 				if ( btn.disabled ) {
-					window.alert( __( 'AI Assistant is a MasjidOS Pro feature.', 'masjidos' ) );
+					window.itmms.toast( __( 'AI Assistant is a MasjidOS Pro feature.', 'masjidos' ), 'warning' );
 				}
 			} );
 		} );
@@ -1239,7 +1239,7 @@
 					render();
 					switchTab( 'minbar', 'replace' );
 				} ).catch( function ( error ) {
-					window.alert( error.message );
+					window.itmms.toast( error.message, 'error' );
 				} );
 			} );
 		}
@@ -1288,7 +1288,7 @@
 					switchTab( 'minbar', 'replace' );
 				} ).catch( function ( error ) {
 					btn.disabled = false;
-					window.alert( error.message );
+					window.itmms.toast( error.message, 'error' );
 				} );
 			} );
 		} );
@@ -1304,7 +1304,7 @@
 		app.querySelectorAll( '[data-delete-profile]' ).forEach( function ( btn ) {
 			btn.addEventListener( 'click', function () {
 				var id = Number( btn.getAttribute( 'data-delete-profile' ) );
-				if ( ! window.confirm( __( 'Delete this khatib profile?', 'masjidos' ) ) ) {
+				if ( ! window.itmms.confirmClick( btn, __( 'Delete this khatib profile?', 'masjidos' ) ) ) {
 					return;
 				}
 				api( 'minbar/profiles/' + id, { method: 'DELETE' } ).then( function () {
@@ -1334,7 +1334,7 @@
 					render();
 					switchTab( 'minbar', 'replace' );
 				} ).catch( function ( error ) {
-					window.alert( error.message );
+					window.itmms.toast( error.message, 'error' );
 				} );
 			} );
 		}
@@ -1388,7 +1388,7 @@
 					switchTab( 'minbar', 'replace' );
 				} ).catch( function ( error ) {
 					btn.disabled = false;
-					window.alert( error.message );
+					window.itmms.toast( error.message, 'error' );
 				} );
 			} );
 		} );
@@ -1404,7 +1404,7 @@
 		app.querySelectorAll( '[data-delete-schedule]' ).forEach( function ( btn ) {
 			btn.addEventListener( 'click', function () {
 				var id = Number( btn.getAttribute( 'data-delete-schedule' ) );
-				if ( ! window.confirm( __( 'Delete this schedule entry?', 'masjidos' ) ) ) {
+				if ( ! window.itmms.confirmClick( btn, __( 'Delete this schedule entry?', 'masjidos' ) ) ) {
 					return;
 				}
 				api( 'minbar/schedule/' + id, { method: 'DELETE' } ).then( function () {

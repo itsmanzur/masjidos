@@ -787,7 +787,7 @@
 		if ( clearYearBtn ) {
 			clearYearBtn.addEventListener( 'click', function () {
 				var year = workingYear();
-				if ( ! window.confirm( sprintf( __( 'Remove all imported days for %s?', 'masjidos' ), year ) ) ) {
+				if ( ! window.itmms.confirmClick( clearYearBtn, sprintf( __( 'Remove all imported days for %s?', 'masjidos' ), year ) ) ) {
 					return;
 				}
 				api( 'prayer-times/timetable?year=' + encodeURIComponent( year ), { method: 'DELETE' } ).then( function ( response ) {
@@ -807,7 +807,7 @@
 		var clearBtn = root.querySelector( '[data-timetable-clear]' );
 		if ( clearBtn ) {
 			clearBtn.addEventListener( 'click', function () {
-				if ( ! window.confirm( __( 'Remove all imported timetable days?', 'masjidos' ) ) ) {
+				if ( ! window.itmms.confirmClick( clearBtn, __( 'Remove all imported timetable days?', 'masjidos' ) ) ) {
 					return;
 				}
 				api( 'prayer-times/timetable', { method: 'DELETE' } ).then( function ( response ) {
@@ -977,7 +977,7 @@
 			gridContainer.querySelectorAll( '[data-action="revert-day"]' ).forEach( function ( btn ) {
 				btn.addEventListener( 'click', function () {
 					var date = btn.getAttribute( 'data-date' );
-					if ( ! window.confirm( sprintf( __( 'Revert prayer schedule for %s back to calculated engine?', 'masjidos' ), date ) ) ) {
+					if ( ! window.itmms.confirmClick( btn, sprintf( __( 'Revert prayer schedule for %s back to calculated engine?', 'masjidos' ), date ) ) ) {
 						return;
 					}
 					btn.disabled = true;

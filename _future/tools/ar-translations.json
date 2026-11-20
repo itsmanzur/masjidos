@@ -1751,5 +1751,13 @@
 	"Categories come from MasjidOS > Duas Library.": "التصنيفات تأتي من MasjidOS > مكتبة الأدعية.",
 	"Add duas in MasjidOS > Duas Library and click Publish": "أضف الأدعية في MasjidOS > مكتبة الأدعية ثم اضغط نشر",
 	"Assign a Dua Category, then add category=\"slug\" to show only that group": "عيّن تصنيفًا للدعاء ثم أضف category=\"slug\" لعرض تلك المجموعة فقط",
-	"Also available as the MasjidOS Custom Duas block and Elementor widget": "متاح أيضًا ككتلة أدعية MasjidOS المخصصة وكأداة Elementor"
+	"Also available as the MasjidOS Custom Duas block and Elementor widget": "متاح أيضًا ككتلة أدعية MasjidOS المخصصة وكأداة Elementor",
+	"Dismiss": "إغلاق",
+	"Click again to confirm": "انقر مرة أخرى للتأكيد",
+	"Unsaved changes": "تغييرات غير محفوظة",
+	"You have unsaved settings. Click again to leave without saving.": "لديك إعدادات غير محفوظة. انقر مرة أخرى للمغادرة دون حفظ.",
+	"Location not set.": "لم يتم تحديد الموقع.",
+	"Prayer times are currently calculated for %s (default). Set your masjid location so the times are correct.": "تُحسب أوقات الصلاة حاليًا لمدينة %s (افتراضي). حدّد موقع مسجدك لتكون الأوقات صحيحة.",
+	"Set Location": "تحديد الموقع",
+	"Keep this location": "الإبقاء على هذا الموقع"
 }

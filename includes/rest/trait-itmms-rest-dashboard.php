@@ -28,7 +28,10 @@ trait ITMMS_REST_Dashboard {
 		$timezone_name = (string) ( $settings['timezone'] ?? wp_timezone_string() );
 		$coords_ok     = abs( $latitude ) > 0.0001 || abs( $longitude ) > 0.0001;
 		$timezone_ok   = ! in_array( $timezone_name, [ '', 'UTC', '+00:00', '-00:00' ], true );
-		$location_done = $coords_ok && $timezone_ok;
+		// Untouched Dhaka defaults are not a real location until the admin confirms them.
+		$default_coords     = abs( $latitude - 23.8103 ) < 0.00005 && abs( $longitude - 90.4125 ) < 0.00005;
+		$location_confirmed = (int) get_option( 'itmms_location_confirmed', 0 ) === 1 || ! $default_coords;
+		$location_done      = $coords_ok && $timezone_ok && $location_confirmed;
 
 		// Step 2: Iqamah & Jumuah times configured.
 		$iqamah_done = (int) get_option( 'itmms_onboarding_iqamah_done', 0 ) === 1;
@@ -124,6 +127,7 @@ trait ITMMS_REST_Dashboard {
 			'total'             => $total,
 			'percent'           => $percent,
 			'dismissed'         => (int) get_option( 'itmms_onboarding_dismissed', 0 ) === 1,
+			'location_confirmed' => $location_confirmed,
 			'starter_page_id'   => $page_id,
 			'starter_page_url'  => $page_url,
 			'starter_page_edit' => $edit_url,
@@ -326,6 +330,19 @@ trait ITMMS_REST_Dashboard {
 	}
 
 	/**
+	 * Confirm the current location (e.g. keep the Dhaka defaults).
+	 */
+	public function confirm_location(): WP_REST_Response {
+		update_option( 'itmms_location_confirmed', 1, false );
+
+		return rest_ensure_response(
+			[
+				'onboarding' => self::get_onboarding_status(),
+			]
+		);
+	}
+
+	/**
 	 * Mark TV display as previewed from admin quick action.
 	 */
 	public function mark_tv_previewed(): WP_REST_Response {
@@ -355,6 +372,10 @@ trait ITMMS_REST_Dashboard {
 	 */
 	public function update_settings( WP_REST_Request $request ): WP_REST_Response {
 		$raw = $request->get_json_params() ?: [];
+		if ( ! empty( $raw['location_confirmed'] ) ) {
+			update_option( 'itmms_location_confirmed', 1, false );
+		}
+		unset( $raw['location_confirmed'] );
 		if ( isset( $raw['iqamah_rules'] ) || isset( $raw['iqamah_times'] ) || isset( $raw['jumuah'] ) ) {
 			update_option( 'itmms_onboarding_iqamah_done', 1, false );
 		}

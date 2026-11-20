@@ -75,6 +75,16 @@ final class ITMMS_REST {
 
 		register_rest_route(
 			self::NAMESPACE,
+			'/onboarding/confirm-location',
+			[
+				'methods'             => WP_REST_Server::CREATABLE,
+				'callback'            => [ $this, 'confirm_location' ],
+				'permission_callback' => [ $this, 'can_manage_settings' ],
+			]
+		);
+
+		register_rest_route(
+			self::NAMESPACE,
 			'/onboarding/tv-previewed',
 			[
 				'methods'             => WP_REST_Server::CREATABLE,

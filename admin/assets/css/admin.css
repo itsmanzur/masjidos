@@ -6360,3 +6360,83 @@ body.folded .itmms-wp-menu-toggle.is-open {
 		grid-template-columns: 1fr;
 	}
 }
+
+/* Toasts, inline confirm and location banner */
+.itmms-toasts {
+	position: fixed;
+	right: 20px;
+	bottom: 20px;
+	z-index: 100000;
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	max-width: min(380px, calc(100vw - 40px));
+}
+
+.itmms-toast {
+	display: flex;
+	align-items: flex-start;
+	gap: 10px;
+	padding: 11px 14px;
+	border-radius: var(--itmms-radius);
+	background: var(--itmms-sidebar);
+	color: #fff;
+	font-size: var(--itmms-text-md);
+	line-height: var(--itmms-leading-snug);
+	box-shadow: 0 8px 24px rgba(17, 25, 35, 0.22);
+	border-inline-start: 4px solid var(--itmms-accent);
+}
+
+.itmms-toast--success { border-inline-start-color: #12b76a; }
+.itmms-toast--error { border-inline-start-color: #f04438; }
+.itmms-toast--warning { border-inline-start-color: #f79009; }
+
+.itmms-toast span { flex: 1; }
+
+.itmms-toast__close {
+	background: none;
+	border: 0;
+	color: inherit;
+	font-size: 18px;
+	line-height: 1;
+	cursor: pointer;
+	opacity: 0.7;
+	padding: 0;
+}
+
+.itmms-toast__close:hover { opacity: 1; }
+
+.is-confirming,
+.itmms-btn.is-confirming,
+.itmms-link-btn.is-confirming {
+	background: #b42318 !important;
+	border-color: #b42318 !important;
+	color: #fff !important;
+}
+
+.itmms-banner {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	padding: 12px 16px;
+	margin-bottom: 16px;
+	border-radius: var(--itmms-radius);
+	border: 1px solid var(--itmms-border);
+	background: var(--itmms-surface);
+	font-size: var(--itmms-text-md);
+	line-height: var(--itmms-leading-snug);
+}
+
+.itmms-banner--warning {
+	background: #fffaeb;
+	border-color: #fedf89;
+	color: #7a2e0e;
+}
+
+.itmms-banner__actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}

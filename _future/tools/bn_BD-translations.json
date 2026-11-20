@@ -1878,5 +1878,13 @@
 	"Categories come from MasjidOS > Duas Library.": "ক্যাটাগরিগুলো MasjidOS > দোয়া লাইব্রেরি থেকে আসে।",
 	"Add duas in MasjidOS > Duas Library and click Publish": "MasjidOS > দোয়া লাইব্রেরিতে দোয়া যোগ করে প্রকাশ (Publish) করুন",
 	"Assign a Dua Category, then add category=\"slug\" to show only that group": "একটি দোয়া ক্যাটাগরি দিন, তারপর শুধু ওই গ্রুপ দেখাতে category=\"slug\" যোগ করুন",
-	"Also available as the MasjidOS Custom Duas block and Elementor widget": "MasjidOS কাস্টম দোয়া ব্লক ও Elementor উইজেট হিসেবেও পাওয়া যায়"
+	"Also available as the MasjidOS Custom Duas block and Elementor widget": "MasjidOS কাস্টম দোয়া ব্লক ও Elementor উইজেট হিসেবেও পাওয়া যায়",
+	"Dismiss": "বন্ধ করুন",
+	"Click again to confirm": "নিশ্চিত করতে আবার ক্লিক করুন",
+	"Unsaved changes": "অসংরক্ষিত পরিবর্তন",
+	"You have unsaved settings. Click again to leave without saving.": "আপনার সেটিংস সংরক্ষিত হয়নি। সংরক্ষণ না করে চলে যেতে আবার ক্লিক করুন।",
+	"Location not set.": "লোকেশন সেট করা হয়নি।",
+	"Prayer times are currently calculated for %s (default). Set your masjid location so the times are correct.": "নামাজের সময় এখন %s (ডিফল্ট) অনুযায়ী হিসাব হচ্ছে। সময় সঠিক হতে আপনার মসজিদের লোকেশন সেট করুন।",
+	"Set Location": "লোকেশন সেট করুন",
+	"Keep this location": "এই লোকেশনই রাখুন"
 }

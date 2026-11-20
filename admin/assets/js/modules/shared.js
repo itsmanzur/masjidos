@@ -177,6 +177,87 @@
 
 	window.itmms.downloadCsv = downloadCsv;
 
+	/**
+	 * Non-blocking toast message (replaces window.alert).
+	 *
+	 * @param {string} message Text to show.
+	 * @param {string} type    success | error | warning | info.
+	 */
+	function toast( message, type ) {
+		var text = String( message || '' );
+		if ( ! text ) {
+			return;
+		}
+		var host = document.getElementById( 'itmms-toasts' );
+		if ( ! host ) {
+			host = document.createElement( 'div' );
+			host.id = 'itmms-toasts';
+			host.className = 'itmms-toasts';
+			host.setAttribute( 'role', 'status' );
+			host.setAttribute( 'aria-live', 'polite' );
+			document.body.appendChild( host );
+		}
+		var kind = type || 'info';
+		var item = document.createElement( 'div' );
+		item.className = 'itmms-toast itmms-toast--' + kind;
+		if ( 'error' === kind ) {
+			item.setAttribute( 'role', 'alert' );
+		}
+		var label = document.createElement( 'span' );
+		label.textContent = text;
+		var close = document.createElement( 'button' );
+		close.type = 'button';
+		close.className = 'itmms-toast__close';
+		close.setAttribute( 'aria-label', __( 'Dismiss', 'masjidos' ) );
+		close.innerHTML = '&times;';
+		item.appendChild( label );
+		item.appendChild( close );
+		host.appendChild( item );
+
+		function remove() {
+			if ( item.parentNode ) {
+				item.parentNode.removeChild( item );
+			}
+		}
+		close.addEventListener( 'click', remove );
+		setTimeout( remove, 'error' === kind ? 8000 : 4500 );
+	}
+
+	/**
+	 * Inline two-step confirmation (replaces window.confirm).
+	 * First click arms the button, a second click within 4s confirms.
+	 *
+	 * @param {HTMLElement} button  The clicked button.
+	 * @param {string}      message Confirmation question.
+	 * @return {boolean} True when the action is confirmed.
+	 */
+	function confirmClick( button, message ) {
+		if ( ! button ) {
+			return true;
+		}
+		if ( button.getAttribute( 'data-itmms-armed' ) === '1' ) {
+			window.clearTimeout( Number( button.getAttribute( 'data-itmms-armed-timer' ) ) );
+			button.removeAttribute( 'data-itmms-armed' );
+			button.classList.remove( 'is-confirming' );
+			return true;
+		}
+		var original = button.innerHTML;
+		button.setAttribute( 'data-itmms-armed', '1' );
+		button.classList.add( 'is-confirming' );
+		button.textContent = __( 'Click again to confirm', 'masjidos' );
+		toast( message, 'warning' );
+		var timer = window.setTimeout( function () {
+			button.removeAttribute( 'data-itmms-armed' );
+			button.classList.remove( 'is-confirming' );
+			button.innerHTML = original;
+		}, 4000 );
+		button.setAttribute( 'data-itmms-armed-timer', String( timer ) );
+		return false;
+	}
+
+	window.itmms.toast = toast;
+	window.itmms.confirmClick = confirmClick;
+
 	function exitToWordPress( event ) {
 		if ( event ) {
 			event.preventDefault();
