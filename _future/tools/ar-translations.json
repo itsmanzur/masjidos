@@ -1759,5 +1759,12 @@
 	"Location not set.": "لم يتم تحديد الموقع.",
 	"Prayer times are currently calculated for %s (default). Set your masjid location so the times are correct.": "تُحسب أوقات الصلاة حاليًا لمدينة %s (افتراضي). حدّد موقع مسجدك لتكون الأوقات صحيحة.",
 	"Set Location": "تحديد الموقع",
-	"Keep this location": "الإبقاء على هذا الموقع"
+	"Keep this location": "الإبقاء على هذا الموقع",
+	"Between -90 and 90. North is positive.": "بين -90 و 90. الشمال موجب.",
+	"Between -180 and 180. East is positive.": "بين -180 و 180. الشرق موجب.",
+	"Enter a valid latitude (-90 to 90) and longitude (-180 to 180).": "أدخل خط عرض صحيحًا (من -90 إلى 90) وخط طول صحيحًا (من -180 إلى 180).",
+	"Checking today's times for these coordinates...": "جارٍ التحقق من أوقات اليوم لهذه الإحداثيات...",
+	"Today at these coordinates:": "اليوم عند هذه الإحداثيات:",
+	"Could not calculate times for these coordinates.": "تعذّر حساب الأوقات لهذه الإحداثيات.",
+	"Hanafi: Asr starts when an object's shadow is twice its length, so Asr is later. Standard (Shafi'i, Maliki, Hanbali): shadow equals its length.": "الحنفي: يبدأ العصر عندما يصير ظل الشيء ضعف طوله، لذا يكون العصر متأخرًا. القياسي (الشافعي والمالكي والحنبلي): عندما يساوي الظل الطول."
 }

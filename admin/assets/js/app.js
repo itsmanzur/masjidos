@@ -581,8 +581,75 @@
 			}
 			form.addEventListener( 'input', markDirty );
 			form.addEventListener( 'change', markDirty );
+
+			var coordTimer = 0;
+			var coordSeq = 0;
+			function coordsValid() {
+				var lat = form.elements.latitude ? form.elements.latitude.value.trim() : '';
+				var lng = form.elements.longitude ? form.elements.longitude.value.trim() : '';
+				var latNum = Number( lat );
+				var lngNum = Number( lng );
+				return '' !== lat && '' !== lng && isFinite( latNum ) && isFinite( lngNum ) && Math.abs( latNum ) <= 90 && Math.abs( lngNum ) <= 180;
+			}
+			function refreshCoordFeedback() {
+				var box = document.getElementById( 'itmms-coord-feedback' );
+				if ( ! box || ! form.elements.latitude || ! form.elements.longitude ) {
+					return;
+				}
+				var ok = coordsValid();
+				form.elements.latitude.setAttribute( 'aria-invalid', ok ? 'false' : 'true' );
+				form.elements.longitude.setAttribute( 'aria-invalid', ok ? 'false' : 'true' );
+				if ( ! ok ) {
+					box.className = 'itmms-field itmms-field-wide itmms-coord-feedback is-error';
+					box.textContent = __( 'Enter a valid latitude (-90 to 90) and longitude (-180 to 180).', 'masjidos' );
+					return;
+				}
+				var seq = ++coordSeq;
+				box.className = 'itmms-field itmms-field-wide itmms-coord-feedback';
+				box.textContent = __( 'Checking today\'s times for these coordinates...', 'masjidos' );
+				api( 'prayer-times/preview', {
+					method: 'POST',
+					body: JSON.stringify( {
+						latitude: form.elements.latitude.value.trim(),
+						longitude: form.elements.longitude.value.trim(),
+						timezone: form.elements.timezone ? form.elements.timezone.value.trim() : '',
+						calculation_method: form.elements.calculation_method ? form.elements.calculation_method.value : '',
+						asr_method: form.elements.asr_method ? form.elements.asr_method.value : ''
+					} )
+				} ).then( function ( res ) {
+					if ( seq !== coordSeq ) {
+						return;
+					}
+					var parts = ( res.prayers || [] ).map( function ( p ) {
+						return prayerNameLabel( p ) + ' ' + p.time;
+					} );
+					box.className = 'itmms-field itmms-field-wide itmms-coord-feedback is-ok';
+					box.textContent = __( 'Today at these coordinates:', 'masjidos' ) + ' ' + parts.join( ' \u00b7 ' );
+				} ).catch( function ( error ) {
+					if ( seq !== coordSeq ) {
+						return;
+					}
+					box.className = 'itmms-field itmms-field-wide itmms-coord-feedback is-error';
+					box.textContent = ( error && error.message ) || __( 'Could not calculate times for these coordinates.', 'masjidos' );
+				} );
+			}
+			function scheduleCoordFeedback( event ) {
+				var name = event && event.target && event.target.name;
+				if ( ! /^(latitude|longitude|timezone|calculation_method|asr_method)$/.test( name || '' ) ) {
+					return;
+				}
+				window.clearTimeout( coordTimer );
+				coordTimer = window.setTimeout( refreshCoordFeedback, 600 );
+			}
+			form.addEventListener( 'input', scheduleCoordFeedback );
+			form.addEventListener( 'change', scheduleCoordFeedback );
 			form.addEventListener( 'submit', function ( event ) {
 				event.preventDefault();
+				if ( ! coordsValid() ) {
+					refreshCoordFeedback();
+					window.itmms.toast( __( 'Enter a valid latitude (-90 to 90) and longitude (-180 to 180).', 'masjidos' ), 'error' );
+					return;
+				}
 				var payload = Object.assign( {}, state.settings );
 				new FormData( form ).forEach( function ( value, key ) {
 					payload[ key ] = value;

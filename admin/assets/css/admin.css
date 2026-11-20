@@ -6440,3 +6440,8 @@ body.folded .itmms-wp-menu-toggle.is-open {
 	flex-wrap: wrap;
 	gap: 8px;
 }
+
+.itmms-coord-feedback { font-size: var(--itmms-text-sm); color: var(--itmms-muted); min-height: 1.2em; }
+.itmms-coord-feedback.is-ok { color: var(--itmms-primary-dark); }
+.itmms-coord-feedback.is-error { color: #b42318; }
+.itmms-field input[aria-invalid="true"] { border-color: #f04438; }

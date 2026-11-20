@@ -44,8 +44,9 @@
 			field( __( 'Country', 'masjidos' ), 'country', s.country, 'text' ),
 			timezoneField( s.timezone ),
 			timezoneHelp(),
-			field( __( 'Latitude', 'masjidos' ), 'latitude', s.latitude, 'number', 'any' ),
-			field( __( 'Longitude', 'masjidos' ), 'longitude', s.longitude, 'number', 'any' ),
+			fieldWithHelp( __( 'Latitude', 'masjidos' ), 'latitude', s.latitude, 'number', 'any', __( 'Between -90 and 90. North is positive.', 'masjidos' ), '-90', '90' ),
+			fieldWithHelp( __( 'Longitude', 'masjidos' ), 'longitude', s.longitude, 'number', 'any', __( 'Between -180 and 180. East is positive.', 'masjidos' ), '-180', '180' ),
+			'<div class="itmms-field itmms-field-wide itmms-coord-feedback" id="itmms-coord-feedback" aria-live="polite"></div>',
 			'<div class="itmms-field itmms-field-wide itmms-field-geolocation" style="margin-top: 5px;">' +
 				'<button type="button" class="itmms-btn itmms-btn-ghost" id="itmms-detect-location" style="display: inline-flex; align-items: center; gap: 8px; justify-content: center; width: auto; font-weight: 700; height: 40px; padding: 0 16px;">' +
 					icon( 'settings' ) + ' ' + esc( __( 'Detect My Location', 'masjidos' ) ) +
@@ -77,6 +78,7 @@
 				[ 'hanafi', 'Hanafi' ],
 				[ 'standard', __( 'Standard', 'masjidos' ) ]
 			] ),
+			'<p class="itmms-field itmms-field-wide itmms-settings-note"><small>' + esc( __( 'Hanafi: Asr starts when an object\'s shadow is twice its length, so Asr is later. Standard (Shafi\'i, Maliki, Hanbali): shadow equals its length.', 'masjidos' ) ) + '</small></p>',
 			fieldWithHelp( __( 'Hijri Date Adjustment', 'masjidos' ), 'hijri_adjustment', s.hijri_adjustment || 0, 'number', '1', __( 'Days, -3 to +3. Use this if your local moon-sighting calendar is one day different.', 'masjidos' ), '-3', '3' ),
 			'<label class="itmms-check itmms-field-wide"><input type="checkbox" name="show_ishraq" ' + ( s.show_ishraq !== false ? 'checked' : '' ) + '> ' + esc( __( 'Show Ishraq (sunrise + minutes)', 'masjidos' ) ) + '</label>',
 			fieldWithHelp( __( 'Ishraq Minutes After Sunrise', 'masjidos' ), 'ishraq_minutes', s.ishraq_minutes || 15, 'number', '1', __( 'Common range is 15–20 minutes after sunrise.', 'masjidos' ), '5', '45' ),

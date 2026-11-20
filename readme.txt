@@ -3,7 +3,7 @@ Contributors: itsmanzur, readscope
 Tags: prayer times, mosque, islamic calendar, duas, quran
 Requires at least: 6.2
 Tested up to: 7.0
-Stable tag: 1.6.0
+Stable tag: 1.6.1
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -254,6 +254,15 @@ Public widgets display only what an administrator has explicitly configured: pra
 
 == Changelog ==
 
+= 1.6.1 =
+* **Fix:** Elementor "Ask the Imam" widget caused a fatal error in form mode.
+* **Fix:** PHP 7.4 parse error caused by PHP 8-only return types in the prayer REST routes.
+* **Location warning** — dashboard banner while the default Dhaka location is unconfirmed; the setup checklist now counts location only once confirmed.
+* **Friendlier admin messages** — toasts replace browser alert boxes, and delete buttons use a two-step inline confirmation.
+* **Unsaved changes warning** in Settings.
+* **Coordinate validation** with a live "today's times at these coordinates" preview, plus an Asr method (Hanafi vs Standard) explanation.
+* Bangla and Arabic translations for all new text.
+
 = 1.6.0 =
 * **Custom Duas everywhere** — new `[masjidos_custom_duas]` shortcode, **MasjidOS Custom Duas** Gutenberg block and Elementor widget show only the duas you add in MasjidOS > Duas Library, with category filtering.
 * **Setup checklist and Welcome wizard now follow the plugin language** (English, Bangla, Arabic).
@@ -307,6 +316,9 @@ Public widgets display only what an administrator has explicitly configured: pra
 * Features page with live shortcode previews and Docs with shortcode generators.
 
 == Upgrade Notice ==
+
+= 1.6.1 =
+Important fixes: Elementor Ask the Imam fatal error and PHP 7.4 compatibility. Adds location warning, safer delete confirmations and coordinate validation.
 
 = 1.6.0 =
 Adds Custom Duas shortcode, block and Elementor widget, plus full Arabic and Bangla translation coverage.

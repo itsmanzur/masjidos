@@ -1886,5 +1886,12 @@
 	"Location not set.": "লোকেশন সেট করা হয়নি।",
 	"Prayer times are currently calculated for %s (default). Set your masjid location so the times are correct.": "নামাজের সময় এখন %s (ডিফল্ট) অনুযায়ী হিসাব হচ্ছে। সময় সঠিক হতে আপনার মসজিদের লোকেশন সেট করুন।",
 	"Set Location": "লোকেশন সেট করুন",
-	"Keep this location": "এই লোকেশনই রাখুন"
+	"Keep this location": "এই লোকেশনই রাখুন",
+	"Between -90 and 90. North is positive.": "-৯০ থেকে ৯০ এর মধ্যে। উত্তর ধনাত্মক।",
+	"Between -180 and 180. East is positive.": "-১৮০ থেকে ১৮০ এর মধ্যে। পূর্ব ধনাত্মক।",
+	"Enter a valid latitude (-90 to 90) and longitude (-180 to 180).": "সঠিক ল্যাটিটিউড (-৯০ থেকে ৯০) ও লংগিটিউড (-১৮০ থেকে ১৮০) দিন।",
+	"Checking today's times for these coordinates...": "এই কোঅর্ডিনেটে আজকের সময় দেখা হচ্ছে...",
+	"Today at these coordinates:": "এই কোঅর্ডিনেটে আজকের সময়:",
+	"Could not calculate times for these coordinates.": "এই কোঅর্ডিনেটের জন্য সময় হিসাব করা যায়নি।",
+	"Hanafi: Asr starts when an object's shadow is twice its length, so Asr is later. Standard (Shafi'i, Maliki, Hanbali): shadow equals its length.": "হানাফি: কোনো বস্তুর ছায়া তার দৈর্ঘ্যের দ্বিগুণ হলে আসর শুরু হয়, তাই আসর দেরিতে হয়। স্ট্যান্ডার্ড (শাফিঈ, মালিকী, হাম্বলী): ছায়া দৈর্ঘ্যের সমান হলে।"
 }
