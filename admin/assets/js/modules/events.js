@@ -40,8 +40,29 @@
 					'</div>' +
 					'<div class="itmms-announcement-actions"><button class="itmms-btn itmms-btn-primary" type="submit">' + esc( editing ? __( 'Update Event', 'masjidos' ) : __( 'Create Event', 'masjidos' ) ) + '</button>' + ( editing ? '<button class="itmms-btn itmms-btn-ghost" type="button" data-cancel-event>' + esc( __( 'Cancel', 'masjidos' ) ) + '</button>' : '' ) + '<span id="itmms-event-status"></span></div>' +
 				'</form>' +
-				'<section class="itmms-announcement-list-panel"><div class="itmms-announcement-panel-head"><div><span>' + esc( __( 'Mosque calendar', 'masjidos' ) ) + '</span><h3>' + esc( __( 'Scheduled events', 'masjidos' ) ) + '</h3></div></div>' + eventListHtml() + '</section>' +
+				'<section class="itmms-announcement-list-panel">' +
+					'<div class="itmms-announcement-panel-head"><div><span>' + esc( __( 'Mosque calendar', 'masjidos' ) ) + '</span><h3>' + esc( __( 'Scheduled events', 'masjidos' ) ) + '</h3></div></div>' +
+					( state.events.length ? eventFilterBarHtml() : '' ) +
+					eventListHtml() +
+				'</section>' +
 			'</div>';
+	}
+
+	function eventFilterBarHtml() {
+		var filters = [
+			[ 'all', __( 'All', 'masjidos' ) ],
+			[ 'upcoming', __( 'Upcoming', 'masjidos' ) ],
+			[ 'ongoing', __( 'Ongoing', 'masjidos' ) ],
+			[ 'past', __( 'Past', 'masjidos' ) ]
+		];
+		return '<div class="itmms-list-toolbar" data-list-toolbar="events">' +
+			'<input type="search" class="itmms-list-search" data-list-search="events" placeholder="' + esc( __( 'Search events...', 'masjidos' ) ) + '" aria-label="' + esc( __( 'Search events...', 'masjidos' ) ) + '">' +
+			'<div class="itmms-list-pills" role="group">' +
+				filters.map( function ( f, idx ) {
+					return '<button type="button" class="itmms-list-pill' + ( idx === 0 ? ' is-active' : '' ) + '" data-list-filter="events" data-filter-value="' + esc( f[0] ) + '">' + esc( f[1] ) + '</button>';
+				} ).join( '' ) +
+			'</div>' +
+		'</div>';
 	}
 
 	function eventListHtml() {
@@ -50,8 +71,9 @@
 			return '<div class="itmms-announcement-empty">' + esc( __( 'No events registered yet. Create the first one using the editor.', 'masjidos' ) ) + '</div>';
 		}
 
-		return '<div class="itmms-announcement-list">' + state.events.map( function ( event ) {
-			return '<article class="itmms-announcement-row itmms-announcement-row--general">' +
+		return '<div class="itmms-announcement-list" data-list-container="events">' + state.events.map( function ( event ) {
+			var haystack = ( ( event.title || '' ) + ' ' + ( event.description || '' ) + ' ' + ( event.location || '' ) ).toLowerCase();
+			return '<article class="itmms-announcement-row itmms-announcement-row--general" data-list-item data-item-status="' + esc( event.status || 'upcoming' ) + '" data-item-text="' + esc( haystack ) + '">' +
 				'<div class="itmms-announcement-row-top"><span class="itmms-announcement-type">' + esc( event.location || __( 'No Location', 'masjidos' ) ) + '</span><span class="itmms-announcement-status is-' + esc( event.status ) + '">' + esc( eventStatusLabel( event.status ) ) + '</span></div>' +
 				'<h4>' + esc( event.title ) + '</h4>' + ( event.description ? '<p>' + esc( event.description ) + '</p>' : '' ) +
 				'<div class="itmms-announcement-meta"><span>' + esc( sprintf( __( 'Starts %s', 'masjidos' ), formatEventDate( event.start_time ) ) ) + '</span>' + ( event.end_time ? '<span>' + esc( sprintf( __( 'Ends %s', 'masjidos' ), formatEventDate( event.end_time ) ) ) + '</span>' : '<span>' + esc( __( 'No end time', 'masjidos' ) ) + '</span>' ) + '</div>' +

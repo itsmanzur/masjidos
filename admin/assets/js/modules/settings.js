@@ -40,6 +40,7 @@
 			] ),
 			'<p class="itmms-field itmms-field-wide itmms-settings-note"><small>' + esc( __( 'Changes the MasjidOS interface language for menus and labels. Titles and content you type stay in the language you entered.', 'masjidos' ) ) + '</small></p>',
 			field( __( 'Masjid Name', 'masjidos' ), 'masjid_name', s.masjid_name, 'text' ),
+			brandColorField( s.brand_color || '#176654' ),
 			field( __( 'City', 'masjidos' ), 'city', s.city, 'text' ),
 			field( __( 'Country', 'masjidos' ), 'country', s.country, 'text' ),
 			timezoneField( s.timezone ),
@@ -243,6 +244,33 @@
 		return '<label class="itmms-field itmms-field-wide"><span>' + esc( label ) + '</span><textarea name="' + esc( name ) + '" placeholder="' + esc( placeholder || '' ) + '">' + esc( value ) + '</textarea></label>';
 	}
 
+	function brandColorField( value ) {
+		var current = /^#[0-9a-f]{6}$/i.test( value || '' ) ? value.toLowerCase() : '#176654';
+		var presets = [
+			[ '#176654', __( 'Emerald', 'masjidos' ) ],
+			[ '#1e3a5f', __( 'Royal Navy', 'masjidos' ) ],
+			[ '#1d4ed8', __( 'Sapphire', 'masjidos' ) ],
+			[ '#7c2d12', __( 'Burgundy', 'masjidos' ) ],
+			[ '#365314', __( 'Olive', 'masjidos' ) ],
+			[ '#334155', __( 'Slate', 'masjidos' ) ]
+		];
+
+		return '<div class="itmms-field itmms-field-wide itmms-brand-color-field">' +
+			'<span>' + esc( __( 'Website Widget Brand Color', 'masjidos' ) ) + '</span>' +
+			'<div class="itmms-brand-color-row">' +
+				'<input type="color" name="brand_color" id="itmms-brand-color-input" value="' + esc( current ) + '" aria-label="' + esc( __( 'Website Widget Brand Color', 'masjidos' ) ) + '">' +
+				'<code class="itmms-brand-color-hex" id="itmms-brand-color-hex">' + esc( current ) + '</code>' +
+				'<div class="itmms-brand-swatches">' +
+					presets.map( function ( p ) {
+						var active = current === p[0] ? ' is-active' : '';
+						return '<button type="button" class="itmms-brand-swatch' + active + '" data-brand-preset="' + esc( p[0] ) + '" title="' + esc( p[1] ) + '" style="background:' + esc( p[0] ) + ';" aria-label="' + esc( p[1] ) + '"></button>';
+					} ).join( '' ) +
+				'</div>' +
+			'</div>' +
+			'<small>' + esc( __( 'Syncs the primary color of Prayer Times, Jumuah, Notices, Events, Calendar, and Q&A widgets with your website theme.', 'masjidos' ) ) + '</small>' +
+		'</div>';
+	}
+
 	function mediaField( label, name, value ) {
 		return '<div class="itmms-field itmms-media-field">' +
 			'<span>' + esc( label ) + '</span>' +
@@ -422,18 +450,20 @@
 	}
 
 	function tvDisplayHelpUrl( url ) {
-		return '<div class="itmms-coordinate-help itmms-field-wide" style="margin-top: 15px;">' +
+		var qr = window.itmms && typeof window.itmms.qrSvg === 'function' ? window.itmms.qrSvg( url, 112 ) : '';
+		return '<div class="itmms-coordinate-help itmms-field-wide itmms-tv-link-card" style="margin-top: 15px;">' +
 			'<div class="itmms-coordinate-help-icon">' + icon( 'external' ) + '</div>' +
-			'<div>' +
+			'<div style="flex: 1; min-width: 0;">' +
 				'<h3>' + esc( __( 'Mosque TV Display Link', 'masjidos' ) ) + '</h3>' +
 				'<p style="margin-bottom: 12px; font-size: 13px; color: var(--itmms-public-muted);">' + esc( __( 'Open this URL on your mosque TV, monitor, or display screen to show a beautiful fullscreen board with real-time clock, prayer table, countdown, and announcements.', 'masjidos' ) ) + '</p>' +
-				'<div style="display: flex; gap: 10px; align-items: center;">' +
-					'<input type="text" readonly value="' + esc( url ) + '" style="flex: 1; font-family: monospace; font-size: 13px; background: #fff; padding: 10px; border: 1px solid #ddd; border-radius: 4px;" onclick="this.select();">' +
+				'<div style="display: flex; gap: 10px; align-items: center; flex-wrap: wrap;">' +
+					'<input type="text" readonly value="' + esc( url ) + '" style="flex: 1; min-width: 220px; font-family: monospace; font-size: 13px; background: #fff; padding: 10px; border: 1px solid #ddd; border-radius: 4px;" onclick="this.select();">' +
 					'<button type="button" class="itmms-btn itmms-btn-ghost" data-copy-tv-url data-url="' + esc( url ) + '" style="height: 40px; font-weight: 700;">' + esc( __( 'Copy Link', 'masjidos' ) ) + '</button>' +
 					'<a href="' + esc( url ) + '" target="_blank" class="itmms-btn itmms-btn-primary" style="display: inline-flex; align-items: center; justify-content: center; height: 40px; padding: 0 16px; font-weight: 700; text-decoration: none; border-radius: 4px;">' + esc( __( 'Open Display', 'masjidos' ) ) + '</a>' +
 				'</div>' +
 				'<p style="margin-top: 10px; font-size: 12px; color: #667085;"><strong>' + esc( __( 'Tip:', 'masjidos' ) ) + '</strong> ' + esc( __( 'Override layout, theme, language, and font size in the URL, for example: ', 'masjidos' ) ) + '<code>' + esc( url ) + '?layout=focus&theme=green&lang=bn&font_size=large</code>. ' + esc( __( 'Quiet mode: ', 'masjidos' ) ) + '<code>?quiet=0</code> ' + esc( __( 'or', 'masjidos' ) ) + ' <code>?quiet=1</code></p>' +
 			'</div>' +
+			( qr ? '<div class="itmms-tv-qr-box">' + qr + '<span>' + esc( __( 'Scan on TV / Tablet', 'masjidos' ) ) + '</span></div>' : '' ) +
 		'</div>';
 	}
 

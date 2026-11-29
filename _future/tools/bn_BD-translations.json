@@ -1893,5 +1893,16 @@
 	"Checking today's times for these coordinates...": "এই কোঅর্ডিনেটে আজকের সময় দেখা হচ্ছে...",
 	"Today at these coordinates:": "এই কোঅর্ডিনেটে আজকের সময়:",
 	"Could not calculate times for these coordinates.": "এই কোঅর্ডিনেটের জন্য সময় হিসাব করা যায়নি।",
-	"Hanafi: Asr starts when an object's shadow is twice its length, so Asr is later. Standard (Shafi'i, Maliki, Hanbali): shadow equals its length.": "হানাফি: কোনো বস্তুর ছায়া তার দৈর্ঘ্যের দ্বিগুণ হলে আসর শুরু হয়, তাই আসর দেরিতে হয়। স্ট্যান্ডার্ড (শাফিঈ, মালিকী, হাম্বলী): ছায়া দৈর্ঘ্যের সমান হলে।"
+	"Hanafi: Asr starts when an object's shadow is twice its length, so Asr is later. Standard (Shafi'i, Maliki, Hanbali): shadow equals its length.": "হানাফি: কোনো বস্তুর ছায়া তার দৈর্ঘ্যের দ্বিগুণ হলে আসর শুরু হয়, তাই আসর দেরিতে হয়। স্ট্যান্ডার্ড (শাফিঈ, মালিকী, হাম্বলী): ছায়া দৈর্ঘ্যের সমান হলে।",
+	"Website Widget Brand Color": "ওয়েবসাইট উইজেট ব্র্যান্ড রঙ",
+	"Syncs the primary color of Prayer Times, Jumuah, Notices, Events, Calendar, and Q&A widgets with your website theme.": "নামাজের সময়, জুমা, নোটিশ, ইভেন্ট, ক্যালেন্ডার ও প্রশ্নোত্তর উইজেটের মূল রঙ আপনার ওয়েবসাইট থিমের সাথে মিলিয়ে দেয়।",
+	"Emerald": "এমেরাল্ড",
+	"Royal Navy": "রয়্যাল নেভি",
+	"Sapphire": "স্যাফায়ার",
+	"Burgundy": "বারগান্ডি",
+	"Olive": "অলিভ",
+	"Slate": "স্লেট",
+	"Scan on TV / Tablet": "টিভি / ট্যাবলেটে স্ক্যান করুন",
+	"Search notices...": "নোটিশ খুঁজুন...",
+	"Search events...": "ইভেন্ট খুঁজুন..."
 }

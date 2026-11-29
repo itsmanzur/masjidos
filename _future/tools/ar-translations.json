@@ -1766,5 +1766,16 @@
 	"Checking today's times for these coordinates...": "جارٍ التحقق من أوقات اليوم لهذه الإحداثيات...",
 	"Today at these coordinates:": "اليوم عند هذه الإحداثيات:",
 	"Could not calculate times for these coordinates.": "تعذّر حساب الأوقات لهذه الإحداثيات.",
-	"Hanafi: Asr starts when an object's shadow is twice its length, so Asr is later. Standard (Shafi'i, Maliki, Hanbali): shadow equals its length.": "الحنفي: يبدأ العصر عندما يصير ظل الشيء ضعف طوله، لذا يكون العصر متأخرًا. القياسي (الشافعي والمالكي والحنبلي): عندما يساوي الظل الطول."
+	"Hanafi: Asr starts when an object's shadow is twice its length, so Asr is later. Standard (Shafi'i, Maliki, Hanbali): shadow equals its length.": "الحنفي: يبدأ العصر عندما يصير ظل الشيء ضعف طوله، لذا يكون العصر متأخرًا. القياسي (الشافعي والمالكي والحنبلي): عندما يساوي الظل الطول.",
+	"Website Widget Brand Color": "لون العلامة التجارية للودجات",
+	"Syncs the primary color of Prayer Times, Jumuah, Notices, Events, Calendar, and Q&A widgets with your website theme.": "يزامن اللون الأساسي لودجات مواقيت الصلاة والجمعة والإعلانات والفعاليات والتقويم والأسئلة مع قالب موقعك.",
+	"Emerald": "زمردي",
+	"Royal Navy": "أزرق ملكي",
+	"Sapphire": "ياقوتي",
+	"Burgundy": "عنابي",
+	"Olive": "زيتوني",
+	"Slate": "رمادي داكن",
+	"Scan on TV / Tablet": "امسح عبر التلفاز / الجهاز اللوحي",
+	"Search notices...": "ابحث في الإعلانات...",
+	"Search events...": "ابحث في الفعاليات..."
 }

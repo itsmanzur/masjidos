@@ -43,8 +43,30 @@
 					'<label class="itmms-check itmms-announcement-publish"><input type="checkbox" name="is_active"' + ( ! editing || editing.is_active ? ' checked' : '' ) + '><span>' + esc( __( 'Published', 'masjidos' ) ) + '</span><small>' + esc( __( 'Uncheck to keep this notice private.', 'masjidos' ) ) + '</small></label>' +
 					'<div class="itmms-announcement-actions"><button class="itmms-btn itmms-btn-primary" type="submit">' + esc( editing ? __( 'Update Notice', 'masjidos' ) : __( 'Publish Notice', 'masjidos' ) ) + '</button>' + ( editing ? '<button class="itmms-btn itmms-btn-ghost" type="button" data-cancel-announcement>' + esc( __( 'Cancel', 'masjidos' ) ) + '</button>' : '' ) + '<span id="itmms-announcement-status"></span></div>' +
 				'</form>' +
-				'<section class="itmms-announcement-list-panel"><div class="itmms-announcement-panel-head"><div><span>' + esc( __( 'Notice library', 'masjidos' ) ) + '</span><h3>' + esc( __( 'Recent announcements', 'masjidos' ) ) + '</h3></div></div>' + announcementListHtml() + '</section>' +
+				'<section class="itmms-announcement-list-panel">' +
+					'<div class="itmms-announcement-panel-head"><div><span>' + esc( __( 'Notice library', 'masjidos' ) ) + '</span><h3>' + esc( __( 'Recent announcements', 'masjidos' ) ) + '</h3></div></div>' +
+					( state.announcements.length ? announcementFilterBarHtml() : '' ) +
+					announcementListHtml() +
+				'</section>' +
 			'</div>';
+	}
+
+	function announcementFilterBarHtml() {
+		var filters = [
+			[ 'all', __( 'All', 'masjidos' ) ],
+			[ 'active', __( 'Active', 'masjidos' ) ],
+			[ 'scheduled', __( 'Scheduled', 'masjidos' ) ],
+			[ 'expired', __( 'Expired', 'masjidos' ) ],
+			[ 'draft', __( 'Draft', 'masjidos' ) ]
+		];
+		return '<div class="itmms-list-toolbar" data-list-toolbar="announcements">' +
+			'<input type="search" class="itmms-list-search" data-list-search="announcements" placeholder="' + esc( __( 'Search notices...', 'masjidos' ) ) + '" aria-label="' + esc( __( 'Search notices...', 'masjidos' ) ) + '">' +
+			'<div class="itmms-list-pills" role="group">' +
+				filters.map( function ( f, idx ) {
+					return '<button type="button" class="itmms-list-pill' + ( idx === 0 ? ' is-active' : '' ) + '" data-list-filter="announcements" data-filter-value="' + esc( f[0] ) + '">' + esc( f[1] ) + '</button>';
+				} ).join( '' ) +
+			'</div>' +
+		'</div>';
 	}
 
 	function announcementListHtml() {
@@ -53,8 +75,9 @@
 			return '<div class="itmms-announcement-empty">' + esc( __( 'No notices yet. Publish the first update from the editor.', 'masjidos' ) ) + '</div>';
 		}
 
-		return '<div class="itmms-announcement-list">' + state.announcements.map( function ( notice ) {
-			return '<article class="itmms-announcement-row itmms-announcement-row--' + esc( notice.announcement_type ) + '">' +
+		return '<div class="itmms-announcement-list" data-list-container="announcements">' + state.announcements.map( function ( notice ) {
+			var haystack = ( ( notice.title || '' ) + ' ' + ( notice.content || '' ) ).toLowerCase();
+			return '<article class="itmms-announcement-row itmms-announcement-row--' + esc( notice.announcement_type ) + '" data-list-item data-item-status="' + esc( notice.status || 'active' ) + '" data-item-text="' + esc( haystack ) + '">' +
 				'<div class="itmms-announcement-row-top"><span class="itmms-announcement-type">' + esc( announcementTypeLabel( notice.announcement_type ) ) + '</span><span class="itmms-announcement-status is-' + esc( notice.status ) + '">' + esc( announcementStatusLabel( notice.status ) ) + '</span></div>' +
 				'<h4>' + esc( notice.title ) + '</h4>' + ( notice.content ? '<p>' + esc( notice.content ) + '</p>' : '' ) +
 				'<div class="itmms-announcement-meta"><span>' + esc( sprintf( __( 'Starts %s', 'masjidos' ), formatAnnouncementDate( notice.start_date ) ) ) + '</span>' + ( notice.end_date ? '<span>' + esc( sprintf( __( 'Ends %s', 'masjidos' ), formatAnnouncementDate( notice.end_date ) ) ) + '</span>' : '<span>' + esc( __( 'No expiry', 'masjidos' ) ) + '</span>' ) + '<span>' + esc( sprintf( __( 'Priority %s', 'masjidos' ), notice.priority ) ) + '</span></div>' +

@@ -625,6 +625,8 @@ trait ITMMS_Public_Helpers {
 			ITMMS_VERSION
 		);
 
+		$this->maybe_enqueue_brand_color_css();
+
 		wp_enqueue_script(
 			'itmms-public',
 			ITMMS_PLUGIN_URL . 'public/assets/js/public.js',
@@ -632,6 +634,72 @@ trait ITMMS_Public_Helpers {
 			ITMMS_VERSION,
 			true
 		);
+	}
+
+	/**
+	 * Override widget CSS color tokens when a custom brand color is configured.
+	 */
+	private function maybe_enqueue_brand_color_css(): void {
+		static $done = false;
+		if ( $done ) {
+			return;
+		}
+		$done = true;
+
+		$settings = ITMMS_Settings::get_all();
+		$hex      = sanitize_hex_color( (string) ( $settings['brand_color'] ?? '#176654' ) );
+		if ( ! $hex || '#176654' === strtolower( $hex ) ) {
+			return;
+		}
+
+		$dark = $this->darken_hex( $hex, 0.22 );
+		$deep = $this->darken_hex( $hex, 0.36 );
+
+		$selectors = implode(
+			',',
+			[
+				'.itmms-public-qa',
+				'.itmms-public-card',
+				'.itmms-public-monthly',
+				'.itmms-public-jumuah',
+				'.itmms-public-notices',
+				'.itmms-public-events',
+				'.itmms-public-calendar',
+				'.itmms-public-archive',
+				'.itmms-public-edu',
+				'.itmms-duas-azkar',
+				'.itmms-public-minbar',
+			]
+		);
+
+		$css = sprintf(
+			'%1$s{--itmms-public-primary:%2$s;--itmms-public-primary-dark:%3$s;--itmms-public-primary-deep:%4$s;--itmms-qa-primary:%2$s;--itmms-qa-primary-dark:%3$s;--itmms-notice-primary:%2$s;--itmms-events-primary:%2$s;--itmms-events-primary-dark:%3$s;--itmms-events-primary-deep:%4$s;--itmms-cal-primary:%2$s;--itmms-cal-primary-dark:%3$s;--itmms-cal-primary-deep:%4$s;--itmms-archive-primary:%2$s;--itmms-archive-primary-dark:%3$s;--itmms-archive-primary-deep:%4$s;--itmms-edu-primary:%2$s;--itmms-edu-primary-dark:%3$s;--itmms-edu-primary-deep:%4$s;--itmms-primary:%2$s;--itmms-primary-dark:%3$s;--itmms-minbar-primary:%2$s;--itmms-minbar-primary-dark:%3$s;--itmms-minbar-primary-deep:%4$s;}',
+			$selectors,
+			$hex,
+			$dark,
+			$deep
+		);
+
+		wp_add_inline_style( 'itmms-public', $css );
+	}
+
+	/**
+	 * Darken a 6-digit hex color by a fraction (0..1).
+	 */
+	private function darken_hex( string $hex, float $factor ): string {
+		$raw = ltrim( $hex, '#' );
+		if ( 3 === strlen( $raw ) ) {
+			$raw = $raw[0] . $raw[0] . $raw[1] . $raw[1] . $raw[2] . $raw[2];
+		}
+		if ( 6 !== strlen( $raw ) ) {
+			return $hex;
+		}
+		$scale = max( 0.0, min( 1.0, 1.0 - $factor ) );
+		$r     = (int) round( hexdec( substr( $raw, 0, 2 ) ) * $scale );
+		$g     = (int) round( hexdec( substr( $raw, 2, 2 ) ) * $scale );
+		$b     = (int) round( hexdec( substr( $raw, 4, 2 ) ) * $scale );
+
+		return sprintf( '#%02x%02x%02x', $r, $g, $b );
 	}
 
 	/**

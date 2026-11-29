@@ -6445,3 +6445,110 @@ body.folded .itmms-wp-menu-toggle.is-open {
 .itmms-coord-feedback.is-ok { color: var(--itmms-primary-dark); }
 .itmms-coord-feedback.is-error { color: #b42318; }
 .itmms-field input[aria-invalid="true"] { border-color: #f04438; }
+
+.itmms-brand-color-row {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 10px;
+	margin-top: 6px;
+}
+.itmms-brand-color-row input[type="color"] {
+	width: 44px;
+	height: 36px;
+	padding: 2px;
+	border: 1px solid #d0d5dd;
+	border-radius: 8px;
+	background: #fff;
+	cursor: pointer;
+}
+.itmms-brand-color-hex {
+	font-size: 12px;
+	padding: 4px 8px;
+	background: #f2f4f7;
+	border-radius: 6px;
+	color: #344054;
+}
+.itmms-brand-swatches {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	flex-wrap: wrap;
+}
+.itmms-brand-swatch {
+	width: 26px;
+	height: 26px;
+	border-radius: 50%;
+	border: 2px solid #fff;
+	box-shadow: 0 0 0 1px rgba(16, 24, 40, 0.16);
+	cursor: pointer;
+	padding: 0;
+	transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+.itmms-brand-swatch:hover {
+	transform: scale(1.08);
+}
+.itmms-brand-swatch.is-active {
+	box-shadow: 0 0 0 2px #111827;
+	transform: scale(1.08);
+}
+
+.itmms-tv-link-card {
+	display: flex;
+	align-items: flex-start;
+	gap: 16px;
+	flex-wrap: wrap;
+}
+.itmms-tv-qr-box {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 6px;
+	padding: 10px;
+	background: #fff;
+	border: 1px solid #e4e7ec;
+	border-radius: 10px;
+	flex-shrink: 0;
+}
+.itmms-tv-qr-box span {
+	font-size: 11px;
+	font-weight: 700;
+	color: #475467;
+}
+
+.itmms-list-toolbar {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 10px;
+	margin: 10px 0 14px;
+}
+.itmms-list-search {
+	flex: 1;
+	min-width: 180px;
+	padding: 8px 12px;
+	border: 1px solid #d0d5dd;
+	border-radius: 8px;
+	font-size: 13px;
+	background: #fff;
+}
+.itmms-list-pills {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+}
+.itmms-list-pill {
+	padding: 6px 12px;
+	border: 1px solid #d0d5dd;
+	border-radius: 99px;
+	background: #fff;
+	color: #344054;
+	font-size: 12px;
+	font-weight: 600;
+	cursor: pointer;
+}
+.itmms-list-pill.is-active {
+	background: var(--itmms-primary, #176654);
+	border-color: var(--itmms-primary, #176654);
+	color: #fff;
+}

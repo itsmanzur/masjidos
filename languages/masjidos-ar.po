@@ -36,7 +36,7 @@ msgid "%1$d views, %2$d helpful"
 msgstr "%1$d مشاهدة، %2$d مفيد"
 
 #. translators: 1: completed steps, 2: total steps, 3: percent
-#: admin/class-itmms-admin.php:509
+#: admin/class-itmms-admin.php:517
 msgid "%1$d/%2$d (%3$d%%)"
 msgstr "%1$d/%2$d (%3$d%%)"
 
@@ -108,7 +108,7 @@ msgstr "بقي %s يومًا"
 msgid "%s events"
 msgstr "%s فعاليات"
 
-#: admin/assets/js/modules/settings.js:355
+#: admin/assets/js/modules/settings.js:383
 msgid "%s Iqamah"
 msgstr "إقامة %s"
 
@@ -116,7 +116,7 @@ msgstr "إقامة %s"
 msgid "%s Iqamah (minutes after Azan)"
 msgstr "إقامة %s (بالدقائق بعد الأذان)"
 
-#: admin/assets/js/modules/settings.js:351
+#: admin/assets/js/modules/settings.js:379
 msgid "%s offset"
 msgstr "إزاحة %s"
 
@@ -152,7 +152,7 @@ msgstr "١. الهوية"
 msgid "1. Starter Prayer Times Page"
 msgstr "١. صفحة مواقيت الصلاة الأولية"
 
-#: admin/assets/js/modules/settings.js:140
+#: admin/assets/js/modules/settings.js:141
 msgid "12-hour (2:30:05 PM)"
 msgstr "12 ساعة (2:30:05 م)"
 
@@ -164,7 +164,7 @@ msgstr "٢. الموقع"
 msgid "2. Mosque TV Display"
 msgstr "٢. شاشة عرض المسجد"
 
-#: admin/assets/js/modules/settings.js:139
+#: admin/assets/js/modules/settings.js:140
 msgid "24-hour (14:30:05)"
 msgstr "24 ساعة (14:30:05)"
 
@@ -224,15 +224,15 @@ msgstr "الحسابات ودفتر الأستاذ"
 msgid "Accuracy & Trust"
 msgstr "الدقة والموثوقية"
 
-#: admin/assets/js/modules/settings.js:299
+#: admin/assets/js/modules/settings.js:327
 msgid "Accuracy checklist"
 msgstr "قائمة التحقق من الدقة"
 
-#: admin/assets/js/modules/settings.js:886
+#: admin/assets/js/modules/settings.js:916
 msgid "Actions"
 msgstr "الإجراءات"
 
-#: admin/assets/js/modules/announcements.js:78 admin/assets/js/modules/minbar.js:463
+#: admin/assets/js/modules/announcements.js:101 admin/assets/js/modules/announcements.js:57 admin/assets/js/modules/minbar.js:463
 msgid "Active"
 msgstr "نشط"
 
@@ -308,7 +308,7 @@ msgstr "إضافة تصنيف أسئلة جديد"
 msgid "Add notice"
 msgstr "إضافة إعلان"
 
-#: admin/assets/js/modules/dashboard.js:305 admin/assets/js/modules/dashboard.js:391 admin/class-itmms-admin.php:540
+#: admin/assets/js/modules/dashboard.js:305 admin/assets/js/modules/dashboard.js:391 admin/class-itmms-admin.php:548
 msgid "Add Notice"
 msgstr "إضافة إعلان"
 
@@ -348,7 +348,7 @@ msgstr "يضيف أعمدة الإقامة بجانب مواقيت الصلاة.
 msgid "Adjust"
 msgstr "تعديل"
 
-#: admin/assets/js/modules/settings.js:177
+#: admin/assets/js/modules/settings.js:178
 msgid "Adjustments"
 msgstr "التعديلات"
 
@@ -392,11 +392,11 @@ msgstr "مساعد الذكاء الاصطناعي متاح في MasjidOS Pro. �
 msgid "Akhlaq"
 msgstr "الأخلاق"
 
-#: admin/assets/js/modules/settings.js:303
+#: admin/assets/js/modules/settings.js:331
 msgid "Aligned with site timezone"
 msgstr "متوافق مع المنطقة الزمنية للموقع"
 
-#: admin/assets/js/block-editor.js:451 admin/assets/js/block-editor.js:490 admin/assets/js/block-editor.js:613 admin/assets/js/block-editor.js:992 admin/assets/js/modules/docs.js:752 admin/assets/js/modules/features.js:496 admin/assets/js/modules/features.js:92 admin/assets/js/modules/minbar.js:321 includes/class-itmms-duas-azkar.php:97 includes/elementor/widgets/class-itmms-elementor-custom-duas.php:75
+#: admin/assets/js/block-editor.js:451 admin/assets/js/block-editor.js:490 admin/assets/js/block-editor.js:613 admin/assets/js/block-editor.js:992 admin/assets/js/modules/announcements.js:56 admin/assets/js/modules/docs.js:752 admin/assets/js/modules/events.js:53 admin/assets/js/modules/features.js:496 admin/assets/js/modules/features.js:92 admin/assets/js/modules/minbar.js:321 includes/class-itmms-duas-azkar.php:97 includes/elementor/widgets/class-itmms-elementor-custom-duas.php:75
 msgid "All"
 msgstr "الكل"
 
@@ -456,7 +456,7 @@ msgstr "متاح أيضًا: [masjidos_khatib_this_week]، [masjidos_upcoming_kh
 msgid "An embedded audio player for listening to Surah recitations."
 msgstr "مشغل صوتي مدمج للاستماع لتلاوات السور القرآنية العطرة."
 
-#: admin/assets/js/modules/settings.js:143
+#: admin/assets/js/modules/settings.js:144
 msgid "Announcement Scroll Speed"
 msgstr "سرعة تمرير الإعلانات"
 
@@ -464,7 +464,7 @@ msgstr "سرعة تمرير الإعلانات"
 msgid "Announcement shortcode attributes"
 msgstr "سمات رمز الإعلانات"
 
-#: admin/assets/js/app.js:131 admin/assets/js/app.js:1666 includes/class-itmms-settings.php:238
+#: admin/assets/js/app.js:131 admin/assets/js/app.js:1733 includes/class-itmms-settings.php:240
 msgid "Announcements"
 msgstr "الإعلانات"
 
@@ -508,7 +508,7 @@ msgstr "المظهر > الأدوات، أضف كتلة رمز قصير في ا�
 msgid "Apple Calendar (.ics)"
 msgstr "تقويم آبل (.ics)"
 
-#: admin/assets/js/modules/docs.js:792 admin/assets/js/modules/settings.js:496
+#: admin/assets/js/modules/docs.js:792 admin/assets/js/modules/settings.js:526
 msgid "April"
 msgstr "أبريل"
 
@@ -540,7 +540,7 @@ msgstr "النص العربي"
 msgid "Arabic Title"
 msgstr "العنوان بالعربية"
 
-#: admin/assets/js/app.js:135 admin/assets/js/app.js:1636 admin/assets/js/modules/docs.js:908 admin/assets/js/modules/minbar.js:304
+#: admin/assets/js/app.js:135 admin/assets/js/app.js:1703 admin/assets/js/modules/docs.js:908 admin/assets/js/modules/minbar.js:304
 msgid "Archive"
 msgstr "الأرشيف"
 
@@ -632,7 +632,7 @@ msgstr "اسم السائل"
 msgid "Asma ul Husna"
 msgstr "أسماء الله الحسنى"
 
-#: admin/assets/js/modules/dashboard.js:104 admin/assets/js/modules/dashboard.js:517 admin/assets/js/modules/dashboard.js:55 admin/assets/js/modules/dashboard.js:551 admin/assets/js/modules/settings.js:101 admin/assets/js/modules/settings.js:1015 admin/assets/js/modules/settings.js:294 admin/assets/js/modules/settings.js:865 admin/assets/js/modules/settings.js:92 admin/assets/js/modules/welcome.js:217 admin/assets/js/modules/welcome.js:294 public/trait-itmms-public-helpers.php:152 public/trait-itmms-public-helpers.php:331 public/trait-itmms-public-helpers.php:428
+#: admin/assets/js/modules/dashboard.js:104 admin/assets/js/modules/dashboard.js:517 admin/assets/js/modules/dashboard.js:55 admin/assets/js/modules/dashboard.js:551 admin/assets/js/modules/settings.js:102 admin/assets/js/modules/settings.js:1045 admin/assets/js/modules/settings.js:322 admin/assets/js/modules/settings.js:895 admin/assets/js/modules/settings.js:93 admin/assets/js/modules/welcome.js:217 admin/assets/js/modules/welcome.js:294 public/trait-itmms-public-helpers.php:152 public/trait-itmms-public-helpers.php:331 public/trait-itmms-public-helpers.php:428
 msgid "Asr"
 msgstr "العصر"
 
@@ -640,7 +640,7 @@ msgstr "العصر"
 msgid "Asr Juristic Method"
 msgstr "طريقة العصر الفقهية"
 
-#: admin/assets/js/modules/settings.js:77
+#: admin/assets/js/modules/settings.js:78
 msgid "Asr Method"
 msgstr "طريقة العصر"
 
@@ -660,7 +660,7 @@ msgstr "المراجع المرفقة"
 msgid "Attribute lists, paste locations, checklists, and generators when you need deeper help."
 msgstr "قوائم السمات ومواضع اللصق وقوائم التحقق والمولدات عند الحاجة إلى مساعدة أعمق."
 
-#: admin/assets/js/app.js:1690
+#: admin/assets/js/app.js:1757
 msgid "Attribute reference, paste guides, and shortcode generators."
 msgstr "مرجع السمات وأدلة اللصق ومولدات الشورت كود."
 
@@ -696,7 +696,7 @@ msgstr "سمات رمز القرآن الصوتي"
 msgid "Audio URL"
 msgstr "رابط الصوت"
 
-#: admin/assets/js/modules/docs.js:796 admin/assets/js/modules/settings.js:500
+#: admin/assets/js/modules/docs.js:796 admin/assets/js/modules/settings.js:530
 msgid "August"
 msgstr "أغسطس"
 
@@ -708,11 +708,11 @@ msgstr "المؤلف"
 msgid "Author / Scholar"
 msgstr "المؤلف / العالم"
 
-#: admin/assets/js/modules/settings.js:273 public/trait-itmms-public-helpers.php:157 public/trait-itmms-public-helpers.php:328 public/trait-itmms-public-helpers.php:454
+#: admin/assets/js/modules/settings.js:301 public/trait-itmms-public-helpers.php:157 public/trait-itmms-public-helpers.php:328 public/trait-itmms-public-helpers.php:454
 msgid "Auto API"
 msgstr "API تلقائي"
 
-#: admin/assets/js/modules/settings.js:61
+#: admin/assets/js/modules/settings.js:62
 msgid "Auto API (Aladhan.com)"
 msgstr "API تلقائي (Aladhan.com)"
 
@@ -724,7 +724,7 @@ msgstr "واجهة برمجية تلقائية (الأذان)"
 msgid "Auto from settings"
 msgstr "تلقائي من الإعدادات"
 
-#: includes/class-itmms-settings.php:237
+#: includes/class-itmms-settings.php:239
 msgid "Auto location, Azan countdown, Qibla"
 msgstr "الموقع التلقائي، العد التنازلي للأذان، القبلة"
 
@@ -736,7 +736,7 @@ msgstr "يخفي الفعاليات المنتهية تلقائيًا بحسب �
 msgid "Available in MasjidOS Pro."
 msgstr "متاح في MasjidOS Pro."
 
-#: admin/assets/js/app.js:1791
+#: admin/assets/js/app.js:1858
 msgid "Available soon"
 msgstr "متاح قريبًا"
 
@@ -748,15 +748,15 @@ msgstr "متاح عند تثبيت MasjidOS Pro وتفعيله."
 msgid "Avoid UTC / +00:00 for local masjid times"
 msgstr "تجنب توقيت UTC / +00:00 لمواقيت المسجد المحلية"
 
-#: admin/assets/js/modules/settings.js:912
+#: admin/assets/js/modules/settings.js:942
 msgid "Azan"
 msgstr "الأذان"
 
-#: admin/assets/js/modules/settings.js:880
+#: admin/assets/js/modules/settings.js:910
 msgid "Azan / Iqamah"
 msgstr "الأذان / الإقامة"
 
-#: admin/assets/js/modules/settings.js:1041
+#: admin/assets/js/modules/settings.js:1071
 msgid "Azan Time"
 msgstr "وقت الأذان"
 
@@ -837,11 +837,11 @@ msgstr "قبل تجربة هذا الرمز القصير، انشر إعلانً
 msgid "Best default for a public prayer times page or homepage section."
 msgstr "أفضل خيار افتراضي لصفحة مواقيت الصلاة العامة أو قسم الصفحة الرئيسية."
 
-#: admin/assets/js/modules/settings.js:48
+#: admin/assets/js/modules/settings.js:49
 msgid "Between -180 and 180. East is positive."
 msgstr "بين -180 و 180. الشرق موجب."
 
-#: admin/assets/js/modules/settings.js:47
+#: admin/assets/js/modules/settings.js:48
 msgid "Between -90 and 90. North is positive."
 msgstr "بين -90 و 90. الشمال موجب."
 
@@ -881,7 +881,7 @@ msgstr "استدارة الحواف"
 msgid "Browse published Jumuah khutbah records with search and filters."
 msgstr "تصفح سجلات خطب الجمعة المنشورة مع البحث والتصفية."
 
-#: admin/assets/js/app.js:1676
+#: admin/assets/js/app.js:1743
 msgid "Browse widgets, copy shortcodes, and preview before publishing."
 msgstr "تصفح الأدوات وانسخ الرموز القصيرة وعاين قبل النشر."
 
@@ -901,23 +901,27 @@ msgstr "البخاري"
 msgid "Bukhari and Muslim"
 msgstr "البخاري ومسلم"
 
-#: admin/assets/js/modules/settings.js:519
+#: admin/assets/js/modules/settings.js:549
 msgid "Bulk CSV Import & Export"
 msgstr "استيراد وتصدير CSV بالجملة"
 
-#: admin/assets/js/modules/settings.js:476
+#: admin/assets/js/modules/settings.js:253
+msgid "Burgundy"
+msgstr "عنابي"
+
+#: admin/assets/js/modules/settings.js:506
 msgid "By year"
 msgstr "حسب السنة"
 
-#: admin/assets/js/modules/settings.js:921
+#: admin/assets/js/modules/settings.js:951
 msgid "Calculated"
 msgstr "محسوب"
 
-#: admin/assets/js/modules/settings.js:783
+#: admin/assets/js/modules/settings.js:813
 msgid "Calculated export failed."
 msgstr "فشل التصدير المحسوب."
 
-#: admin/assets/js/modules/settings.js:921
+#: admin/assets/js/modules/settings.js:951
 msgid "Calculated via astronomical engine"
 msgstr "يُحسب عبر محرك فلكي"
 
@@ -929,11 +933,11 @@ msgstr "يحسب كل يوم محليًا"
 msgid "Calculating..."
 msgstr "جارٍ الحساب..."
 
-#: admin/assets/js/modules/settings.js:175
+#: admin/assets/js/modules/settings.js:176
 msgid "Calculation"
 msgstr "الحساب"
 
-#: admin/assets/js/modules/docs.js:176 admin/assets/js/modules/settings.js:63 admin/assets/js/modules/welcome.js:190
+#: admin/assets/js/modules/docs.js:176 admin/assets/js/modules/settings.js:64 admin/assets/js/modules/welcome.js:190
 msgid "Calculation Method"
 msgstr "طريقة الحساب"
 
@@ -957,7 +961,7 @@ msgstr "تقويم بلا تنقل"
 msgid "Can show khatib photo, name, bio, topic, and language"
 msgstr "يمكنه عرض صورة الخطيب واسمه ونبذته وموضوع الخطبة ولغتها"
 
-#: admin/assets/js/modules/announcements.js:44 admin/assets/js/modules/events.js:41 admin/assets/js/modules/minbar.js:200 admin/assets/js/modules/minbar.js:282 admin/assets/js/modules/minbar.js:464 admin/assets/js/modules/minbar.js:512 admin/assets/js/modules/settings.js:1056
+#: admin/assets/js/modules/announcements.js:44 admin/assets/js/modules/events.js:41 admin/assets/js/modules/minbar.js:200 admin/assets/js/modules/minbar.js:282 admin/assets/js/modules/minbar.js:464 admin/assets/js/modules/minbar.js:512 admin/assets/js/modules/settings.js:1086
 msgid "Cancel"
 msgstr "إلغاء"
 
@@ -1117,11 +1121,11 @@ msgstr "تحقق من إعدادات الصلاة ثم أعد المحاولة."
 msgid "Check Prayer Setup: timezone, coordinates, and calculation method."
 msgstr "تحقق من المنطقة الزمنية والإحداثيات وطريقة الحساب."
 
-#: admin/assets/js/app.js:609
+#: admin/assets/js/app.js:610
 msgid "Checking today's times for these coordinates..."
 msgstr "جارٍ التحقق من أوقات اليوم لهذه الإحداثيات..."
 
-#: admin/assets/js/modules/settings.js:657
+#: admin/assets/js/modules/settings.js:687
 msgid "Choose a CSV file first."
 msgstr "اختر ملف CSV أولًا."
 
@@ -1145,7 +1149,7 @@ msgstr "اختر من قائمة منسدلة في الأدوات العامة"
 msgid "Choose Method"
 msgstr "اختر الطريقة"
 
-#: admin/assets/js/modules/settings.js:58
+#: admin/assets/js/modules/settings.js:59
 msgid "Choose the calculation rules used by local prayer time logic."
 msgstr "اختر قواعد الحساب المستخدمة في منطق مواقيت الصلاة المحلي."
 
@@ -1153,7 +1157,7 @@ msgstr "اختر قواعد الحساب المستخدمة في منطق موا
 msgid "Choose your preferred interface language and enter your masjid name."
 msgstr "اختر لغة الواجهة المفضلة لديك وأدخل اسم المسجد."
 
-#: admin/assets/js/modules/settings.js:43 admin/assets/js/modules/welcome.js:185
+#: admin/assets/js/modules/settings.js:44 admin/assets/js/modules/welcome.js:185
 msgid "City"
 msgstr "المدينة"
 
@@ -1165,7 +1169,7 @@ msgstr "المدينة / المسجد"
 msgid "Classic"
 msgstr "كلاسيكي"
 
-#: admin/assets/js/modules/settings.js:123
+#: admin/assets/js/modules/settings.js:124
 msgid "Classic — table + countdown"
 msgstr "كلاسيكي — جدول وعد تنازلي"
 
@@ -1185,15 +1189,15 @@ msgstr "تصميم كلاسيكي"
 msgid "Clean monthly prayer timetable table."
 msgstr "جدول شهري نظيف لمواقيت الصلاة."
 
-#: admin/assets/js/modules/settings.js:535
+#: admin/assets/js/modules/settings.js:565
 msgid "Clear All"
 msgstr "مسح الكل"
 
-#: admin/assets/js/modules/settings.js:534
+#: admin/assets/js/modules/settings.js:564
 msgid "Clear Year"
 msgstr "مسح السنة"
 
-#: admin/assets/js/modules/settings.js:797
+#: admin/assets/js/modules/settings.js:827
 msgid "Cleared %1$d day(s) from %2$s."
 msgstr "تم مسح %1$d يوم من %2$s."
 
@@ -1213,11 +1217,11 @@ msgstr "انقر على إعدادات الصلاة. حدد المنطقة ال�
 msgid "Click Publish. Then paste [masjidos_articles] on any page, or open Features > Islamic Articles to copy options."
 msgstr "انقر على نشر. ثم الصق [masjidos_articles] في أي صفحة، أو افتح الميزات > المقالات الإسلامية لنسخ الخيارات."
 
-#: admin/assets/js/modules/settings.js:317
+#: admin/assets/js/modules/settings.js:345
 msgid "Click the first number pair, for example %s, to copy it."
 msgstr "انقر على أول زوج من الأرقام، مثل %s، لنسخه."
 
-#: admin/assets/js/modules/settings.js:138
+#: admin/assets/js/modules/settings.js:139
 msgid "Clock Format"
 msgstr "تنسيق الساعة"
 
@@ -1225,7 +1229,7 @@ msgstr "تنسيق الساعة"
 msgid "Clockwise from true north"
 msgstr "مع اتجاه عقارب الساعة من الشمال الحقيقي"
 
-#: admin/assets/js/modules/settings.js:1031
+#: admin/assets/js/modules/settings.js:1061
 msgid "Close"
 msgstr "إغلاق"
 
@@ -1241,7 +1245,7 @@ msgstr "إغلاق المعاينة"
 msgid "Closed"
 msgstr "مغلق"
 
-#: admin/assets/js/modules/settings.js:521
+#: admin/assets/js/modules/settings.js:551
 msgid "Columns: date, fajr, sunrise, dhuhr, asr, maghrib, isha, and optional *_iqamah columns. Max ~2 MB / one year."
 msgstr "الأعمدة: date وfajr وsunrise وdhuhr وasr وmaghrib وisha وأعمدة *_iqamah الاختيارية. الحد الأقصى نحو 2 ميغابايت / سنة واحدة."
 
@@ -1249,7 +1253,7 @@ msgstr "الأعمدة: date وfajr وsunrise وdhuhr وasr وmaghrib وisha و�
 msgid "Combines schedule roster and planner topics"
 msgstr "يجمع جدول الخطباء وموضوعات المخطط"
 
-#: admin/assets/js/modules/settings.js:161
+#: admin/assets/js/modules/settings.js:162
 msgid "Coming in Pro"
 msgstr "قريباً في Pro"
 
@@ -1261,7 +1265,7 @@ msgstr "مفصولة بفواصل"
 msgid "Committee operations"
 msgstr "عمليات اللجنة"
 
-#: admin/assets/js/modules/settings.js:84
+#: admin/assets/js/modules/settings.js:85
 msgid "Common range is 15–20 minutes after sunrise."
 msgstr "النطاق الشائع 15–20 دقيقة بعد شروق الشمس."
 
@@ -1309,7 +1313,7 @@ msgstr "مربع بحث مدمج للأرشيف."
 msgid "Compact search box for visitors to find past Friday sermons."
 msgstr "مربع بحث مدمج لتمكين الزوار من العثور على خطب الجمعة السابقة."
 
-#: admin/assets/js/modules/settings.js:293
+#: admin/assets/js/modules/settings.js:321
 msgid "compare with your printed board"
 msgstr "قارن مع لوحتك المطبوعة"
 
@@ -1325,7 +1329,7 @@ msgstr "الخاتمة"
 msgid "Configure"
 msgstr "تهيئة"
 
-#: admin/assets/js/app.js:1685
+#: admin/assets/js/app.js:1752
 msgid "Configure calculation, timetable, offsets, and Iqamah rules."
 msgstr "اضبط الحساب والجدول والإزاحات وقواعد الإقامة."
 
@@ -1333,7 +1337,7 @@ msgstr "اضبط الحساب والجدول والإزاحات وقواعد ا�
 msgid "Configure daily jamaat rules and Friday khutbah schedule."
 msgstr "اضبط قواعد الجماعة اليومية وجدول خطبة الجمعة."
 
-#: admin/assets/js/modules/settings.js:121
+#: admin/assets/js/modules/settings.js:122
 msgid "Configure fullscreen mosque display layout, slides, quiet mode, overnight dim, theme, and font size."
 msgstr "اضبط تخطيط شاشة المسجد بملء الشاشة والشرائح والوضع الهادئ وخفت الليل والسمة وحجم الخط."
 
@@ -1353,7 +1357,7 @@ msgstr "يتحكم في عدد الأدعية المعروضة."
 msgid "Coordinates"
 msgstr "الإحداثيات"
 
-#: admin/assets/js/modules/settings.js:320
+#: admin/assets/js/modules/settings.js:348
 msgid "Coordinates are more accurate than city name. If your timetable is still 1-3 minutes different, use Prayer Time Adjustments below."
 msgstr "الإحداثيات أدق من اسم المدينة. إذا بقي جدولك مختلفًا بدقيقة إلى ثلاث، فاستخدم تعديلات مواقيت الصلاة أدناه."
 
@@ -1361,15 +1365,15 @@ msgstr "الإحداثيات أدق من اسم المدينة. إذا بقي ج
 msgid "Coordinates look valid"
 msgstr "الإحداثيات تبدو صحيحة"
 
-#: admin/assets/js/modules/settings.js:301
+#: admin/assets/js/modules/settings.js:329
 msgid "Coordinates ready"
 msgstr "الإحداثيات جاهزة"
 
-#: admin/assets/js/app.js:1526 includes/class-itmms-duas-azkar.php:55 public/templates/hadith.php:13 public/templates/quran-verse.php:14
+#: admin/assets/js/app.js:1593 includes/class-itmms-duas-azkar.php:55 public/templates/hadith.php:13 public/templates/quran-verse.php:14
 msgid "Copied"
 msgstr "تم النسخ"
 
-#: admin/assets/js/app.js:1013 admin/assets/js/modules/welcome.js:561
+#: admin/assets/js/app.js:1080 admin/assets/js/modules/welcome.js:561
 msgid "Copied!"
 msgstr "تم النسخ!"
 
@@ -1385,7 +1389,7 @@ msgstr "انسخ [masjidos_prayer_times]"
 msgid "Copy a shortcode, customize options, then paste on any page. Need attribute details? See Docs."
 msgstr "انسخ الكود القصير، وخصص الخيارات، ثم الصقه في أي صفحة. هل تحتاج لتفاصيل؟ راجع التوثيق."
 
-#: admin/assets/js/app.js:1017
+#: admin/assets/js/app.js:1084
 msgid "Copy failed. Please copy the URL manually."
 msgstr "فشل النسخ. يرجى نسخ الرابط يدويًا."
 
@@ -1393,7 +1397,7 @@ msgstr "فشل النسخ. يرجى نسخ الرابط يدويًا."
 msgid "Copy latitude and longitude from Google Maps for the exact masjid location."
 msgstr "انسخ خط العرض وخط الطول من خرائط جوجل لموقع المسجد بدقة."
 
-#: admin/assets/js/modules/settings.js:432
+#: admin/assets/js/modules/settings.js:461
 msgid "Copy Link"
 msgstr "نسخ الرابط"
 
@@ -1421,15 +1425,15 @@ msgstr "أساسي"
 msgid "Core identity, location, and timezone details used across widgets."
 msgstr "تفاصيل الهوية والموقع والمنطقة الزمنية المستخدمة في الويدجات."
 
-#: admin/assets/js/app.js:633
+#: admin/assets/js/app.js:634
 msgid "Could not calculate times for these coordinates."
 msgstr "تعذّر حساب الأوقات لهذه الإحداثيات."
 
-#: admin/assets/js/modules/settings.js:825
+#: admin/assets/js/modules/settings.js:855
 msgid "Could not clear timetable."
 msgstr "تعذر مسح الجدول."
 
-#: admin/assets/js/modules/settings.js:804
+#: admin/assets/js/modules/settings.js:834
 msgid "Could not clear year."
 msgstr "تعذر مسح السنة."
 
@@ -1449,15 +1453,15 @@ msgstr "تعذر حذف الملف."
 msgid "Could not delete schedule entry."
 msgstr "تعذر حذف إدخال الجدول."
 
-#: admin/assets/js/modules/settings.js:669
+#: admin/assets/js/modules/settings.js:699
 msgid "Could not read the CSV file."
 msgstr "تعذرت قراءة ملف CSV."
 
-#: admin/assets/js/modules/settings.js:998
+#: admin/assets/js/modules/settings.js:1028
 msgid "Could not revert day."
 msgstr "تعذر إرجاع اليوم."
 
-#: admin/assets/js/app.js:1743 admin/assets/js/app.js:354 admin/assets/js/modules/dashboard.js:631 admin/assets/js/modules/welcome.js:467
+#: admin/assets/js/app.js:1810 admin/assets/js/app.js:354 admin/assets/js/modules/dashboard.js:631 admin/assets/js/modules/welcome.js:467
 msgid "Could not save. Please try again."
 msgstr "تعذر الحفظ. يرجى المحاولة مرة أخرى."
 
@@ -1473,11 +1477,11 @@ msgstr "تعذر تحديث ملف الخطيب."
 msgid "Could not update schedule entry."
 msgstr "تعذر تحديث إدخال الجدول."
 
-#: admin/assets/js/modules/settings.js:44 admin/assets/js/modules/welcome.js:186
+#: admin/assets/js/modules/settings.js:45 admin/assets/js/modules/welcome.js:186
 msgid "Country"
 msgstr "البلد"
 
-#: admin/assets/js/modules/settings.js:475
+#: admin/assets/js/modules/settings.js:505
 msgid "Coverage"
 msgstr "التغطية"
 
@@ -1529,7 +1533,7 @@ msgstr "إنشاء فعالية"
 msgid "Create Page (1-Click)"
 msgstr "إنشاء الصفحة (بنقرة واحدة)"
 
-#: admin/assets/js/app.js:1667
+#: admin/assets/js/app.js:1734
 msgid "Create public notices, urgent updates, and scheduled Jumuah messages."
 msgstr "أنشئ إعلانات عامة وتحديثات عاجلة ورسائل جمعة مجدولة."
 
@@ -1549,7 +1553,7 @@ msgstr "محتوى CSV مطلوب."
 msgid "CSV file is empty."
 msgstr "ملف CSV فارغ."
 
-#: admin/assets/js/modules/settings.js:661 includes/rest/trait-itmms-rest-prayer.php:197
+#: admin/assets/js/modules/settings.js:691 includes/rest/trait-itmms-rest-prayer.php:197
 msgid "CSV file is too large. Import one year at a time (about 365 rows)."
 msgstr "ملف CSV كبير جدًا. استورد سنة واحدة في كل مرة (نحو 365 صفًا)."
 
@@ -1565,11 +1569,11 @@ msgstr "تعذر إكمال استيراد CSV."
 msgid "CSV must include a date column."
 msgstr "يجب أن يتضمن CSV عمود تاريخ."
 
-#: admin/assets/js/modules/settings.js:106
+#: admin/assets/js/modules/settings.js:107
 msgid "CSV Timetable"
 msgstr "جدول CSV"
 
-#: admin/assets/js/modules/settings.js:98
+#: admin/assets/js/modules/settings.js:99
 msgid "CSV timetable Iqamah columns override these rules on imported dates. Otherwise rules apply daily from calculated Azan times."
 msgstr "أعمدة الإقامة في جدول CSV تتجاوز هذه القواعد في التواريخ المستوردة. وإلا تُطبق القواعد يوميًا من أوقات الأذان المحسوبة."
 
@@ -1581,7 +1585,7 @@ msgstr "لم يجد التحقق من CSV أي صفوف صالحة."
 msgid "Currency"
 msgstr "العملة"
 
-#: admin/assets/js/modules/settings.js:164
+#: admin/assets/js/modules/settings.js:165
 msgid "Currency, donation tracking, and public transparency reports unlock when MasjidOS Pro is active. Nothing to configure here in Free."
 msgstr "العملة وتتبع التبرعات وتقارير الشفافية العامة تُفتح عند تفعيل MasjidOS Pro. لا شيء لإعداده هنا في النسخة المجانية."
 
@@ -1621,7 +1625,7 @@ msgstr "يوميًا"
 msgid "Daily duas and azkar with Arabic, meaning, counter, share, and audio."
 msgstr "أدعية وأذكار يومية بالنص العربي والمعنى وعداد التسبيح والمشاركة والصوت."
 
-#: includes/class-itmms-settings.php:240
+#: includes/class-itmms-settings.php:242
 msgid "Daily duas, azkar counters, sharing, and audio-ready cards"
 msgstr "أدعية يومية، عداد أذكار، بطاقات مشاركة واستماع"
 
@@ -1641,23 +1645,23 @@ msgstr "آية عشوائية يومية من القرآن بالعربية وا
 msgid "Daily remembrance"
 msgstr "الذكر اليومي"
 
-#: admin/assets/js/modules/settings.js:128
+#: admin/assets/js/modules/settings.js:129
 msgid "Dark Mode (Gold & Charcoal)"
 msgstr "الوضع الداكن (ذهبي وفحمي)"
 
-#: admin/assets/js/app.js:127 admin/assets/js/app.js:157 admin/assets/js/app.js:1662 admin/class-itmms-admin.php:109 admin/class-itmms-admin.php:110
+#: admin/assets/js/app.js:127 admin/assets/js/app.js:157 admin/assets/js/app.js:1729 admin/class-itmms-admin.php:109 admin/class-itmms-admin.php:110
 msgid "Dashboard"
 msgstr "لوحة التحكم"
 
-#: admin/assets/js/modules/dashboard.js:551 admin/assets/js/modules/minbar.js:188 admin/assets/js/modules/minbar.js:277 admin/assets/js/modules/minbar.js:497 admin/assets/js/modules/settings.js:294 public/templates/khutbah-archive.php:14 public/trait-itmms-public-helpers.php:315
+#: admin/assets/js/modules/dashboard.js:551 admin/assets/js/modules/minbar.js:188 admin/assets/js/modules/minbar.js:277 admin/assets/js/modules/minbar.js:497 admin/assets/js/modules/settings.js:322 public/templates/khutbah-archive.php:14 public/trait-itmms-public-helpers.php:315
 msgid "Date"
 msgstr "التاريخ"
 
-#: admin/assets/js/modules/settings.js:874
+#: admin/assets/js/modules/settings.js:904
 msgid "Date / Day"
 msgstr "التاريخ / اليوم"
 
-#: admin/assets/js/modules/settings.js:546
+#: admin/assets/js/modules/settings.js:576
 msgid "Dates without CSV rows still use your calculation settings and Iqamah rules."
 msgstr "التواريخ التي لا توجد لها صفوف CSV تستخدم إعدادات الحساب وقواعد الإقامة."
 
@@ -1665,19 +1669,19 @@ msgstr "التواريخ التي لا توجد لها صفوف CSV تستخدم
 msgid "Day prayer schedule saved successfully."
 msgstr "تم حفظ جدول صلوات اليوم بنجاح."
 
-#: admin/assets/js/modules/settings.js:990
+#: admin/assets/js/modules/settings.js:1020
 msgid "Day reverted to calculated engine."
 msgstr "تمت إعادة اليوم إلى المحرك المحسوب."
 
-#: admin/assets/js/modules/settings.js:474
+#: admin/assets/js/modules/settings.js:504
 msgid "days loaded"
 msgstr "أيام محمّلة"
 
-#: admin/assets/js/modules/settings.js:82
+#: admin/assets/js/modules/settings.js:83
 msgid "Days, -3 to +3. Use this if your local moon-sighting calendar is one day different."
 msgstr "أيام، من -3 إلى +3. استخدم هذا إذا كان تقويم رؤية الهلال المحلي يختلف بيوم."
 
-#: admin/assets/js/modules/docs.js:800 admin/assets/js/modules/settings.js:504
+#: admin/assets/js/modules/docs.js:800 admin/assets/js/modules/settings.js:534
 msgid "December"
 msgstr "ديسمبر"
 
@@ -1689,11 +1693,11 @@ msgstr "افتراضي"
 msgid "Defaults to 5 events"
 msgstr "الافتراضي 5 فعاليات"
 
-#: admin/assets/js/modules/announcements.js:61 admin/assets/js/modules/events.js:58 admin/assets/js/modules/minbar.js:250 admin/assets/js/modules/minbar.js:305 admin/assets/js/modules/minbar.js:486 admin/assets/js/modules/minbar.js:632
+#: admin/assets/js/modules/announcements.js:84 admin/assets/js/modules/events.js:80 admin/assets/js/modules/minbar.js:250 admin/assets/js/modules/minbar.js:305 admin/assets/js/modules/minbar.js:486 admin/assets/js/modules/minbar.js:632
 msgid "Delete"
 msgstr "حذف"
 
-#: admin/assets/js/app.js:824
+#: admin/assets/js/app.js:865
 msgid "Delete this event permanently?"
 msgstr "حذف هذه الفعالية نهائيًا؟"
 
@@ -1705,7 +1709,7 @@ msgstr "حذف ملف هذا الخطيب؟"
 msgid "Delete this khutbah permanently?"
 msgstr "حذف هذه الخطبة نهائيًا؟"
 
-#: admin/assets/js/app.js:760
+#: admin/assets/js/app.js:801
 msgid "Delete this notice permanently?"
 msgstr "حذف هذا الإعلان نهائيًا؟"
 
@@ -1749,19 +1753,19 @@ msgstr "عرض سطح المكتب"
 msgid "Details"
 msgstr "التفاصيل"
 
-#: admin/assets/js/modules/settings.js:52 admin/assets/js/modules/welcome.js:182
+#: admin/assets/js/modules/settings.js:53 admin/assets/js/modules/welcome.js:182
 msgid "Detect My Location"
 msgstr "تحديد موقعي"
 
-#: admin/assets/js/app.js:947
+#: admin/assets/js/app.js:988
 msgid "Detecting location..."
 msgstr "جارٍ تحديد الموقع..."
 
-#: admin/assets/js/modules/dashboard.js:103 admin/assets/js/modules/dashboard.js:54 admin/assets/js/modules/dashboard.js:551 admin/assets/js/modules/settings.js:100 admin/assets/js/modules/settings.js:1014 admin/assets/js/modules/settings.js:294 admin/assets/js/modules/settings.js:864 admin/assets/js/modules/settings.js:91 admin/assets/js/modules/welcome.js:216 admin/assets/js/modules/welcome.js:293
+#: admin/assets/js/modules/dashboard.js:103 admin/assets/js/modules/dashboard.js:54 admin/assets/js/modules/dashboard.js:551 admin/assets/js/modules/settings.js:101 admin/assets/js/modules/settings.js:1044 admin/assets/js/modules/settings.js:322 admin/assets/js/modules/settings.js:894 admin/assets/js/modules/settings.js:92 admin/assets/js/modules/welcome.js:216 admin/assets/js/modules/welcome.js:293
 msgid "Dhuhr"
 msgstr "الظهر"
 
-#: admin/assets/js/modules/settings.js:303
+#: admin/assets/js/modules/settings.js:331
 msgid "Differs from WP timezone (%s)"
 msgstr "يختلف عن المنطقة الزمنية لووردبريس (%s)"
 
@@ -1769,11 +1773,11 @@ msgstr "يختلف عن المنطقة الزمنية لووردبريس (%s)"
 msgid "Digital Board"
 msgstr "لوحة رقمية"
 
-#: admin/assets/js/modules/settings.js:150
+#: admin/assets/js/modules/settings.js:151
 msgid "Dim End"
 msgstr "نهاية الخفت"
 
-#: admin/assets/js/modules/settings.js:149
+#: admin/assets/js/modules/settings.js:150
 msgid "Dim Start"
 msgstr "بداية الخفت"
 
@@ -1841,7 +1845,7 @@ msgstr "يعرض الإعلان الأعلى أولوية كشريط رفيع"
 msgid "Displays today's prayer times with countdown to next prayer, Qibla compass, and Hijri date."
 msgstr "يعرض مواقيت صلاة اليوم مع العد التنازلي للصلاة القادمة وبوصلة القبلة والتاريخ الهجري."
 
-#: admin/assets/js/app.js:146 admin/assets/js/app.js:1689 admin/assets/js/modules/dashboard.js:213
+#: admin/assets/js/app.js:146 admin/assets/js/app.js:1756 admin/assets/js/modules/dashboard.js:213
 msgid "Docs"
 msgstr "التوثيق"
 
@@ -1877,7 +1881,7 @@ msgstr "التبرعات والحملات"
 msgid "Donations, Accounts ledger, and Special day collections docs appear here after MasjidOS Pro is active. Shortcode details are maintained by the Pro plugin."
 msgstr "تظهر هنا وثائق التبرعات ودفتر الحسابات وتبرعات الأيام الخاصة بعد تفعيل MasjidOS Pro. تفاصيل الرموز القصيرة يتولاها المكوّن الإضافي Pro."
 
-#: admin/assets/js/modules/settings.js:163
+#: admin/assets/js/modules/settings.js:164
 msgid "Donations, ledgers & transparency"
 msgstr "التبرعات والدفاتر والشفافية"
 
@@ -1889,7 +1893,7 @@ msgstr "التبرعات والأعضاء والتقارير المتقدمة م
 msgid "Download PDF"
 msgstr "تنزيل PDF"
 
-#: admin/assets/js/modules/announcements.js:81
+#: admin/assets/js/modules/announcements.js:104 admin/assets/js/modules/announcements.js:60
 msgid "Draft"
 msgstr "مسودة"
 
@@ -1897,7 +1901,7 @@ msgstr "مسودة"
 msgid "Draft outline notes for a khutbah. Optional — skip if you only need public schedule widgets."
 msgstr "اكتب مسودة ملاحظات خطبة. اختياري — تخطَّه إذا كنت تحتاج فقط إلى أدوات الجدول العام."
 
-#: admin/assets/js/app.js:1649
+#: admin/assets/js/app.js:1716
 msgid "Draft your khutbah outline and notes in one workspace."
 msgstr "اكتب مخطط خطبتك وملاحظاتك في مساحة عمل واحدة."
 
@@ -1933,7 +1937,7 @@ msgstr "تقويم هجري وميلادي مزدوج مع إبراز المنا
 msgid "Duas"
 msgstr "الأدعية"
 
-#: admin/assets/js/block-editor.js:411 admin/assets/js/block-editor.js:503 admin/assets/js/modules/docs.js:620 admin/assets/js/modules/features.js:86 includes/class-itmms-duas-azkar.php:23 includes/class-itmms-settings.php:240 includes/elementor/widgets/class-itmms-elementor-custom-duas.php:70 includes/elementor/widgets/class-itmms-elementor-custom-duas.php:71 public/class-itmms-public.php:383 public/trait-itmms-public-blocks.php:117 public/trait-itmms-public-blocks.php:135
+#: admin/assets/js/block-editor.js:411 admin/assets/js/block-editor.js:503 admin/assets/js/modules/docs.js:620 admin/assets/js/modules/features.js:86 includes/class-itmms-duas-azkar.php:23 includes/class-itmms-settings.php:242 includes/elementor/widgets/class-itmms-elementor-custom-duas.php:70 includes/elementor/widgets/class-itmms-elementor-custom-duas.php:71 public/class-itmms-public.php:383 public/trait-itmms-public-blocks.php:117 public/trait-itmms-public-blocks.php:135
 msgid "Duas & Azkar"
 msgstr "الأدعية والأذكار"
 
@@ -1965,7 +1969,7 @@ msgstr "مكتبة الأدعية"
 msgid "Duas, reminders, and closing."
 msgstr "الأدعية والتذكيرات والختام."
 
-#: admin/assets/js/modules/dashboard.js:86 admin/assets/js/modules/settings.js:69 includes/class-itmms-prayer-times.php:507
+#: admin/assets/js/modules/dashboard.js:86 admin/assets/js/modules/settings.js:70 includes/class-itmms-prayer-times.php:507
 msgid "Dubai"
 msgstr "دبي"
 
@@ -1997,7 +2001,7 @@ msgstr "مثال: اسم الإمام / العالم"
 msgid "e.g. Imam, Guest khatib"
 msgstr "مثال: إمام، خطيب ضيف"
 
-#: admin/assets/js/modules/announcements.js:61 admin/assets/js/modules/dashboard.js:295 admin/assets/js/modules/dashboard.js:412 admin/assets/js/modules/events.js:58 admin/assets/js/modules/minbar.js:247 admin/assets/js/modules/minbar.js:302 admin/assets/js/modules/minbar.js:484 admin/assets/js/modules/minbar.js:630 admin/assets/js/modules/settings.js:926
+#: admin/assets/js/modules/announcements.js:84 admin/assets/js/modules/dashboard.js:295 admin/assets/js/modules/dashboard.js:412 admin/assets/js/modules/events.js:80 admin/assets/js/modules/minbar.js:247 admin/assets/js/modules/minbar.js:302 admin/assets/js/modules/minbar.js:484 admin/assets/js/modules/minbar.js:630 admin/assets/js/modules/settings.js:956
 msgid "Edit"
 msgstr "تعديل"
 
@@ -2025,7 +2029,7 @@ msgstr "تعديل الصفحة"
 msgid "Edit plan"
 msgstr "تعديل الخطة"
 
-#: admin/assets/js/modules/settings.js:1028
+#: admin/assets/js/modules/settings.js:1058
 msgid "Edit Prayer Times: %1$s (%2$s)"
 msgstr "تعديل مواقيت الصلاة: %1$s (%2$s)"
 
@@ -2041,7 +2045,7 @@ msgstr "تعديل تصنيف الأسئلة"
 msgid "Edit slot"
 msgstr "تعديل الموعد"
 
-#: admin/assets/js/modules/settings.js:544
+#: admin/assets/js/modules/settings.js:574
 msgid "Edit times to match your official mosque committee table (YYYY-MM-DD + 24h or AM/PM)."
 msgstr "عدّل الأوقات لتطابق جدول لجنة المسجد الرسمي (YYYY-MM-DD مع 24 ساعة أو ص/م)."
 
@@ -2061,7 +2065,7 @@ msgstr "جارٍ تعديل الإعلان"
 msgid "Education / Class"
 msgstr "تعليم / درس"
 
-#: admin/assets/js/modules/dashboard.js:82 admin/assets/js/modules/dashboard.js:83 admin/assets/js/modules/settings.js:67 includes/class-itmms-prayer-times.php:497
+#: admin/assets/js/modules/dashboard.js:82 admin/assets/js/modules/dashboard.js:83 admin/assets/js/modules/settings.js:68 includes/class-itmms-prayer-times.php:497
 msgid "Egyptian Authority"
 msgstr "الهيئة المصرية"
 
@@ -2085,15 +2089,19 @@ msgstr "البريد الإلكتروني"
 msgid "Embed an audio Quran player for selected Surahs."
 msgstr "ضمّن مشغل قرآن صوتيًا لسور مختارة."
 
+#: admin/assets/js/modules/settings.js:250
+msgid "Emerald"
+msgstr "زمردي"
+
 #: public/class-itmms-public.php:616
 msgid "Enable Jumuah in Prayer Setup → Jumuah, then publish this block or shortcode."
 msgstr "فعّل الجمعة من إعداد الصلاة ← الجمعة، ثم انشر هذه الكتلة أو الرمز القصير."
 
-#: admin/assets/js/modules/settings.js:109
+#: admin/assets/js/modules/settings.js:110
 msgid "Enable Jumuah widget"
 msgstr "تفعيل أداة الجمعة"
 
-#: admin/assets/js/modules/settings.js:148
+#: admin/assets/js/modules/settings.js:149
 msgid "Enable overnight dim (screen softens overnight)"
 msgstr "تفعيل خفت الليل (تخفت الشاشة ليلًا)"
 
@@ -2121,7 +2129,7 @@ msgstr "مفعل"
 msgid "Ends"
 msgstr "ينتهي"
 
-#: admin/assets/js/modules/announcements.js:60 admin/assets/js/modules/events.js:57
+#: admin/assets/js/modules/announcements.js:83 admin/assets/js/modules/events.js:79
 msgid "Ends %s"
 msgstr "ينتهي %s"
 
@@ -2137,7 +2145,7 @@ msgstr "المعنى بالإنجليزية"
 msgid "Enter a topic or khatib name to search."
 msgstr "أدخل موضوعًا أو اسم خطيب للبحث."
 
-#: admin/assets/js/app.js:604 admin/assets/js/app.js:650 includes/rest/trait-itmms-rest-prayer.php:51
+#: admin/assets/js/app.js:605 admin/assets/js/app.js:651 includes/rest/trait-itmms-rest-prayer.php:51
 msgid "Enter a valid latitude (-90 to 90) and longitude (-180 to 180)."
 msgstr "أدخل خط عرض صحيحًا (من -90 إلى 90) وخط طول صحيحًا (من -180 إلى 180)."
 
@@ -2157,7 +2165,7 @@ msgstr "خطأ"
 msgid "Evening"
 msgstr "المساء"
 
-#: admin/assets/js/app.js:863
+#: admin/assets/js/app.js:904
 msgid "Event created."
 msgstr "تم إنشاء الفعالية."
 
@@ -2181,11 +2189,11 @@ msgstr "عنوان الفعالية"
 msgid "Event title is required."
 msgstr "عنوان الفعالية مطلوب."
 
-#: admin/assets/js/app.js:863
+#: admin/assets/js/app.js:904
 msgid "Event updated."
 msgstr "تم تحديث الفعالية."
 
-#: admin/assets/js/app.js:143 admin/assets/js/app.js:1670 admin/assets/js/modules/dashboard.js:392 admin/assets/js/modules/docs.js:37 includes/class-itmms-settings.php:239
+#: admin/assets/js/app.js:143 admin/assets/js/app.js:1737 admin/assets/js/modules/dashboard.js:392 admin/assets/js/modules/docs.js:37 includes/class-itmms-settings.php:241
 msgid "Events"
 msgstr "الفعاليات"
 
@@ -2193,7 +2201,7 @@ msgstr "الفعاليات"
 msgid "Events are disabled"
 msgstr "الفعاليات معطلة"
 
-#: includes/class-itmms-settings.php:239
+#: includes/class-itmms-settings.php:241
 msgid "Events calendar, timings, and location registration"
 msgstr "تقويم الفعاليات والأوقات وتسجيل المواقع"
 
@@ -2217,7 +2225,7 @@ msgstr "مثال: صلاة العيد الجماعية لعيد الفطر"
 msgid "Example: Friday parking update"
 msgstr "مثال: تحديث مواقف السيارات يوم الجمعة"
 
-#: admin/assets/js/modules/settings.js:116
+#: admin/assets/js/modules/settings.js:117
 msgid "Example: Imam & Khatib, Madani Masjid."
 msgstr "مثال: إمام وخطيب، مسجد المدني."
 
@@ -2233,7 +2241,7 @@ msgstr "مثال: قاعة الصلاة الرئيسية"
 msgid "Expertise"
 msgstr "التخصص"
 
-#: admin/assets/js/modules/announcements.js:80
+#: admin/assets/js/modules/announcements.js:103 admin/assets/js/modules/announcements.js:59
 msgid "Expired"
 msgstr "منتهي"
 
@@ -2249,23 +2257,23 @@ msgstr "استخدم تصميم الجدول المجاني صراحةً."
 msgid "Explore Widgets"
 msgstr "استكشف الأدوات"
 
-#: admin/assets/js/modules/settings.js:533
+#: admin/assets/js/modules/settings.js:563
 msgid "Export Calculated Year"
 msgstr "تصدير السنة المحسوبة"
 
-#: admin/assets/js/modules/settings.js:543
+#: admin/assets/js/modules/settings.js:573
 msgid "Export Calculated Year as a starting template, or download the Sample CSV."
 msgstr "صدّر السنة المحسوبة كقالب أولي، أو نزّل ملف CSV النموذجي."
 
-#: admin/assets/js/modules/settings.js:770
+#: admin/assets/js/modules/settings.js:800
 msgid "Export failed."
 msgstr "فشل التصدير."
 
-#: admin/assets/js/modules/settings.js:532
+#: admin/assets/js/modules/settings.js:562
 msgid "Export Imported Year"
 msgstr "تصدير السنة المستوردة"
 
-#: admin/assets/js/modules/settings.js:136
+#: admin/assets/js/modules/settings.js:137
 msgid "Extra Large"
 msgstr "كبير جدًا"
 
@@ -2273,23 +2281,23 @@ msgstr "كبير جدًا"
 msgid "Facebook"
 msgstr "فيسبوك"
 
-#: admin/assets/js/modules/settings.js:958
+#: admin/assets/js/modules/settings.js:988
 msgid "Failed to load grid."
 msgstr "فشل تحميل الشبكة."
 
-#: admin/assets/js/modules/settings.js:957
+#: admin/assets/js/modules/settings.js:987
 msgid "Failed to load timetable grid."
 msgstr "فشل تحميل شبكة الجدول."
 
-#: admin/assets/js/modules/settings.js:1118
+#: admin/assets/js/modules/settings.js:1148
 msgid "Failed to save override."
 msgstr "فشل حفظ التجاوز."
 
-#: admin/assets/js/modules/dashboard.js:52 admin/assets/js/modules/dashboard.js:551 admin/assets/js/modules/dashboard.js:99 admin/assets/js/modules/settings.js:1012 admin/assets/js/modules/settings.js:294 admin/assets/js/modules/settings.js:862 admin/assets/js/modules/settings.js:89 admin/assets/js/modules/settings.js:99 admin/assets/js/modules/welcome.js:215 admin/assets/js/modules/welcome.js:292
+#: admin/assets/js/modules/dashboard.js:52 admin/assets/js/modules/dashboard.js:551 admin/assets/js/modules/dashboard.js:99 admin/assets/js/modules/settings.js:100 admin/assets/js/modules/settings.js:1042 admin/assets/js/modules/settings.js:322 admin/assets/js/modules/settings.js:892 admin/assets/js/modules/settings.js:90 admin/assets/js/modules/welcome.js:215 admin/assets/js/modules/welcome.js:292
 msgid "Fajr"
 msgstr "الفجر"
 
-#: admin/assets/js/app.js:129 admin/assets/js/app.js:1675 admin/assets/js/modules/dashboard.js:394
+#: admin/assets/js/app.js:129 admin/assets/js/app.js:1742 admin/assets/js/modules/dashboard.js:394
 msgid "Features"
 msgstr "الميزات"
 
@@ -2301,7 +2309,7 @@ msgstr "الميزات (ابدأ من هنا)"
 msgid "Features vs Docs"
 msgstr "الميزات مقابل الوثائق"
 
-#: admin/assets/js/modules/docs.js:790 admin/assets/js/modules/settings.js:494
+#: admin/assets/js/modules/docs.js:790 admin/assets/js/modules/settings.js:524
 msgid "February"
 msgstr "فبراير"
 
@@ -2333,15 +2341,15 @@ msgstr "يصفّي المجموعة المدمجة"
 msgid "Filters the built-in dua collection."
 msgstr "يصفّي مجموعة الأدعية المدمجة."
 
-#: admin/assets/js/modules/settings.js:161
+#: admin/assets/js/modules/settings.js:162
 msgid "Finance and public transparency tools ship with MasjidOS Pro — not in the free plugin."
 msgstr "أدوات المالية والشفافية العامة تأتي مع MasjidOS Pro — وليست في الإضافة المجانية."
 
-#: admin/assets/js/app.js:1645
+#: admin/assets/js/app.js:1712
 msgid "Find Qur'an, hadith, and dua references for your sermon."
 msgstr "ابحث عن مراجع القرآن والحديث والدعاء لخطبتك."
 
-#: admin/assets/js/modules/settings.js:88
+#: admin/assets/js/modules/settings.js:89
 msgid "Fine-tune calculated times to match the official masjid timetable."
 msgstr "اضبط الأوقات المحسوبة بدقة لتطابق جدول المسجد الرسمي."
 
@@ -2365,7 +2373,7 @@ msgstr "أنشئ إعلانًا وانشره أولًا من MasjidOS > الإع
 msgid "First create and schedule an event from MasjidOS > Events"
 msgstr "أنشئ فعالية وجدولها أولًا من MasjidOS > الفعاليات"
 
-#: admin/assets/js/modules/settings.js:110 admin/assets/js/modules/settings.js:419 public/trait-itmms-public-helpers.php:257
+#: admin/assets/js/modules/settings.js:111 admin/assets/js/modules/settings.js:447 public/trait-itmms-public-helpers.php:257
 msgid "First Jumuah"
 msgstr "الجمعة الأولى"
 
@@ -2373,7 +2381,7 @@ msgstr "الجمعة الأولى"
 msgid "First Notice or Khutbah"
 msgstr "أول إعلان أو خطبة"
 
-#: admin/class-itmms-admin.php:486
+#: admin/class-itmms-admin.php:494
 msgid "First notice or khutbah added"
 msgstr "تمت إضافة أول إعلان أو خطبة"
 
@@ -2381,15 +2389,15 @@ msgstr "تمت إضافة أول إعلان أو خطبة"
 msgid "First supporting argument with evidence."
 msgstr "الحجة الداعمة الأولى مع الدليل."
 
-#: admin/assets/js/modules/settings.js:380
+#: admin/assets/js/modules/settings.js:408
 msgid "Fixed Iqamah"
 msgstr "إقامة ثابتة"
 
-#: admin/assets/js/modules/settings.js:364
+#: admin/assets/js/modules/settings.js:392
 msgid "Fixed time"
 msgstr "وقت ثابت"
 
-#: admin/assets/js/modules/settings.js:125
+#: admin/assets/js/modules/settings.js:126
 msgid "Focus — hero countdown + strip"
 msgstr "تركيز — عد تنازلي بارز وشريط"
 
@@ -2401,7 +2409,7 @@ msgstr "اتبع النظرة العامة مرة واحدة، وأنشئ الر
 msgid "Food"
 msgstr "الطعام"
 
-#: admin/assets/js/modules/settings.js:339
+#: admin/assets/js/modules/settings.js:367
 msgid "For Bangladesh use %1$s. If this is %2$s, prayer times will be calculated as UTC and will look wrong."
 msgstr "في بنغلاديش استخدم %1$s. وإذا كانت %2$s، فستُحسب مواقيت الصلاة بتوقيت UTC وستبدو خاطئة."
 
@@ -2458,7 +2466,7 @@ msgstr "لوحة بملء الشاشة تستخدم إعدادات شاشة ال
 msgid "Fullscreen mosque TV board — prayer times, countdown, Hijri date, and notices."
 msgstr "لوحة شاشة المسجد الكاملة — مواقيت الصلاة، العد التنازلي، التاريخ الهجري والإعلانات."
 
-#: admin/assets/js/block-editor.js:337 admin/assets/js/modules/announcements.js:67 admin/assets/js/modules/docs.js:768 includes/elementor/widgets/class-itmms-elementor-announcements.php:112 public/class-itmms-public.php:1091 public/trait-itmms-public-helpers.php:485
+#: admin/assets/js/block-editor.js:337 admin/assets/js/modules/announcements.js:90 admin/assets/js/modules/docs.js:768 includes/elementor/widgets/class-itmms-elementor-announcements.php:112 public/class-itmms-public.php:1091 public/trait-itmms-public-helpers.php:485
 msgid "General"
 msgstr "عام"
 
@@ -2479,7 +2487,7 @@ msgstr "تعرض المولدات التصاميم المجانية فقط. مف
 msgid "Generators tab"
 msgstr "تبويب المولدات"
 
-#: admin/assets/js/app.js:942
+#: admin/assets/js/app.js:983
 msgid "Geolocation is not supported by your browser."
 msgstr "متصفحك لا يدعم تحديد الموقع الجغرافي."
 
@@ -2487,7 +2495,7 @@ msgstr "متصفحك لا يدعم تحديد الموقع الجغرافي."
 msgid "Get masjid widgets live in minutes"
 msgstr "شغّل أدوات المسجد خلال دقائق"
 
-#: admin/assets/js/app.js:1659
+#: admin/assets/js/app.js:1726
 msgid "Get your masjid live in a few minutes."
 msgstr "شغّل موقع مسجدك خلال دقائق قليلة."
 
@@ -2563,7 +2571,7 @@ msgstr "حسنة في الدنيا وحسنة في الآخرة"
 msgid "Google Calendar"
 msgstr "تقويم جوجل"
 
-#: admin/assets/js/modules/settings.js:130
+#: admin/assets/js/modules/settings.js:131
 msgid "Green Mode (Emerald & Gold)"
 msgstr "الوضع الأخضر (زمردي وذهبي)"
 
@@ -2599,7 +2607,7 @@ msgstr "سمات رمز الحديث"
 msgid "Hanafi"
 msgstr "حنفي"
 
-#: admin/assets/js/modules/settings.js:81
+#: admin/assets/js/modules/settings.js:82
 msgid "Hanafi: Asr starts when an object's shadow is twice its length, so Asr is later. Standard (Shafi'i, Maliki, Hanbali): shadow equals its length."
 msgstr "الحنفي: يبدأ العصر عندما يصير ظل الشيء ضعف طوله، لذا يكون العصر متأخرًا. القياسي (الشافعي والمالكي والحنبلي): عندما يساوي الظل الطول."
 
@@ -2615,7 +2623,7 @@ msgstr "عنوان الترويسة"
 msgid "Helpful Votes"
 msgstr "أصوات «مفيد»"
 
-#: admin/assets/js/modules/settings.js:366
+#: admin/assets/js/modules/settings.js:394
 msgid "Hidden"
 msgstr "مخفي"
 
@@ -2703,7 +2711,7 @@ msgstr "يميّز اليوم والتواريخ الإسلامية المهمة
 msgid "Hijri adjustment"
 msgstr "تعديل التاريخ الهجري"
 
-#: admin/assets/js/modules/settings.js:82
+#: admin/assets/js/modules/settings.js:83
 msgid "Hijri Date Adjustment"
 msgstr "تعديل التاريخ الهجري"
 
@@ -2719,7 +2727,7 @@ msgstr "قد تختلف التواريخ الهجرية بيوم واحد بنا
 msgid "Home"
 msgstr "الرئيسية"
 
-#: admin/assets/js/modules/settings.js:541
+#: admin/assets/js/modules/settings.js:571
 msgid "How CSV timetable works"
 msgstr "كيف يعمل جدول CSV"
 
@@ -2727,7 +2735,7 @@ msgstr "كيف يعمل جدول CSV"
 msgid "How many articles to list."
 msgstr "عدد المقالات المراد عرضها."
 
-#: admin/assets/js/modules/settings.js:313
+#: admin/assets/js/modules/settings.js:341
 msgid "How to find latitude and longitude"
 msgstr "كيف تجد خط العرض وخط الطول"
 
@@ -2763,15 +2771,15 @@ msgstr "سؤال للإمام"
 msgid "Imam's answer"
 msgstr "إجابة الإمام"
 
-#: admin/assets/js/modules/settings.js:531
+#: admin/assets/js/modules/settings.js:561
 msgid "Import CSV"
 msgstr "استيراد CSV"
 
-#: admin/assets/js/modules/settings.js:743
+#: admin/assets/js/modules/settings.js:773
 msgid "Import failed."
 msgstr "فشل الاستيراد."
 
-#: admin/assets/js/modules/settings.js:524
+#: admin/assets/js/modules/settings.js:554
 msgid "Import Mode"
 msgstr "وضع الاستيراد"
 
@@ -2779,15 +2787,15 @@ msgstr "وضع الاستيراد"
 msgid "Import Official CSV Year"
 msgstr "استيراد سنة CSV رسمية"
 
-#: admin/assets/js/modules/settings.js:732
+#: admin/assets/js/modules/settings.js:762
 msgid "Imported %1$d day(s). Skipped %2$d row(s)."
 msgstr "تم استيراد %1$d يوم. تم تخطي %2$d صف."
 
-#: admin/assets/js/modules/settings.js:817
+#: admin/assets/js/modules/settings.js:847
 msgid "Imported timetable cleared."
 msgstr "تم مسح الجدول المستورد."
 
-#: admin/assets/js/modules/settings.js:718
+#: admin/assets/js/modules/settings.js:748
 msgid "Importing timetable..."
 msgstr "جارٍ استيراد الجدول..."
 
@@ -2908,7 +2916,7 @@ msgstr "تاريخ غير صالح. استخدم YYYY-MM-DD."
 msgid "Invalid time for %s."
 msgstr "وقت غير صالح لـ %s."
 
-#: admin/assets/js/modules/dashboard.js:68 admin/assets/js/modules/settings.js:178 admin/assets/js/modules/settings.js:913 public/trait-itmms-public-helpers.php:148 public/trait-itmms-public-helpers.php:317
+#: admin/assets/js/modules/dashboard.js:68 admin/assets/js/modules/settings.js:179 admin/assets/js/modules/settings.js:943 public/trait-itmms-public-helpers.php:148 public/trait-itmms-public-helpers.php:317
 msgid "Iqamah"
 msgstr "الإقامة"
 
@@ -2916,15 +2924,15 @@ msgstr "الإقامة"
 msgid "Iqamah & Jumuah"
 msgstr "الإقامة والجمعة"
 
-#: admin/class-itmms-admin.php:484
+#: admin/class-itmms-admin.php:492
 msgid "Iqamah & Jumuah times set"
 msgstr "تم ضبط أوقات الإقامة والجمعة"
 
-#: admin/assets/js/modules/settings.js:1046
+#: admin/assets/js/modules/settings.js:1076
 msgid "Iqamah Time (Optional)"
 msgstr "وقت الإقامة (اختياري)"
 
-#: admin/assets/js/modules/settings.js:97
+#: admin/assets/js/modules/settings.js:98
 msgid "Iqamah Times"
 msgstr "أوقات الإقامة"
 
@@ -2932,7 +2940,7 @@ msgstr "أوقات الإقامة"
 msgid "Iqamah:"
 msgstr "الإقامة:"
 
-#: admin/assets/js/modules/dashboard.js:106 admin/assets/js/modules/dashboard.js:551 admin/assets/js/modules/dashboard.js:57 admin/assets/js/modules/settings.js:1017 admin/assets/js/modules/settings.js:103 admin/assets/js/modules/settings.js:294 admin/assets/js/modules/settings.js:867 admin/assets/js/modules/settings.js:94 admin/assets/js/modules/welcome.js:219 admin/assets/js/modules/welcome.js:296
+#: admin/assets/js/modules/dashboard.js:106 admin/assets/js/modules/dashboard.js:551 admin/assets/js/modules/dashboard.js:57 admin/assets/js/modules/settings.js:104 admin/assets/js/modules/settings.js:1047 admin/assets/js/modules/settings.js:322 admin/assets/js/modules/settings.js:897 admin/assets/js/modules/settings.js:95 admin/assets/js/modules/welcome.js:219 admin/assets/js/modules/welcome.js:296
 msgid "Isha"
 msgstr "العشاء"
 
@@ -2940,7 +2948,7 @@ msgstr "العشاء"
 msgid "Ishraq"
 msgstr "الإشراق"
 
-#: admin/assets/js/modules/settings.js:84
+#: admin/assets/js/modules/settings.js:85
 msgid "Ishraq Minutes After Sunrise"
 msgstr "دقائق الإشراق بعد شروق الشمس"
 
@@ -2996,23 +3004,23 @@ msgstr "ISNA"
 msgid "ISNA (North America)"
 msgstr "ISNA (أمريكا الشمالية)"
 
-#: admin/assets/js/modules/settings.js:74 includes/class-itmms-prayer-times.php:533
+#: admin/assets/js/modules/settings.js:75 includes/class-itmms-prayer-times.php:533
 msgid "Jafari"
 msgstr "الجعفري"
 
-#: admin/assets/js/modules/dashboard.js:440 admin/assets/js/modules/settings.js:397 public/trait-itmms-public-helpers.php:256
+#: admin/assets/js/modules/dashboard.js:440 admin/assets/js/modules/settings.js:425 public/trait-itmms-public-helpers.php:256
 msgid "Jamaat"
 msgstr "الجماعة"
 
-#: admin/assets/js/modules/settings.js:355
+#: admin/assets/js/modules/settings.js:383
 msgid "Jamaat start time"
 msgstr "وقت بدء الجماعة"
 
-#: admin/assets/js/modules/docs.js:789 admin/assets/js/modules/settings.js:493
+#: admin/assets/js/modules/docs.js:789 admin/assets/js/modules/settings.js:523
 msgid "January"
 msgstr "يناير"
 
-#: admin/assets/js/modules/docs.js:795 admin/assets/js/modules/settings.js:499
+#: admin/assets/js/modules/docs.js:795 admin/assets/js/modules/settings.js:529
 msgid "July"
 msgstr "يوليو"
 
@@ -3020,7 +3028,7 @@ msgstr "يوليو"
 msgid "Jump to"
 msgstr "انتقل إلى"
 
-#: admin/assets/js/block-editor.js:339 admin/assets/js/modules/announcements.js:67 admin/assets/js/modules/announcements.js:73 admin/assets/js/modules/dashboard.js:435 admin/assets/js/modules/docs.js:32 admin/assets/js/modules/docs.js:768 admin/assets/js/modules/minbar.js:504 admin/assets/js/modules/settings.js:172 includes/class-itmms-salahapi.php:284 public/trait-itmms-public-helpers.php:487
+#: admin/assets/js/block-editor.js:339 admin/assets/js/modules/announcements.js:90 admin/assets/js/modules/announcements.js:96 admin/assets/js/modules/dashboard.js:435 admin/assets/js/modules/docs.js:32 admin/assets/js/modules/docs.js:768 admin/assets/js/modules/minbar.js:504 admin/assets/js/modules/settings.js:173 includes/class-itmms-salahapi.php:284 public/trait-itmms-public-helpers.php:487
 msgid "Jumuah"
 msgstr "الجمعة"
 
@@ -3050,7 +3058,7 @@ msgstr "خطبة الجمعة للخطيب %s"
 msgid "Jumuah language tag"
 msgstr "وسم لغة الجمعة"
 
-#: admin/assets/js/modules/settings.js:117
+#: admin/assets/js/modules/settings.js:118
 msgid "Jumuah Notice"
 msgstr "إعلان الجمعة"
 
@@ -3062,7 +3070,7 @@ msgstr "صلاة الجمعة"
 msgid "Jumuah Sessions"
 msgstr "جلسات الجمعة"
 
-#: admin/assets/js/modules/settings.js:108 includes/elementor/widgets/class-itmms-elementor-jumuah.php:60
+#: admin/assets/js/modules/settings.js:109 includes/elementor/widgets/class-itmms-elementor-jumuah.php:60
 msgid "Jumuah Settings"
 msgstr "إعدادات الجمعة"
 
@@ -3086,7 +3094,7 @@ msgstr "أداة الجمعة معطلة"
 msgid "Jumuah Without Meta"
 msgstr "الجمعة بدون بيانات وصفية"
 
-#: admin/assets/js/modules/docs.js:794 admin/assets/js/modules/settings.js:498
+#: admin/assets/js/modules/docs.js:794 admin/assets/js/modules/settings.js:528
 msgid "June"
 msgstr "يونيو"
 
@@ -3150,7 +3158,7 @@ msgstr "أهم فائدة"
 msgid "Khatib"
 msgstr "الخطيب"
 
-#: admin/assets/js/modules/settings.js:114
+#: admin/assets/js/modules/settings.js:115
 msgid "Khatib Name"
 msgstr "اسم الخطيب"
 
@@ -3158,7 +3166,7 @@ msgstr "اسم الخطيب"
 msgid "Khatib name is required."
 msgstr "اسم الخطيب مطلوب."
 
-#: admin/assets/js/modules/settings.js:115
+#: admin/assets/js/modules/settings.js:116
 msgid "Khatib Photo"
 msgstr "صورة الخطيب"
 
@@ -3174,7 +3182,7 @@ msgstr "ملف الخطيب غير موجود."
 msgid "Khatib profiles"
 msgstr "ملفات الخطباء"
 
-#: admin/assets/js/modules/settings.js:116
+#: admin/assets/js/modules/settings.js:117
 msgid "Khatib Short Bio"
 msgstr "نبذة قصيرة عن الخطيب"
 
@@ -3186,7 +3194,7 @@ msgstr "الخطيب لم يُحدد بعد"
 msgid "Khatib: %s"
 msgstr "الخطيب: %s"
 
-#: admin/assets/js/modules/dashboard.js:439 admin/assets/js/modules/settings.js:396 public/trait-itmms-public-helpers.php:255
+#: admin/assets/js/modules/dashboard.js:439 admin/assets/js/modules/settings.js:424 public/trait-itmms-public-helpers.php:255
 msgid "Khutbah"
 msgstr "الخطبة"
 
@@ -3202,7 +3210,7 @@ msgstr "أرشيف الخطب"
 msgid "Khutbah date is required."
 msgstr "تاريخ الخطبة مطلوب."
 
-#: admin/assets/js/modules/settings.js:113
+#: admin/assets/js/modules/settings.js:114
 msgid "Khutbah Language"
 msgstr "لغة الخطبة"
 
@@ -3218,7 +3226,7 @@ msgstr "تم حفظ الخطبة."
 msgid "Khutbah Search"
 msgstr "البحث في الخطب"
 
-#: admin/assets/js/modules/settings.js:112
+#: admin/assets/js/modules/settings.js:113
 msgid "Khutbah Topic"
 msgstr "موضوع الخطبة"
 
@@ -3234,11 +3242,11 @@ msgstr "موضوع الخطبة…"
 msgid "Khutbah updated."
 msgstr "تم تحديث الخطبة."
 
-#: admin/assets/js/modules/dashboard.js:88 admin/assets/js/modules/settings.js:71 includes/class-itmms-prayer-times.php:517
+#: admin/assets/js/modules/dashboard.js:88 admin/assets/js/modules/settings.js:72 includes/class-itmms-prayer-times.php:517
 msgid "Kuwait"
 msgstr "الكويت"
 
-#: admin/assets/js/modules/settings.js:395
+#: admin/assets/js/modules/settings.js:423
 msgid "Label"
 msgstr "التسمية"
 
@@ -3258,7 +3266,7 @@ msgstr "اللغة: "
 msgid "Languages"
 msgstr "اللغات"
 
-#: admin/assets/js/modules/settings.js:135
+#: admin/assets/js/modules/settings.js:136
 msgid "Large"
 msgstr "كبير"
 
@@ -3266,19 +3274,19 @@ msgstr "كبير"
 msgid "Large lobby-friendly prayer board design. Available in MasjidOS Pro."
 msgstr "تصميم لوحة مواقيت يناسب شاشات المداخل والمصليات الكبيرة. متاح في MasjidOS Pro."
 
-#: admin/assets/js/modules/settings.js:470
+#: admin/assets/js/modules/settings.js:500
 msgid "Large store detected. Prefer one year per import, or clear an old year to keep the site light."
 msgstr "تم اكتشاف مخزن كبير. يُفضل استيراد سنة واحدة في كل مرة، أو مسح سنة قديمة لإبقاء الموقع خفيفًا."
 
-#: admin/assets/js/modules/settings.js:47 admin/assets/js/modules/welcome.js:187
+#: admin/assets/js/modules/settings.js:48 admin/assets/js/modules/welcome.js:187
 msgid "Latitude"
 msgstr "خط العرض"
 
-#: admin/assets/js/modules/settings.js:301
+#: admin/assets/js/modules/settings.js:329
 msgid "Latitude / longitude needed"
 msgstr "خط العرض / خط الطول مطلوب"
 
-#: admin/assets/js/modules/docs.js:362 admin/assets/js/modules/settings.js:159 public/trait-itmms-public-designs.php:247
+#: admin/assets/js/modules/docs.js:362 admin/assets/js/modules/settings.js:160 public/trait-itmms-public-designs.php:247
 msgid "Learn about MasjidOS Pro"
 msgstr "تعرّف على MasjidOS Pro"
 
@@ -3286,7 +3294,7 @@ msgstr "تعرّف على MasjidOS Pro"
 msgid "Learn about Pro"
 msgstr "تعرف على النسخة الاحترافية"
 
-#: admin/assets/js/modules/settings.js:398
+#: admin/assets/js/modules/settings.js:426
 msgid "Leave blank if your masjid has only one Jumuah."
 msgstr "اتركه فارغًا إذا كان لمسجدك جمعة واحدة فقط."
 
@@ -3326,7 +3334,7 @@ msgstr "مكّن المصلين من إرسال أسئلة إسلامية من �
 msgid "Library"
 msgstr "المكتبة"
 
-#: admin/assets/js/modules/settings.js:129
+#: admin/assets/js/modules/settings.js:130
 msgid "Light Mode (Teal & Slate)"
 msgstr "الوضع الفاتح (أزرق مخضر ورمادي)"
 
@@ -3429,7 +3437,7 @@ msgstr "استمع إلى النطق"
 msgid "Live now"
 msgstr "مباشر الآن"
 
-#: admin/assets/js/app.js:1663
+#: admin/assets/js/app.js:1730
 msgid "Live overview for your masjid operations."
 msgstr "نظرة مباشرة على عمليات مسجدك."
 
@@ -3445,7 +3453,7 @@ msgstr "معاينة مباشرة"
 msgid "Live Ticker (Marquee)"
 msgstr "شريط متحرك مباشر"
 
-#: admin/assets/js/modules/settings.js:515 admin/assets/js/modules/settings.js:948
+#: admin/assets/js/modules/settings.js:545 admin/assets/js/modules/settings.js:978
 msgid "Loading prayer schedule..."
 msgstr "جارٍ تحميل جدول الصلاة..."
 
@@ -3453,11 +3461,11 @@ msgstr "جارٍ تحميل جدول الصلاة..."
 msgid "Loading preview…"
 msgstr "جارٍ تحميل المعاينة…"
 
-#: admin/assets/js/modules/dashboard.js:482 admin/assets/js/modules/settings.js:273 public/trait-itmms-public-helpers.php:156 public/trait-itmms-public-helpers.php:327 public/trait-itmms-public-helpers.php:455
+#: admin/assets/js/modules/dashboard.js:482 admin/assets/js/modules/settings.js:301 public/trait-itmms-public-helpers.php:156 public/trait-itmms-public-helpers.php:327 public/trait-itmms-public-helpers.php:455
 msgid "Local calculation"
 msgstr "حساب محلي"
 
-#: admin/assets/js/modules/settings.js:60
+#: admin/assets/js/modules/settings.js:61
 msgid "Local Calculation (Offline)"
 msgstr "حساب محلي (دون اتصال)"
 
@@ -3469,11 +3477,11 @@ msgstr "الموقع"
 msgid "Location & Timezone"
 msgstr "الموقع والمنطقة الزمنية"
 
-#: admin/class-itmms-admin.php:483
+#: admin/class-itmms-admin.php:491
 msgid "Location & timezone configured"
 msgstr "تم ضبط الموقع والمنطقة الزمنية"
 
-#: admin/assets/js/app.js:995
+#: admin/assets/js/app.js:1036
 msgid "Location detected and coordinates updated."
 msgstr "تم تحديد الموقع وتحديث الإحداثيات."
 
@@ -3481,19 +3489,19 @@ msgstr "تم تحديد الموقع وتحديث الإحداثيات."
 msgid "Location not set."
 msgstr "لم يتم تحديد الموقع."
 
-#: admin/assets/js/modules/settings.js:48 admin/assets/js/modules/welcome.js:188
+#: admin/assets/js/modules/settings.js:49 admin/assets/js/modules/welcome.js:188
 msgid "Longitude"
 msgstr "خط الطول"
 
-#: admin/assets/js/modules/settings.js:143
+#: admin/assets/js/modules/settings.js:144
 msgid "Lower = faster continuous ticker scroll (3 to 30)."
 msgstr "الأقل = تمرير أسرع للشريط المتواصل (من 3 إلى 30)."
 
-#: admin/assets/js/modules/dashboard.js:105 admin/assets/js/modules/dashboard.js:551 admin/assets/js/modules/dashboard.js:56 admin/assets/js/modules/settings.js:1016 admin/assets/js/modules/settings.js:102 admin/assets/js/modules/settings.js:294 admin/assets/js/modules/settings.js:866 admin/assets/js/modules/settings.js:93 admin/assets/js/modules/welcome.js:218 admin/assets/js/modules/welcome.js:295 admin/assets/js/modules/welcome.js:40
+#: admin/assets/js/modules/dashboard.js:105 admin/assets/js/modules/dashboard.js:551 admin/assets/js/modules/dashboard.js:56 admin/assets/js/modules/settings.js:103 admin/assets/js/modules/settings.js:1046 admin/assets/js/modules/settings.js:322 admin/assets/js/modules/settings.js:896 admin/assets/js/modules/settings.js:94 admin/assets/js/modules/welcome.js:218 admin/assets/js/modules/welcome.js:295 admin/assets/js/modules/welcome.js:40
 msgid "Maghrib"
 msgstr "المغرب"
 
-#: admin/assets/js/modules/settings.js:398
+#: admin/assets/js/modules/settings.js:426
 msgid "Main Friday jamaat shown in the public widget."
 msgstr "جماعة الجمعة الرئيسية المعروضة في الأداة العامة."
 
@@ -3517,7 +3525,7 @@ msgstr "يجعل الأداة أقصر بصريًا"
 msgid "Manage"
 msgstr "إدارة"
 
-#: admin/assets/js/app.js:1653
+#: admin/assets/js/app.js:1720
 msgid "Manage khatib profiles and the Friday roster."
 msgstr "أدر ملفات الخطباء وجدول الجمعة."
 
@@ -3533,11 +3541,11 @@ msgstr "إدارة الإعلانات"
 msgid "Management"
 msgstr "الإدارة"
 
-#: admin/assets/js/modules/settings.js:920
+#: admin/assets/js/modules/settings.js:950
 msgid "Manual Override"
 msgstr "تجاوز يدوي"
 
-#: admin/assets/js/modules/settings.js:920
+#: admin/assets/js/modules/settings.js:950
 msgid "Manual override or imported CSV"
 msgstr "تجاوز يدوي أو CSV مستورد"
 
@@ -3545,7 +3553,7 @@ msgstr "تجاوز يدوي أو CSV مستورد"
 msgid "Manual override removed. Reverted to calculated schedule."
 msgstr "أُزيل التجاوز اليدوي. تمت العودة إلى الجدول المحسوب."
 
-#: admin/assets/js/modules/docs.js:791 admin/assets/js/modules/settings.js:495
+#: admin/assets/js/modules/docs.js:791 admin/assets/js/modules/settings.js:525
 msgid "March"
 msgstr "مارس"
 
@@ -3581,7 +3589,7 @@ msgstr "ملف المسجد"
 msgid "Masjid Setup Checklist"
 msgstr "قائمة إعداد المسجد"
 
-#: admin/class-itmms-admin.php:504
+#: admin/class-itmms-admin.php:512
 msgid "Masjid Setup Progress"
 msgstr "تقدم إعداد المسجد"
 
@@ -3593,7 +3601,7 @@ msgstr "MasjidOS"
 msgid "MasjidOS - Activation Error"
 msgstr "MasjidOS - خطأ في التفعيل"
 
-#: admin/class-itmms-admin.php:467
+#: admin/class-itmms-admin.php:475
 msgid "MasjidOS — Prayer Times & Setup Checklist"
 msgstr "MasjidOS — مواقيت الصلاة وقائمة الإعداد"
 
@@ -3609,7 +3617,7 @@ msgstr "مقالات MasjidOS"
 msgid "MasjidOS Audio Quran"
 msgstr "MasjidOS القرآن الصوتي"
 
-#: admin/assets/js/modules/settings.js:334
+#: admin/assets/js/modules/settings.js:362
 msgid "MasjidOS calculation timezone (%1$s) does not match your WordPress site settings timezone (%2$s). This can cause widget countdown calculations to be incorrect. Please align them."
 msgstr "المنطقة الزمنية لحساب MasjidOS (%1$s) لا تطابق المنطقة الزمنية في إعدادات موقع ووردبريس (%2$s). قد يؤدي ذلك إلى أخطاء في العد التنازلي للأدوات. يرجى مطابقتهما."
 
@@ -3697,7 +3705,7 @@ msgstr "متطابق مع توقيت ووردبريس"
 msgid "Maximum limit is 20"
 msgstr "الحد الأقصى 20"
 
-#: admin/assets/js/modules/docs.js:793 admin/assets/js/modules/settings.js:497
+#: admin/assets/js/modules/docs.js:793 admin/assets/js/modules/settings.js:527
 msgid "May"
 msgstr "مايو"
 
@@ -3709,7 +3717,7 @@ msgstr "المعنى"
 msgid "Media library unavailable."
 msgstr "مكتبة الوسائط غير متاحة."
 
-#: admin/assets/js/modules/settings.js:525
+#: admin/assets/js/modules/settings.js:555
 msgid "Merge rows by date"
 msgstr "دمج الصفوف حسب التاريخ"
 
@@ -3721,7 +3729,7 @@ msgstr "طريقة الحساب"
 msgid "Method & timetable"
 msgstr "الطريقة والجدول"
 
-#: admin/assets/js/modules/settings.js:345
+#: admin/assets/js/modules/settings.js:373
 msgid "Method tip:"
 msgstr "نصيحة حول الطريقة:"
 
@@ -3729,7 +3737,7 @@ msgstr "نصيحة حول الطريقة:"
 msgid "min"
 msgstr "د"
 
-#: admin/assets/js/app.js:133 admin/assets/js/app.js:1632 admin/assets/js/modules/dashboard.js:393 admin/assets/js/modules/docs.js:33 admin/assets/js/modules/features.js:437 admin/assets/js/modules/features.js:498 public/templates/upcoming-khutbah.php:11
+#: admin/assets/js/app.js:133 admin/assets/js/app.js:1699 admin/assets/js/modules/dashboard.js:393 admin/assets/js/modules/docs.js:33 admin/assets/js/modules/features.js:437 admin/assets/js/modules/features.js:498 public/templates/upcoming-khutbah.php:11
 msgid "Minbar"
 msgstr "المنبر"
 
@@ -3745,27 +3753,27 @@ msgstr "أسئلة وأجوبة المنبر"
 msgid "Minbar shortcode attributes"
 msgstr "سمات رمز المنبر"
 
-#: admin/assets/js/modules/settings.js:381
+#: admin/assets/js/modules/settings.js:409
 msgid "Minutes"
 msgstr "دقائق"
 
-#: admin/assets/js/modules/settings.js:365
+#: admin/assets/js/modules/settings.js:393
 msgid "Minutes after Azan"
 msgstr "دقائق بعد الأذان"
 
-#: admin/assets/js/modules/settings.js:147
+#: admin/assets/js/modules/settings.js:148
 msgid "Minutes after Iqamah to keep the calm “Prayer in progress” screen (5 to 45)."
 msgstr "دقائق بعد الإقامة لإبقاء شاشة «الصلاة جارية» الهادئة (من 5 إلى 45)."
 
-#: admin/assets/js/modules/settings.js:142
+#: admin/assets/js/modules/settings.js:143
 msgid "Minutes before Azan/Iqamah to pulse the countdown (1 to 30)."
 msgstr "دقائق قبل الأذان/الإقامة لنبض العد التنازلي (من 1 إلى 30)."
 
-#: admin/assets/js/modules/settings.js:369
+#: admin/assets/js/modules/settings.js:397
 msgid "Minutes before Sunrise"
 msgstr "دقائق قبل الشروق"
 
-#: admin/assets/js/modules/settings.js:351
+#: admin/assets/js/modules/settings.js:379
 msgid "Minutes, -60 to +60"
 msgstr "دقائق، من -60 إلى +60"
 
@@ -3777,11 +3785,11 @@ msgstr "مشاري راشد العفاسي"
 msgid "Mobile view"
 msgstr "عرض الجوال"
 
-#: admin/assets/js/modules/settings.js:375
+#: admin/assets/js/modules/settings.js:403
 msgid "Mode"
 msgstr "الوضع"
 
-#: admin/assets/js/app.js:128 admin/assets/js/app.js:1679
+#: admin/assets/js/app.js:128 admin/assets/js/app.js:1746
 msgid "Modules"
 msgstr "الوحدات"
 
@@ -3817,7 +3825,7 @@ msgstr "تصميم شهري مدمج"
 msgid "Monthly Prayer Timetable"
 msgstr "جدول مواقيت الصلاة الشهري"
 
-#: admin/assets/js/modules/settings.js:482
+#: admin/assets/js/modules/settings.js:512
 msgid "Monthly Schedule & Manual Day Editor"
 msgstr "الجدول الشهري ومحرر اليوم اليدوي"
 
@@ -3853,7 +3861,7 @@ msgstr "المسجد"
 msgid "Mosque Board"
 msgstr "لوحة المسجد"
 
-#: admin/assets/js/modules/events.js:43
+#: admin/assets/js/modules/events.js:44
 msgid "Mosque calendar"
 msgstr "تقويم المسجد"
 
@@ -3877,11 +3885,11 @@ msgstr "إعلان المسجد"
 msgid "Mosque TV Display"
 msgstr "شاشة عرض المسجد"
 
-#: admin/assets/js/modules/settings.js:428
+#: admin/assets/js/modules/settings.js:457
 msgid "Mosque TV Display Link"
 msgstr "رابط شاشة عرض المسجد"
 
-#: admin/class-itmms-admin.php:487
+#: admin/class-itmms-admin.php:495
 msgid "Mosque TV display previewed"
 msgstr "تمت معاينة شاشة عرض المسجد"
 
@@ -3897,7 +3905,7 @@ msgstr "دفتر دخل ومصروفات متعدد الصناديق مع رمز
 msgid "Muslim"
 msgstr "مسلم"
 
-#: admin/assets/js/modules/dashboard.js:78 admin/assets/js/modules/dashboard.js:79 admin/assets/js/modules/settings.js:65 includes/class-itmms-prayer-times.php:487
+#: admin/assets/js/modules/dashboard.js:78 admin/assets/js/modules/dashboard.js:79 admin/assets/js/modules/settings.js:66 includes/class-itmms-prayer-times.php:487
 msgid "Muslim World League"
 msgstr "رابطة العالم الإسلامي"
 
@@ -3974,7 +3982,7 @@ msgstr "سؤال جديد"
 msgid "New Question Category Name"
 msgstr "اسم تصنيف الأسئلة الجديد"
 
-#: admin/assets/js/modules/settings.js:293
+#: admin/assets/js/modules/settings.js:321
 msgid "Next 7 days preview"
 msgstr "معاينة الأيام السبعة القادمة"
 
@@ -3990,7 +3998,7 @@ msgstr "الشهر التالي"
 msgid "Next prayer"
 msgstr "الصلاة القادمة"
 
-#: admin/assets/js/modules/dashboard.js:384 admin/class-itmms-admin.php:493 public/trait-itmms-public-helpers.php:147
+#: admin/assets/js/modules/dashboard.js:384 admin/class-itmms-admin.php:501 public/trait-itmms-public-helpers.php:147
 msgid "Next Prayer"
 msgstr "الصلاة التالية"
 
@@ -4026,15 +4034,15 @@ msgstr "لم تُنشر مقالات بعد."
 msgid "No duas found"
 msgstr "لا توجد أدعية"
 
-#: admin/assets/js/modules/events.js:57
+#: admin/assets/js/modules/events.js:79
 msgid "No end time"
 msgstr "بلا وقت انتهاء"
 
-#: admin/assets/js/modules/events.js:50
+#: admin/assets/js/modules/events.js:71
 msgid "No events registered yet. Create the first one using the editor."
 msgstr "لا توجد فعاليات مسجلة بعد. أنشئ الأولى باستخدام المحرر."
 
-#: admin/assets/js/modules/announcements.js:60
+#: admin/assets/js/modules/announcements.js:83
 msgid "No expiry"
 msgstr "بلا انتهاء"
 
@@ -4050,7 +4058,7 @@ msgstr "لا يوجد جدول للجمعة بعد. حدد الخطيب والم
 msgid "No hadith available"
 msgstr "لا يوجد حديث"
 
-#: admin/assets/js/modules/settings.js:454 admin/assets/js/modules/settings.js:630
+#: admin/assets/js/modules/settings.js:484 admin/assets/js/modules/settings.js:660
 msgid "No imported timetable yet"
 msgstr "لا يوجد جدول مستورد بعد"
 
@@ -4058,7 +4066,7 @@ msgstr "لا يوجد جدول مستورد بعد"
 msgid "No khutbahs found."
 msgstr "لم يُعثر على خطب."
 
-#: admin/assets/js/modules/events.js:55
+#: admin/assets/js/modules/events.js:77
 msgid "No Location"
 msgstr "بلا موقع"
 
@@ -4078,11 +4086,11 @@ msgstr "لا تتوفر الأسماء"
 msgid "No notes"
 msgstr "لا ملاحظات"
 
-#: admin/assets/js/modules/announcements.js:53
+#: admin/assets/js/modules/announcements.js:75
 msgid "No notices yet. Publish the first update from the editor."
 msgstr "لا توجد إعلانات بعد. انشر أول تحديث من المحرر."
 
-#: admin/assets/js/app.js:1087 admin/assets/js/modules/settings.js:250
+#: admin/assets/js/app.js:1154 admin/assets/js/modules/settings.js:278
 msgid "No photo"
 msgstr "بلا صورة"
 
@@ -4114,7 +4122,7 @@ msgstr "لم يُعثر على أسئلة."
 msgid "No results."
 msgstr "لا توجد نتائج."
 
-#: admin/assets/js/modules/settings.js:383
+#: admin/assets/js/modules/settings.js:411
 msgid "No rounding"
 msgstr "بلا تقريب"
 
@@ -4126,7 +4134,7 @@ msgstr "لا توجد إدخالات في الجدول."
 msgid "No surahs available"
 msgstr "لا توجد سور"
 
-#: admin/assets/js/modules/settings.js:857
+#: admin/assets/js/modules/settings.js:887
 msgid "No timetable entries found for this month."
 msgstr "لم يُعثر على إدخالات جدول لهذا الشهر."
 
@@ -4150,7 +4158,7 @@ msgstr "لا توجد آية"
 msgid "None"
 msgstr "لا يوجد"
 
-#: admin/assets/js/modules/settings.js:134
+#: admin/assets/js/modules/settings.js:135
 msgid "Normal"
 msgstr "عادي"
 
@@ -4166,7 +4174,7 @@ msgstr "غير محدد"
 msgid "Notes"
 msgstr "ملاحظات"
 
-#: admin/assets/js/modules/announcements.js:73 admin/assets/js/modules/dashboard.js:356 public/trait-itmms-public-helpers.php:479
+#: admin/assets/js/modules/announcements.js:96 admin/assets/js/modules/dashboard.js:356 public/trait-itmms-public-helpers.php:479
 msgid "Notice"
 msgstr "إعلان"
 
@@ -4174,7 +4182,7 @@ msgstr "إعلان"
 msgid "Notice Banner"
 msgstr "شريط إعلان"
 
-#: admin/assets/js/modules/announcements.js:46
+#: admin/assets/js/modules/announcements.js:47
 msgid "Notice library"
 msgstr "مكتبة الإعلانات"
 
@@ -4190,7 +4198,7 @@ msgstr "الإعلان غير موجود."
 msgid "Notice Pill"
 msgstr "شارة الإعلان"
 
-#: admin/assets/js/app.js:905
+#: admin/assets/js/app.js:946
 msgid "Notice published."
 msgstr "تم نشر الإعلان."
 
@@ -4206,7 +4214,7 @@ msgstr "شريط الإعلانات المتحرك"
 msgid "Notice title is required."
 msgstr "عنوان الإعلان مطلوب."
 
-#: admin/assets/js/app.js:905
+#: admin/assets/js/app.js:946
 msgid "Notice updated."
 msgstr "تم تحديث الإعلان."
 
@@ -4222,7 +4230,7 @@ msgstr "الإعلانات"
 msgid "Notices Widget"
 msgstr "ودجت الإعلانات"
 
-#: admin/assets/js/modules/docs.js:799 admin/assets/js/modules/settings.js:503
+#: admin/assets/js/modules/docs.js:799 admin/assets/js/modules/settings.js:533
 msgid "November"
 msgstr "نوفمبر"
 
@@ -4270,13 +4278,17 @@ msgstr "اللهم إنك عفو تحب العفو فاعف عني"
 msgid "Occasion"
 msgstr "المناسبة"
 
-#: admin/assets/js/modules/docs.js:798 admin/assets/js/modules/settings.js:502
+#: admin/assets/js/modules/docs.js:798 admin/assets/js/modules/settings.js:532
 msgid "October"
 msgstr "أكتوبر"
 
 #: admin/assets/js/modules/dashboard.js:520 public/trait-itmms-public-helpers.php:160 public/trait-itmms-public-helpers.php:333 public/trait-itmms-public-helpers.php:437
 msgid "Offsets"
 msgstr "الفوارق الزمنية"
+
+#: admin/assets/js/modules/settings.js:254
+msgid "Olive"
+msgstr "زيتوني"
 
 #: includes/class-itmms-education.php:274
 msgid "One-line summary for readers"
@@ -4286,7 +4298,7 @@ msgstr "ملخص من سطر واحد للقراء"
 msgid "One-line summary shown above the article."
 msgstr "ملخص من سطر واحد يظهر فوق المقال."
 
-#: admin/assets/js/modules/events.js:30 admin/assets/js/modules/events.js:66
+#: admin/assets/js/modules/events.js:30 admin/assets/js/modules/events.js:55 admin/assets/js/modules/events.js:88
 msgid "Ongoing"
 msgstr "جارٍ"
 
@@ -4334,7 +4346,7 @@ msgstr "فتح الإعلانات"
 msgid "Open Articles"
 msgstr "فتح المقالات"
 
-#: admin/assets/js/modules/settings.js:433
+#: admin/assets/js/modules/settings.js:462
 msgid "Open Display"
 msgstr "فتح الشاشة"
 
@@ -4350,11 +4362,11 @@ msgstr "فتح الفعاليات"
 msgid "Open Features, pick Prayer Times, copy the shortcode, and paste it on a WordPress page."
 msgstr "افتح الميزات، واختر مواقيت الصلاة، وانسخ الرمز القصير، والصقه في صفحة ووردبريس."
 
-#: admin/assets/js/modules/settings.js:321
+#: admin/assets/js/modules/settings.js:349
 msgid "Open Google Maps"
 msgstr "فتح خرائط جوجل"
 
-#: admin/assets/js/modules/settings.js:315
+#: admin/assets/js/modules/settings.js:343
 msgid "Open Google Maps and search your masjid name or address."
 msgstr "افتح خرائط جوجل وابحث عن اسم مسجدك أو عنوانه."
 
@@ -4362,7 +4374,7 @@ msgstr "افتح خرائط جوجل وابحث عن اسم مسجدك أو عن
 msgid "Open in Pro"
 msgstr "فتح في Pro"
 
-#: admin/class-itmms-admin.php:538
+#: admin/class-itmms-admin.php:546
 msgid "Open MasjidOS"
 msgstr "افتح MasjidOS"
 
@@ -4402,7 +4414,7 @@ msgstr "فتح الرابط الأصلي"
 msgid "Open the fullscreen digital clock & jamaat board designed for lobby or prayer hall screens."
 msgstr "افتح الساعة الرقمية بملء الشاشة ولوحة الجماعة المصممة لشاشات الردهة أو قاعة الصلاة."
 
-#: admin/assets/js/modules/settings.js:429
+#: admin/assets/js/modules/settings.js:458
 msgid "Open this URL on your mosque TV, monitor, or display screen to show a beautiful fullscreen board with real-time clock, prayer table, countdown, and announcements."
 msgstr "افتح هذا الرابط على شاشة المسجد أو الشاشة المخصصة لعرض لوحة جميلة بملء الشاشة مع ساعة فورية وجدول الصلاة والعد التنازلي والإعلانات."
 
@@ -4470,7 +4482,7 @@ msgstr "تجاوز اختياري للتخطيط، مثل /masjidos-display/?lay
 msgid "Optional pronunciation audio URL."
 msgstr "رابط صوتي اختياري للنطق."
 
-#: admin/assets/js/modules/settings.js:117
+#: admin/assets/js/modules/settings.js:118
 msgid "Optional public note, for example: Please arrive early."
 msgstr "ملاحظة عامة اختيارية، مثل: يرجى الحضور مبكرًا."
 
@@ -4510,11 +4522,11 @@ msgstr "اختياري. مثال: الفقه، العقيدة، السيرة"
 msgid "Optional. Uses the same timezone."
 msgstr "اختياري. يستخدم المنطقة الزمنية نفسها."
 
-#: admin/assets/js/modules/settings.js:435
+#: admin/assets/js/modules/settings.js:464
 msgid "or"
 msgstr "أو"
 
-#: admin/assets/js/app.js:1686
+#: admin/assets/js/app.js:1753
 msgid "Organized setup panels for masjid profile, prayer times, Iqamah, and Jumuah."
 msgstr "لوحات إعداد منظمة لملف المسجد ومواقيت الصلاة والإقامة والجمعة."
 
@@ -4546,11 +4558,11 @@ msgstr "تم حفظ المخطط."
 msgid "Outlook"
 msgstr "أوتلوك"
 
-#: admin/assets/js/modules/settings.js:1029
+#: admin/assets/js/modules/settings.js:1059
 msgid "Override Azan and Iqamah times for this day. Leave Iqamah empty if automatic rule should apply."
 msgstr "تجاوز أوقات الأذان والإقامة لهذا اليوم. اترك الإقامة فارغة إذا أردت تطبيق القاعدة التلقائية."
 
-#: admin/assets/js/modules/settings.js:435
+#: admin/assets/js/modules/settings.js:464
 msgid "Override layout, theme, language, and font size in the URL, for example: "
 msgstr "تجاوز التخطيط والسمة واللغة وحجم الخط في الرابط، مثل: "
 
@@ -4574,7 +4586,7 @@ msgstr "التصنيف الأب:"
 msgid "Park future topic ideas before they are assigned to a Friday."
 msgstr "احتفظ بأفكار موضوعات مستقبلية قبل إسنادها إلى جمعة."
 
-#: admin/assets/js/modules/events.js:67
+#: admin/assets/js/modules/events.js:56 admin/assets/js/modules/events.js:89
 msgid "Past"
 msgstr "سابق"
 
@@ -4582,7 +4594,7 @@ msgstr "سابق"
 msgid "Paste [masjidos_prayer_times] anywhere, or use our 16 Gutenberg blocks & 7 Elementor widgets."
 msgstr "الصق [masjidos_prayer_times] في أي مكان، أو استخدم 16 كتلة جوتنبرج و7 أدوات إلمنتور."
 
-#: admin/assets/js/modules/settings.js:318
+#: admin/assets/js/modules/settings.js:346
 msgid "Paste the first number into Latitude and the second number into Longitude."
 msgstr "الصق الرقم الأول في خط العرض والرقم الثاني في خط الطول."
 
@@ -4614,7 +4626,7 @@ msgstr "الهاتف"
 msgid "Photo"
 msgstr "صورة"
 
-#: admin/assets/js/modules/settings.js:234
+#: admin/assets/js/modules/settings.js:235
 msgid "Pick a common zone or type any valid IANA timezone."
 msgstr "اختر منطقة شائعة أو اكتب أي منطقة زمنية صالحة من IANA."
 
@@ -4642,11 +4654,11 @@ msgstr "خطّط لجمعة"
 msgid "Plan date and topic are required."
 msgstr "تاريخ الخطة وموضوعها مطلوبان."
 
-#: admin/assets/js/app.js:1641
+#: admin/assets/js/app.js:1708
 msgid "Plan upcoming topics around Islamic days and seasons."
 msgstr "خطّط للموضوعات القادمة حول الأيام والمواسم الإسلامية."
 
-#: admin/assets/js/app.js:1633
+#: admin/assets/js/app.js:1700
 msgid "Plan, write, and archive Friday khutbahs — profiles, schedule, and references in one place."
 msgstr "خطّط واكتب وأرشف خطب الجمعة — الملفات والجدول والمراجع في مكان واحد."
 
@@ -4666,7 +4678,7 @@ msgstr "الموضوعات المخطط لها"
 msgid "Planned Topics"
 msgstr "المواضيع المجدولة"
 
-#: admin/assets/js/app.js:137 admin/assets/js/app.js:1640 admin/assets/js/modules/docs.js:907
+#: admin/assets/js/app.js:137 admin/assets/js/app.js:1707 admin/assets/js/modules/docs.js:907
 msgid "Planner"
 msgstr "المخطط"
 
@@ -4718,7 +4730,7 @@ msgstr "الصلاة"
 msgid "Prayer Block"
 msgstr "كتلة الصلاة"
 
-#: admin/assets/js/modules/settings.js:58
+#: admin/assets/js/modules/settings.js:59
 msgid "Prayer Calculation"
 msgstr "حساب أوقات الصلاة"
 
@@ -4734,7 +4746,7 @@ msgstr "لون أسماء الصلوات"
 msgid "Prayer Settings"
 msgstr "إعدادات الصلاة"
 
-#: admin/assets/js/app.js:130 admin/assets/js/app.js:1683 admin/assets/js/modules/dashboard.js:395 admin/assets/js/modules/dashboard.js:406
+#: admin/assets/js/app.js:130 admin/assets/js/app.js:1750 admin/assets/js/modules/dashboard.js:395 admin/assets/js/modules/dashboard.js:406
 msgid "Prayer Setup"
 msgstr "إعداد الصلاة"
 
@@ -4742,7 +4754,7 @@ msgstr "إعداد الصلاة"
 msgid "Prayer shortcode attributes"
 msgstr "سمات رمز الصلاة"
 
-#: admin/assets/js/modules/settings.js:88
+#: admin/assets/js/modules/settings.js:89
 msgid "Prayer Time Adjustments"
 msgstr "تعديلات مواقيت الصلاة"
 
@@ -4750,11 +4762,11 @@ msgstr "تعديلات مواقيت الصلاة"
 msgid "Prayer Time Digits Color"
 msgstr "لون أرقام مواقيت الصلاة"
 
-#: admin/assets/js/modules/settings.js:59
+#: admin/assets/js/modules/settings.js:60
 msgid "Prayer Time Source"
 msgstr "مصدر مواقيت الصلاة"
 
-#: admin/assets/js/block-editor.js:107 admin/assets/js/modules/docs.js:563 includes/class-itmms-settings.php:237 includes/elementor/widgets/class-itmms-elementor-prayer-times.php:32 public/class-itmms-public.php:80 public/trait-itmms-public-blocks.php:35 public/trait-itmms-public-helpers.php:146
+#: admin/assets/js/block-editor.js:107 admin/assets/js/modules/docs.js:563 includes/class-itmms-settings.php:239 includes/elementor/widgets/class-itmms-elementor-prayer-times.php:32 public/class-itmms-public.php:80 public/trait-itmms-public-blocks.php:35 public/trait-itmms-public-helpers.php:146
 msgid "Prayer Times"
 msgstr "أوقات الصلاة"
 
@@ -4775,7 +4787,7 @@ msgstr "منشئ مواقيت الصلاة"
 msgid "Prayer Times is disabled"
 msgstr "أوقات الصلاة معطلة"
 
-#: admin/class-itmms-admin.php:485
+#: admin/class-itmms-admin.php:493
 msgid "Prayer times page published"
 msgstr "تم نشر صفحة مواقيت الصلاة"
 
@@ -4783,7 +4795,7 @@ msgstr "تم نشر صفحة مواقيت الصلاة"
 msgid "Prayer Times Widget"
 msgstr "ودجت مواقيت الصلاة"
 
-#: admin/assets/js/modules/settings.js:142
+#: admin/assets/js/modules/settings.js:143
 msgid "Pre-prayer Alert"
 msgstr "تنبيه ما قبل الصلاة"
 
@@ -4839,7 +4851,7 @@ msgstr "طباعة"
 msgid "Priority"
 msgstr "الأولوية"
 
-#: admin/assets/js/modules/announcements.js:60
+#: admin/assets/js/modules/announcements.js:83
 msgid "Priority %s"
 msgstr "الأولوية %s"
 
@@ -4851,7 +4863,7 @@ msgstr "خاص"
 msgid "Private questions stay hidden from public widgets and search."
 msgstr "تبقى الأسئلة الخاصة مخفية عن الأدوات العامة والبحث."
 
-#: admin/assets/js/app.js:455 admin/assets/js/app.js:460 admin/assets/js/modules/dashboard.js:212 admin/assets/js/modules/docs.js:42 admin/assets/js/modules/features.js:438 admin/assets/js/modules/features.js:500 admin/assets/js/modules/settings.js:174
+#: admin/assets/js/app.js:455 admin/assets/js/app.js:460 admin/assets/js/modules/dashboard.js:212 admin/assets/js/modules/docs.js:42 admin/assets/js/modules/features.js:438 admin/assets/js/modules/features.js:500 admin/assets/js/modules/settings.js:175
 msgid "Pro"
 msgstr "احترافي"
 
@@ -4883,7 +4895,7 @@ msgstr "أدوات Pro (عند التثبيت)"
 msgid "Pro-safe Designs"
 msgstr "تصاميم آمنة مع Pro"
 
-#: admin/assets/js/modules/settings.js:171
+#: admin/assets/js/modules/settings.js:172
 msgid "Profile"
 msgstr "الملف"
 
@@ -4955,7 +4967,7 @@ msgstr "منشور"
 msgid "Q&A Settings"
 msgstr "إعدادات الأسئلة والأجوبة"
 
-#: admin/assets/js/modules/dashboard.js:87 admin/assets/js/modules/settings.js:70 includes/class-itmms-prayer-times.php:512
+#: admin/assets/js/modules/dashboard.js:87 admin/assets/js/modules/settings.js:71 includes/class-itmms-prayer-times.php:512
 msgid "Qatar"
 msgstr "قطر"
 
@@ -5003,15 +5015,15 @@ msgstr "تُراجع الأسئلة قبل ظهور الإجابات للعام�
 msgid "Questions are saved as pending in MasjidOS > Ask the Imam"
 msgstr "تُحفظ الأسئلة قيد الانتظار في MasjidOS > اسأل الإمام"
 
-#: admin/assets/js/modules/settings.js:146
+#: admin/assets/js/modules/settings.js:147
 msgid "Quiet / Salah mode (pause slides & ticker after Iqamah)"
 msgstr "وضع هادئ / الصلاة (إيقاف الشرائح والشريط بعد الإقامة)"
 
-#: admin/assets/js/modules/settings.js:147
+#: admin/assets/js/modules/settings.js:148
 msgid "Quiet Duration"
 msgstr "مدة الهدوء"
 
-#: admin/assets/js/modules/settings.js:435
+#: admin/assets/js/modules/settings.js:464
 msgid "Quiet mode: "
 msgstr "الوضع الهادئ: "
 
@@ -5118,7 +5130,7 @@ msgstr "يقرأ جدول المنبر للجمعة القادمة"
 msgid "Reads the Minbar roster for the next Friday"
 msgstr "يقرأ جدول الخطباء في المنبر للجمعة القادمة"
 
-#: admin/assets/js/modules/announcements.js:46
+#: admin/assets/js/modules/announcements.js:47
 msgid "Recent announcements"
 msgstr "أحدث الإعلانات"
 
@@ -5142,11 +5154,11 @@ msgstr "المرجع"
 msgid "Reference such as Quran 2:201 or Bukhari."
 msgstr "مرجع مثل القرآن 2:201 أو البخاري."
 
-#: admin/assets/js/app.js:138 admin/assets/js/app.js:1644 admin/assets/js/modules/docs.js:911
+#: admin/assets/js/app.js:138 admin/assets/js/app.js:1711 admin/assets/js/modules/docs.js:911
 msgid "References"
 msgstr "المراجع"
 
-#: admin/assets/js/modules/settings.js:510
+#: admin/assets/js/modules/settings.js:540
 msgid "Refresh Grid"
 msgstr "تحديث الشبكة"
 
@@ -5158,15 +5170,15 @@ msgstr "يتحدث تلقائيًا كل يوم"
 msgid "Relief from anxiety and sadness"
 msgstr "الفرج من الهم والحزن"
 
-#: admin/assets/js/modules/minbar.js:354 admin/assets/js/modules/settings.js:255
+#: admin/assets/js/modules/minbar.js:354 admin/assets/js/modules/settings.js:283
 msgid "Remove"
 msgstr "إزالة"
 
-#: admin/assets/js/modules/settings.js:792
+#: admin/assets/js/modules/settings.js:822
 msgid "Remove all imported days for %s?"
 msgstr "إزالة جميع الأيام المستوردة لـ %s؟"
 
-#: admin/assets/js/modules/settings.js:812
+#: admin/assets/js/modules/settings.js:842
 msgid "Remove all imported timetable days?"
 msgstr "إزالة جميع أيام الجدول المستوردة؟"
 
@@ -5178,7 +5190,7 @@ msgstr "تكرار"
 msgid "Repeat Count"
 msgstr "عدد التكرار"
 
-#: admin/assets/js/modules/settings.js:526
+#: admin/assets/js/modules/settings.js:556
 msgid "Replace all imported days"
 msgstr "استبدال جميع الأيام المستوردة"
 
@@ -5198,19 +5210,19 @@ msgstr "إعادة ضبط العداد"
 msgid "Results"
 msgstr "النتائج"
 
-#: admin/assets/js/modules/settings.js:927
+#: admin/assets/js/modules/settings.js:957
 msgid "Revert"
 msgstr "إرجاع"
 
-#: admin/assets/js/modules/settings.js:982
+#: admin/assets/js/modules/settings.js:1012
 msgid "Revert prayer schedule for %s back to calculated engine?"
 msgstr "إرجاع جدول الصلاة ليوم %s إلى المحرك المحسوب؟"
 
-#: admin/assets/js/modules/settings.js:927
+#: admin/assets/js/modules/settings.js:957
 msgid "Revert to calculation engine"
 msgstr "إرجاع إلى محرك الحساب"
 
-#: admin/assets/js/modules/settings.js:986
+#: admin/assets/js/modules/settings.js:1016
 msgid "Reverting day..."
 msgstr "جارٍ إرجاع اليوم..."
 
@@ -5222,7 +5234,7 @@ msgstr "مراجعة"
 msgid "Review submitted questions, write answers, and mark safe answers as public."
 msgstr "راجع الأسئلة المرسلة، واكتب الإجابات، وعلّم الإجابات المناسبة كعامة."
 
-#: admin/assets/js/modules/settings.js:316
+#: admin/assets/js/modules/settings.js:344
 msgid "Right-click the exact masjid location on the map."
 msgstr "انقر بزر الفأرة الأيمن على موقع المسجد بدقة على الخريطة."
 
@@ -5230,21 +5242,29 @@ msgstr "انقر بزر الفأرة الأيمن على موقع المسجد �
 msgid "Roster"
 msgstr "الجدول"
 
-#: admin/assets/js/modules/settings.js:144
+#: admin/assets/js/modules/settings.js:145
 msgid "Rotate slides (prayer board → notices → Jumuah)"
 msgstr "تدوير الشرائح (لوحة الصلاة ← الإعلانات ← الجمعة)"
 
-#: admin/assets/js/modules/settings.js:382
+#: admin/assets/js/modules/settings.js:410
 msgid "Round Azan"
 msgstr "تقريب الأذان"
 
-#: admin/assets/js/modules/settings.js:529
+#: admin/assets/js/modules/settings.js:251
+msgid "Royal Navy"
+msgstr "أزرق ملكي"
+
+#: admin/assets/js/modules/settings.js:559
 msgid "Sample CSV"
 msgstr "CSV نموذجي"
 
-#: admin/assets/js/modules/settings.js:757
+#: admin/assets/js/modules/settings.js:787
 msgid "Sample download failed."
 msgstr "فشل تنزيل النموذج."
+
+#: admin/assets/js/modules/settings.js:252
+msgid "Sapphire"
+msgstr "ياقوتي"
 
 #: admin/assets/js/modules/minbar.js:200
 msgid "Save"
@@ -5266,7 +5286,7 @@ msgstr "حفظ والتالي: النشر والشاشة ←"
 msgid "Save outline to archive"
 msgstr "حفظ المخطط في الأرشيف"
 
-#: admin/assets/js/modules/settings.js:1057
+#: admin/assets/js/modules/settings.js:1087
 msgid "Save Override"
 msgstr "حفظ التجاوز"
 
@@ -5282,11 +5302,11 @@ msgstr "حفظ الخطة"
 msgid "Save profile"
 msgstr "حفظ الملف"
 
-#: admin/assets/js/modules/settings.js:190
+#: admin/assets/js/modules/settings.js:191
 msgid "Save Settings"
 msgstr "حفظ الإعدادات"
 
-#: admin/assets/js/app.js:1739 admin/assets/js/app.js:292
+#: admin/assets/js/app.js:1806 admin/assets/js/app.js:292
 msgid "Saved"
 msgstr "تم الحفظ"
 
@@ -5294,7 +5314,7 @@ msgstr "تم الحفظ"
 msgid "Saved khutbahs"
 msgstr "الخطب المحفوظة"
 
-#: admin/assets/js/modules/settings.js:1107
+#: admin/assets/js/modules/settings.js:1137
 msgid "Saved successfully!"
 msgstr "تم الحفظ بنجاح!"
 
@@ -5302,15 +5322,19 @@ msgstr "تم الحفظ بنجاح!"
 msgid "Saves dismissal status in session storage to avoid repeating"
 msgstr "يحفظ حالة الإغلاق في تخزين الجلسة لتجنب التكرار"
 
-#: admin/assets/js/modules/settings.js:1080
+#: admin/assets/js/modules/settings.js:1110
 msgid "Saving override..."
 msgstr "جارٍ حفظ التجاوز..."
 
-#: admin/assets/js/app.js:1700 admin/assets/js/app.js:849 admin/assets/js/app.js:891 admin/assets/js/modules/minbar.js:1180 admin/assets/js/modules/minbar.js:1468 admin/assets/js/modules/minbar.js:951 admin/assets/js/modules/welcome.js:430
+#: admin/assets/js/app.js:1767 admin/assets/js/app.js:890 admin/assets/js/app.js:932 admin/assets/js/modules/minbar.js:1180 admin/assets/js/modules/minbar.js:1468 admin/assets/js/modules/minbar.js:951 admin/assets/js/modules/welcome.js:430
 msgid "Saving..."
 msgstr "جارٍ الحفظ..."
 
-#: admin/assets/js/app.js:140 admin/assets/js/app.js:1652 admin/assets/js/modules/docs.js:906
+#: admin/assets/js/modules/settings.js:466
+msgid "Scan on TV / Tablet"
+msgstr "امسح عبر التلفاز / الجهاز اللوحي"
+
+#: admin/assets/js/app.js:140 admin/assets/js/app.js:1719 admin/assets/js/modules/docs.js:906
 msgid "Schedule"
 msgstr "الجدول"
 
@@ -5322,19 +5346,19 @@ msgstr "جدولة جمعة"
 msgid "Schedule entry not found."
 msgstr "إدخال الجدول غير موجود."
 
-#: admin/assets/js/app.js:1671
+#: admin/assets/js/app.js:1738
 msgid "Schedule special lectures, community gatherings, Eid prayers, or charity events."
 msgstr "جدول المحاضرات الخاصة والتجمعات المجتمعية وصلوات العيد وفعاليات الخير."
 
-#: admin/assets/js/modules/announcements.js:31 admin/assets/js/modules/announcements.js:79 public/templates/upcoming-khutbah.php:15
+#: admin/assets/js/modules/announcements.js:102 admin/assets/js/modules/announcements.js:31 admin/assets/js/modules/announcements.js:58 public/templates/upcoming-khutbah.php:15
 msgid "Scheduled"
 msgstr "مجدول"
 
-#: admin/assets/js/modules/events.js:43
+#: admin/assets/js/modules/events.js:44
 msgid "Scheduled events"
 msgstr "الفعاليات المجدولة"
 
-#: includes/class-itmms-settings.php:238
+#: includes/class-itmms-settings.php:240
 msgid "Scheduled notices, public list, ticker"
 msgstr "إعلانات مجدولة وقائمة عامة وشريط متحرك"
 
@@ -5366,6 +5390,10 @@ msgstr "بحث في تصنيفات الأدعية"
 msgid "Search Duas"
 msgstr "بحث في الأدعية"
 
+#: admin/assets/js/modules/events.js:59
+msgid "Search events..."
+msgstr "ابحث في الفعاليات..."
+
 #: admin/assets/js/modules/docs.js:108
 msgid "Search for MasjidOS blocks when you prefer a block instead of manually pasting a shortcode."
 msgstr "ابحث عن كتل MasjidOS عندما تفضل كتلة بدل لصق الرمز القصير يدويًا."
@@ -5385,6 +5413,10 @@ msgstr "ابحث في الخطب (الموضوع، الخطيب)..."
 #: public/templates/khutbah-search.php:12
 msgid "Search khutbahs…"
 msgstr "ابحث في الخطب…"
+
+#: admin/assets/js/modules/announcements.js:63
+msgid "Search notices..."
+msgstr "ابحث في الإعلانات..."
 
 #: includes/class-itmms-ask-imam.php:61
 msgid "Search Question Categories"
@@ -5410,7 +5442,7 @@ msgstr "ابحث في الموضوع والخطيب والوسوم…"
 msgid "Search verses, hadith, duas…"
 msgstr "ابحث في الآيات والأحاديث والأدعية…"
 
-#: admin/assets/js/app.js:1637
+#: admin/assets/js/app.js:1704
 msgid "Search, edit, and reuse past khutbahs."
 msgstr "ابحث في الخطب السابقة وعدّلها وأعد استخدامها."
 
@@ -5430,7 +5462,7 @@ msgstr "يبحث في أرشيف المنبر العام"
 msgid "Second argument — deepen the theme."
 msgstr "الحجة الثانية — عمّق الموضوع."
 
-#: admin/assets/js/modules/settings.js:111 admin/assets/js/modules/settings.js:420 public/trait-itmms-public-helpers.php:258
+#: admin/assets/js/modules/settings.js:112 admin/assets/js/modules/settings.js:448 public/trait-itmms-public-helpers.php:258
 msgid "Second Jumuah"
 msgstr "الجمعة الثانية"
 
@@ -5438,7 +5470,7 @@ msgstr "الجمعة الثانية"
 msgid "Second khutbah"
 msgstr "الخطبة الثانية"
 
-#: admin/assets/js/modules/settings.js:145
+#: admin/assets/js/modules/settings.js:146
 msgid "Seconds between slides (6 to 60)."
 msgstr "ثوانٍ بين الشرائح (من 6 إلى 60)."
 
@@ -5454,7 +5486,7 @@ msgstr "طلب المغفرة"
 msgid "Seerah"
 msgstr "السيرة"
 
-#: admin/assets/js/app.js:1526
+#: admin/assets/js/app.js:1593
 msgid "Select"
 msgstr "اختيار"
 
@@ -5474,15 +5506,15 @@ msgstr "اختر التصنيف"
 msgid "Select Content Module"
 msgstr "اختر وحدة المحتوى"
 
-#: admin/assets/js/modules/settings.js:252
+#: admin/assets/js/modules/settings.js:280
 msgid "Select from Media Library or paste image URL"
 msgstr "اختر من مكتبة الوسائط أو الصق رابط الصورة"
 
-#: admin/assets/js/app.js:1197
+#: admin/assets/js/app.js:1264
 msgid "Select Khatib Photo"
 msgstr "اختيار صورة الخطيب"
 
-#: admin/assets/js/modules/settings.js:491
+#: admin/assets/js/modules/settings.js:521
 msgid "Select Month"
 msgstr "اختر الشهر"
 
@@ -5494,7 +5526,7 @@ msgstr "اختيار PDF"
 msgid "Select photo"
 msgstr "اختيار صورة"
 
-#: admin/assets/js/modules/settings.js:254
+#: admin/assets/js/modules/settings.js:282
 msgid "Select Photo"
 msgstr "اختيار صورة"
 
@@ -5502,7 +5534,7 @@ msgstr "اختيار صورة"
 msgid "Select Surah"
 msgstr "اختر السورة"
 
-#: admin/assets/js/modules/settings.js:486
+#: admin/assets/js/modules/settings.js:516
 msgid "Select Year"
 msgstr "اختر السنة"
 
@@ -5534,15 +5566,15 @@ msgstr "يختار نمط التخطيط."
 msgid "Selects the monthly timetable design. Pro designs are rendered by the Pro plugin."
 msgstr "يختار تصميم الجدول الشهري. تصاميم Pro يعرضها المكوّن الإضافي Pro."
 
-#: admin/assets/js/modules/docs.js:797 admin/assets/js/modules/settings.js:501
+#: admin/assets/js/modules/docs.js:797 admin/assets/js/modules/settings.js:531
 msgid "September"
 msgstr "سبتمبر"
 
-#: admin/assets/js/app.js:139 admin/assets/js/app.js:1648 admin/assets/js/modules/docs.js:910
+#: admin/assets/js/app.js:139 admin/assets/js/app.js:1715 admin/assets/js/modules/docs.js:910
 msgid "Sermon Builder"
 msgstr "منشئ الخطبة"
 
-#: admin/assets/js/modules/settings.js:302
+#: admin/assets/js/modules/settings.js:330
 msgid "Set a real timezone (not UTC)"
 msgstr "حدد منطقة زمنية حقيقية (وليس UTC)"
 
@@ -5554,11 +5586,11 @@ msgstr "حدّد إحداثيات المدينة وطريقة الحساب وا�
 msgid "Set Coordinates"
 msgstr "ضبط الإحداثيات"
 
-#: admin/assets/js/modules/settings.js:97
+#: admin/assets/js/modules/settings.js:98
 msgid "Set fixed jamaat clocks or dynamic rules such as minutes after Azan."
 msgstr "اضبط أوقات جماعة ثابتة أو قواعد ديناميكية مثل دقائق بعد الأذان."
 
-#: admin/assets/js/modules/settings.js:108
+#: admin/assets/js/modules/settings.js:109
 msgid "Set Friday sessions, khatib profile, topic, language, and public notice."
 msgstr "اضبط جلسات الجمعة وملف الخطيب والموضوع واللغة والإعلان العام."
 
@@ -5590,7 +5622,7 @@ msgstr "تحديد الأوقات"
 msgid "Set Timezone"
 msgstr "ضبط المنطقة الزمنية"
 
-#: admin/assets/js/app.js:145 admin/assets/js/app.js:1683
+#: admin/assets/js/app.js:145 admin/assets/js/app.js:1750
 msgid "Settings"
 msgstr "الإعدادات"
 
@@ -5598,11 +5630,11 @@ msgstr "الإعدادات"
 msgid "Settings > Jumuah Settings > Khutbah Language is a public label (for example Bangla sermon), not the admin UI language."
 msgstr "الإعدادات > إعدادات الجمعة > لغة الخطبة تسمية عامة (مثل خطبة بالبنغالية)، وليست لغة واجهة لوحة التحكم."
 
-#: admin/assets/js/modules/settings.js:170
+#: admin/assets/js/modules/settings.js:171
 msgid "Settings sections"
 msgstr "أقسام الإعدادات"
 
-#: admin/assets/js/modules/dashboard.js:257 admin/class-itmms-admin.php:539
+#: admin/assets/js/modules/dashboard.js:257 admin/class-itmms-admin.php:547
 msgid "Setup Wizard"
 msgstr "معالج الإعداد"
 
@@ -5734,7 +5766,7 @@ msgstr "إظهار الإقامة"
 msgid "Show Iqamah Times"
 msgstr "إظهار أوقات الإقامة"
 
-#: admin/assets/js/modules/settings.js:83
+#: admin/assets/js/modules/settings.js:84
 msgid "Show Ishraq (sunrise + minutes)"
 msgstr "إظهار الإشراق (الشروق + دقائق)"
 
@@ -5854,7 +5886,7 @@ msgstr "اعرض تسميات الأداة ومعانيها بالبنغالية
 msgid "Show WordPress admin menu beside MasjidOS"
 msgstr "إظهار قائمة ووردبريس بجانب MasjidOS"
 
-#: admin/assets/js/modules/settings.js:85
+#: admin/assets/js/modules/settings.js:86
 msgid "Show Zawal (solar noon / makruh start)"
 msgstr "إظهار الزوال (منتصف النهار الشمسي / بداية الكراهة)"
 
@@ -5962,7 +5994,7 @@ msgstr "موضوعات مشابهة في الأرشيف"
 msgid "Simple daily dhikr"
 msgstr "ذكر يومي بسيط"
 
-#: admin/assets/js/modules/dashboard.js:89 admin/assets/js/modules/settings.js:72 includes/class-itmms-prayer-times.php:522
+#: admin/assets/js/modules/dashboard.js:89 admin/assets/js/modules/settings.js:73 includes/class-itmms-prayer-times.php:522
 msgid "Singapore"
 msgstr "سنغافورة"
 
@@ -5974,11 +6006,15 @@ msgstr "المنطقة الزمنية للموقع"
 msgid "Skip to Dashboard"
 msgstr "انتقل إلى لوحة التحكم"
 
+#: admin/assets/js/modules/settings.js:255
+msgid "Slate"
+msgstr "رمادي داكن"
+
 #: admin/assets/js/block-editor.js:456 admin/assets/js/modules/docs.js:752 admin/assets/js/modules/features.js:92 includes/class-itmms-duas-azkar.php:102
 msgid "Sleep"
 msgstr "النوم"
 
-#: admin/assets/js/modules/settings.js:145
+#: admin/assets/js/modules/settings.js:146
 msgid "Slide Interval"
 msgstr "الفاصل بين الشرائح"
 
@@ -5994,7 +6030,7 @@ msgstr "لافتة علوية رفيعة للإعلان الأعلى أولوي�
 msgid "slug"
 msgstr "المُعرّف"
 
-#: admin/assets/js/modules/settings.js:133
+#: admin/assets/js/modules/settings.js:134
 msgid "Small"
 msgstr "صغير"
 
@@ -6002,7 +6038,7 @@ msgstr "صغير"
 msgid "Sorted by priority and start date"
 msgstr "مرتبة حسب الأولوية وتاريخ البداية"
 
-#: admin/assets/js/modules/dashboard.js:513 admin/assets/js/modules/settings.js:885 includes/class-itmms-duas-azkar.php:26 includes/class-itmms-duas-library.php:260 includes/class-itmms-duas-library.php:330 includes/class-itmms-education.php:460 public/class-itmms-public.php:1092 public/trait-itmms-public-helpers.php:155 public/trait-itmms-public-helpers.php:326 public/trait-itmms-public-helpers.php:426
+#: admin/assets/js/modules/dashboard.js:513 admin/assets/js/modules/settings.js:915 includes/class-itmms-duas-azkar.php:26 includes/class-itmms-duas-library.php:260 includes/class-itmms-duas-library.php:330 includes/class-itmms-education.php:460 public/class-itmms-public.php:1092 public/trait-itmms-public-helpers.php:155 public/trait-itmms-public-helpers.php:326 public/trait-itmms-public-helpers.php:426
 msgid "Source"
 msgstr "المصدر"
 
@@ -6026,11 +6062,11 @@ msgstr "شهر تقويمي محدد"
 msgid "Specific Month"
 msgstr "شهر محدد"
 
-#: admin/assets/js/modules/settings.js:124
+#: admin/assets/js/modules/settings.js:125
 msgid "Split — large countdown first"
 msgstr "مقسّم — العد التنازلي الكبير أولًا"
 
-#: admin/assets/js/modules/settings.js:79
+#: admin/assets/js/modules/settings.js:80
 msgid "Standard"
 msgstr "قياسي"
 
@@ -6050,7 +6086,7 @@ msgstr "الصفحة الأولية"
 msgid "Starts"
 msgstr "يبدأ"
 
-#: admin/assets/js/modules/announcements.js:60 admin/assets/js/modules/events.js:57
+#: admin/assets/js/modules/announcements.js:83 admin/assets/js/modules/events.js:79
 msgid "Starts %s"
 msgstr "يبدأ %s"
 
@@ -6110,11 +6146,11 @@ msgstr "لخّص وادعُ إلى العمل."
 msgid "Summary"
 msgstr "الملخص"
 
-#: admin/assets/js/modules/dashboard.js:100 admin/assets/js/modules/dashboard.js:53 admin/assets/js/modules/settings.js:1013 admin/assets/js/modules/settings.js:863 admin/assets/js/modules/settings.js:90
+#: admin/assets/js/modules/dashboard.js:100 admin/assets/js/modules/dashboard.js:53 admin/assets/js/modules/settings.js:1043 admin/assets/js/modules/settings.js:893 admin/assets/js/modules/settings.js:91
 msgid "Sunrise"
 msgstr "الشروق"
 
-#: admin/assets/js/modules/settings.js:1041
+#: admin/assets/js/modules/settings.js:1071
 msgid "Sunrise Time"
 msgstr "وقت الشروق"
 
@@ -6129,6 +6165,10 @@ msgstr "يدعم المرشحات وروابط الصوت وPDF عند إضاف�
 #: admin/assets/js/modules/docs.js:326
 msgid "Supports language=\"bn\""
 msgstr "يدعم language=\"bn\""
+
+#: admin/assets/js/modules/settings.js:270
+msgid "Syncs the primary color of Prayer Times, Jumuah, Notices, Events, Calendar, and Q&A widgets with your website theme."
+msgstr "يزامن اللون الأساسي لودجات مواقيت الصلاة والجمعة والإعلانات والفعاليات والتقويم والأسئلة مع قالب موقعك."
 
 #: admin/assets/js/block-editor.js:224 admin/assets/js/modules/docs.js:722 public/trait-itmms-public-designs.php:107
 msgid "Table"
@@ -6154,7 +6194,7 @@ msgstr "التزكية"
 msgid "TBA"
 msgstr "سيُعلن لاحقًا"
 
-#: admin/assets/js/modules/dashboard.js:90 admin/assets/js/modules/settings.js:73 includes/class-itmms-prayer-times.php:527
+#: admin/assets/js/modules/dashboard.js:90 admin/assets/js/modules/settings.js:74 includes/class-itmms-prayer-times.php:527
 msgid "Tehran"
 msgstr "طهران"
 
@@ -6278,11 +6318,11 @@ msgstr "شريط متحرك"
 msgid "TikTok"
 msgstr "تيك توك"
 
-#: admin/assets/js/modules/settings.js:880 public/templates/events.php:16
+#: admin/assets/js/modules/settings.js:910 public/templates/events.php:16
 msgid "Time"
 msgstr "الوقت"
 
-#: admin/assets/js/modules/settings.js:176
+#: admin/assets/js/modules/settings.js:177
 msgid "Timetable"
 msgstr "الجدول الزمني"
 
@@ -6294,7 +6334,7 @@ msgstr "التنقل بين أشهر الجدول"
 msgid "Timetable Settings"
 msgstr "إعدادات الجدول"
 
-#: admin/assets/js/modules/dashboard.js:518 admin/assets/js/modules/settings.js:225 admin/assets/js/modules/welcome.js:189 admin/assets/js/modules/welcome.js:81 public/trait-itmms-public-helpers.php:153
+#: admin/assets/js/modules/dashboard.js:518 admin/assets/js/modules/settings.js:226 admin/assets/js/modules/welcome.js:189 admin/assets/js/modules/welcome.js:81 public/trait-itmms-public-helpers.php:153
 msgid "Timezone"
 msgstr "المنطقة الزمنية"
 
@@ -6302,19 +6342,19 @@ msgstr "المنطقة الزمنية"
 msgid "Timezone is set"
 msgstr "المنطقة الزمنية محددة"
 
-#: admin/assets/js/modules/settings.js:339
+#: admin/assets/js/modules/settings.js:367
 msgid "Timezone matters:"
 msgstr "المنطقة الزمنية مهمة:"
 
-#: admin/assets/js/modules/settings.js:333
+#: admin/assets/js/modules/settings.js:361
 msgid "Timezone Mismatch Warning:"
 msgstr "تحذير عدم تطابق المنطقة الزمنية:"
 
-#: admin/assets/js/modules/settings.js:302
+#: admin/assets/js/modules/settings.js:330
 msgid "Timezone ready"
 msgstr "المنطقة الزمنية جاهزة"
 
-#: admin/assets/js/modules/settings.js:320 admin/assets/js/modules/settings.js:435
+#: admin/assets/js/modules/settings.js:348 admin/assets/js/modules/settings.js:464
 msgid "Tip:"
 msgstr "نصيحة:"
 
@@ -6338,11 +6378,11 @@ msgstr "العنوان: "
 msgid "to"
 msgstr "إلى"
 
-#: admin/assets/js/modules/settings.js:900 public/templates/events.php:24 public/templates/monthly-prayer-times.php:66 public/templates/monthly-prayer-times.php:98 public/trait-itmms-public-helpers.php:316
+#: admin/assets/js/modules/settings.js:930 public/templates/events.php:24 public/templates/monthly-prayer-times.php:66 public/templates/monthly-prayer-times.php:98 public/trait-itmms-public-helpers.php:316
 msgid "Today"
 msgstr "اليوم"
 
-#: admin/assets/js/app.js:627
+#: admin/assets/js/app.js:628
 msgid "Today at these coordinates:"
 msgstr "اليوم عند هذه الإحداثيات:"
 
@@ -6446,15 +6486,15 @@ msgstr "جرّب معاينة الميزات"
 msgid "Turkey (Diyanet)"
 msgstr "تركيا (ديانت)"
 
-#: admin/assets/js/app.js:1680
+#: admin/assets/js/app.js:1747
 msgid "Turn modules on only when your masjid needs them. Disabled modules stay light."
 msgstr "فعّل الوحدات فقط عندما يحتاجها مسجدك. تبقى الوحدات المعطلة خفيفة."
 
-#: admin/assets/js/modules/settings.js:151
+#: admin/assets/js/modules/settings.js:152
 msgid "TV Custom Logo"
 msgstr "شعار مخصص للشاشة"
 
-#: admin/assets/js/modules/docs.js:141 admin/assets/js/modules/settings.js:173 admin/class-itmms-admin.php:541
+#: admin/assets/js/modules/docs.js:141 admin/assets/js/modules/settings.js:174 admin/class-itmms-admin.php:549
 msgid "TV Display"
 msgstr "شاشة العرض"
 
@@ -6462,7 +6502,7 @@ msgstr "شاشة العرض"
 msgid "TV Display Mode"
 msgstr "لوحة عرض التلفاز (TV)"
 
-#: admin/assets/js/modules/settings.js:121
+#: admin/assets/js/modules/settings.js:122
 msgid "TV Display Settings"
 msgstr "إعدادات شاشة العرض"
 
@@ -6474,11 +6514,11 @@ msgstr "رابط شاشة العرض"
 msgid "TV display URL options"
 msgstr "خيارات رابط شاشة العرض"
 
-#: admin/assets/js/modules/settings.js:132
+#: admin/assets/js/modules/settings.js:133
 msgid "TV Font Size"
 msgstr "حجم خط الشاشة"
 
-#: admin/assets/js/modules/settings.js:122
+#: admin/assets/js/modules/settings.js:123
 msgid "TV Layout"
 msgstr "تخطيط الشاشة"
 
@@ -6486,7 +6526,7 @@ msgstr "تخطيط الشاشة"
 msgid "TV Settings"
 msgstr "إعدادات الشاشة"
 
-#: admin/assets/js/modules/settings.js:127
+#: admin/assets/js/modules/settings.js:128
 msgid "TV Theme Style"
 msgstr "نمط سمة الشاشة"
 
@@ -6514,11 +6554,11 @@ msgstr "الخطوط والألوان"
 msgid "UI Language"
 msgstr "لغة الواجهة"
 
-#: admin/assets/js/modules/dashboard.js:84 admin/assets/js/modules/dashboard.js:85 admin/assets/js/modules/settings.js:68 includes/class-itmms-prayer-times.php:502
+#: admin/assets/js/modules/dashboard.js:84 admin/assets/js/modules/dashboard.js:85 admin/assets/js/modules/settings.js:69 includes/class-itmms-prayer-times.php:502
 msgid "Umm al-Qura, Makkah"
 msgstr "أم القرى، مكة المكرمة"
 
-#: admin/assets/js/app.js:1000
+#: admin/assets/js/app.js:1041
 msgid "Unable to detect location. Please input coordinates manually."
 msgstr "تعذر تحديد الموقع. يرجى إدخال الإحداثيات يدويًا."
 
@@ -6534,7 +6574,7 @@ msgstr "ألغِ التحديد لإبقاء هذا الإعلان خاصًا."
 msgid "Unlock with MasjidOS Pro"
 msgstr "افتحه مع MasjidOS Pro"
 
-#: admin/assets/js/app.js:579
+#: admin/assets/js/app.js:580
 msgid "Unsaved changes"
 msgstr "تغييرات غير محفوظة"
 
@@ -6546,7 +6586,7 @@ msgstr "بدون عنوان"
 msgid "Untitled khatib"
 msgstr "خطيب بلا اسم"
 
-#: admin/assets/js/modules/events.js:30 admin/assets/js/modules/events.js:65
+#: admin/assets/js/modules/events.js:30 admin/assets/js/modules/events.js:54 admin/assets/js/modules/events.js:87
 msgid "Upcoming"
 msgstr "القادمة"
 
@@ -6610,15 +6650,15 @@ msgstr "تحديث الجدول"
 msgid "Updates live as you save each step of the wizard."
 msgstr "يتحدث مباشرة عند حفظ كل خطوة من المعالج."
 
-#: admin/assets/js/modules/settings.js:257
+#: admin/assets/js/modules/settings.js:285
 msgid "Upload or choose an image from WordPress Media Library."
 msgstr "ارفع صورة أو اختر صورة من مكتبة الوسائط في ووردبريس."
 
-#: admin/assets/js/modules/settings.js:106
+#: admin/assets/js/modules/settings.js:107
 msgid "Upload your official masjid year timetable with Azan and Iqamah columns. Imported dates override calculated times."
 msgstr "ارفع جدول مسجدك الرسمي للسنة مع أعمدة الأذان والإقامة. التواريخ المستوردة تتجاوز الأوقات المحسوبة."
 
-#: admin/assets/js/block-editor.js:338 admin/assets/js/modules/announcements.js:67 admin/assets/js/modules/announcements.js:73 admin/assets/js/modules/docs.js:768 public/trait-itmms-public-helpers.php:486
+#: admin/assets/js/block-editor.js:338 admin/assets/js/modules/announcements.js:90 admin/assets/js/modules/announcements.js:96 admin/assets/js/modules/docs.js:768 public/trait-itmms-public-helpers.php:486
 msgid "Urgent"
 msgstr "عاجل"
 
@@ -6694,7 +6734,7 @@ msgstr "استخدم لوحة تصنيفات الأدعية لإسناد مفا�
 msgid "Use the language dropdown at the top of MasjidOS (English / Bangla / Arabic). This only changes the admin screens."
 msgstr "استخدم قائمة اللغة في أعلى MasjidOS (الإنجليزية / البنغالية / العربية). هذا يغيّر شاشات لوحة التحكم فقط."
 
-#: admin/assets/js/modules/settings.js:346
+#: admin/assets/js/modules/settings.js:374
 msgid "Use the method followed by your local masjid or Islamic authority. For Bangladesh, Karachi + Hanafi is a sensible starting point, then adjust minutes if your official timetable differs."
 msgstr "استخدم الطريقة التي يتبعها مسجدك المحلي أو الجهة الإسلامية. في بنغلاديش، تُعد طريقة كراتشي مع المذهب الحنفي بداية معقولة، ثم عدّل الدقائق إذا اختلف جدولك الرسمي."
 
@@ -6706,7 +6746,7 @@ msgstr "استخدم هذا الصوت"
 msgid "Use this in a sidebar, footer, or narrow homepage section."
 msgstr "استخدم هذا في شريط جانبي أو تذييل أو قسم ضيق من الصفحة الرئيسية."
 
-#: admin/assets/js/app.js:1198
+#: admin/assets/js/app.js:1265
 msgid "Use this photo"
 msgstr "استخدم هذه الصورة"
 
@@ -6798,23 +6838,23 @@ msgstr "خطيب صالح مطلوب."
 msgid "Valid schedule date is required."
 msgstr "تاريخ جدول صالح مطلوب."
 
-#: admin/assets/js/modules/settings.js:696
+#: admin/assets/js/modules/settings.js:726
 msgid "Valid: %1$d day(s). Errors: %2$d. Range: %3$s → %4$s."
 msgstr "صالح: %1$d يوم. أخطاء: %2$d. النطاق: %3$s ← %4$s."
 
-#: admin/assets/js/modules/settings.js:530
+#: admin/assets/js/modules/settings.js:560
 msgid "Validate CSV"
 msgstr "التحقق من CSV"
 
-#: admin/assets/js/modules/settings.js:545
+#: admin/assets/js/modules/settings.js:575
 msgid "Validate CSV, then Import. Widgets and TV use imported days as official times."
 msgstr "تحقق من CSV ثم استورد. تستخدم الأدوات والشاشة الأيام المستوردة كأوقات رسمية."
 
-#: admin/assets/js/modules/settings.js:683
+#: admin/assets/js/modules/settings.js:713
 msgid "Validating CSV..."
 msgstr "جارٍ التحقق من CSV..."
 
-#: admin/assets/js/modules/settings.js:707
+#: admin/assets/js/modules/settings.js:737
 msgid "Validation failed."
 msgstr "فشل التحقق."
 
@@ -6830,7 +6870,7 @@ msgstr "عرض الأرشيف"
 msgid "View Article"
 msgstr "عرض المقال"
 
-#: admin/assets/js/modules/settings.js:483
+#: admin/assets/js/modules/settings.js:513
 msgid "View calculated prayer times and apply manual day overrides when your local committee sets custom times."
 msgstr "اعرض مواقيت الصلاة المحسوبة وطبّق تجاوزات يدوية لليوم عندما تحدد لجنتك المحلية أوقاتًا مخصصة."
 
@@ -6882,11 +6922,15 @@ msgstr "الموقع الإلكتروني"
 msgid "Website Prayer Page"
 msgstr "صفحة الصلاة للموقع"
 
+#: admin/assets/js/modules/settings.js:259 admin/assets/js/modules/settings.js:261
+msgid "Website Widget Brand Color"
+msgstr "لون العلامة التجارية للودجات"
+
 #: includes/class-itmms-events.php:533
 msgid "Weekly Friday congregational prayer and khutbah."
 msgstr "صلاة الجمعة الجماعية الأسبوعية والخطبة."
 
-#: admin/assets/js/app.js:126 admin/assets/js/app.js:1658 admin/assets/js/modules/docs.js:72
+#: admin/assets/js/app.js:126 admin/assets/js/app.js:1725 admin/assets/js/modules/docs.js:72
 msgid "Welcome"
 msgstr "مرحبًا"
 
@@ -6926,7 +6970,7 @@ msgstr "الودجات"
 msgid "Word count"
 msgstr "عدد الكلمات"
 
-#: admin/class-itmms-admin.php:450
+#: admin/class-itmms-admin.php:458
 msgid "WordPress Dashboard"
 msgstr "لوحة تحكم ووردبريس"
 
@@ -6938,7 +6982,7 @@ msgstr "صفحة ووردبريس"
 msgid "words"
 msgstr "كلمات"
 
-#: admin/assets/js/modules/settings.js:523
+#: admin/assets/js/modules/settings.js:553
 msgid "Working year"
 msgstr "السنة العاملة"
 

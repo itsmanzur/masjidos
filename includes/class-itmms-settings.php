@@ -98,6 +98,7 @@ final class ITMMS_Settings {
 			'tv_quiet_enabled'      => true,
 			'tv_quiet_minutes'      => 15,
 			'ui_language'           => 'en',
+			'brand_color'           => '#176654',
 		];
 
 		/**
@@ -221,6 +222,7 @@ final class ITMMS_Settings {
 			'tv_quiet_enabled'      => array_key_exists( 'tv_quiet_enabled', $input ) ? (bool) $input['tv_quiet_enabled'] : (bool) ( $current['tv_quiet_enabled'] ?? true ),
 			'tv_quiet_minutes'      => isset( $input['tv_quiet_minutes'] ) ? self::sanitize_int_range( $input['tv_quiet_minutes'], 5, 45 ) : (int) ( $current['tv_quiet_minutes'] ?? 15 ),
 			'ui_language'           => isset( $input['ui_language'] ) ? self::sanitize_choice( $input['ui_language'], self::ui_language_codes(), $current['ui_language'] ?? 'en' ) : ( $current['ui_language'] ?? 'en' ),
+			'brand_color'           => isset( $input['brand_color'] ) ? ( sanitize_hex_color( (string) $input['brand_color'] ) ?: ( $current['brand_color'] ?? '#176654' ) ) : ( $current['brand_color'] ?? '#176654' ),
 		];
 
 		update_option( self::OPTION_KEY, self::merge_defaults( $next ), false );

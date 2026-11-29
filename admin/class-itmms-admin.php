@@ -232,9 +232,17 @@ final class ITMMS_Admin {
 		);
 
 		wp_register_script(
+			'itmms-admin-qr',
+			ITMMS_PLUGIN_URL . 'admin/assets/js/modules/qr.js',
+			[ 'itmms-admin-shared' ],
+			ITMMS_VERSION . '.' . (string) @filemtime( ITMMS_PLUGIN_DIR . 'admin/assets/js/modules/qr.js' ),
+			true
+		);
+
+		wp_register_script(
 			'itmms-admin-settings',
 			ITMMS_PLUGIN_URL . 'admin/assets/js/modules/settings.js',
-			[ 'itmms-admin-shared' ],
+			[ 'itmms-admin-shared', 'itmms-admin-qr' ],
 			ITMMS_VERSION . '.' . (string) @filemtime( ITMMS_PLUGIN_DIR . 'admin/assets/js/modules/settings.js' ),
 			true
 		);

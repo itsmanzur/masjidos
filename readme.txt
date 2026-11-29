@@ -3,7 +3,7 @@ Contributors: itsmanzur, readscope
 Tags: prayer times, mosque, islamic calendar, duas, quran
 Requires at least: 6.2
 Tested up to: 7.0
-Stable tag: 1.6.1
+Stable tag: 1.7.0
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -254,6 +254,12 @@ Public widgets display only what an administrator has explicitly configured: pra
 
 == Changelog ==
 
+= 1.7.0 =
+* **Website Brand Color Sync** — pick a custom primary brand color or curated preset (Emerald, Royal Navy, Sapphire, Burgundy, Olive, Slate) in Settings to automatically style all public widgets to match your theme.
+* **Offline TV Display QR Code** — instant, self-hosted SVG QR code in Settings → TV Display so mosque admins can scan and open `/masjidos-display/` on Smart TVs or tablets without typing long URLs.
+* **Admin Search & Status Filters** — live search and status filter pills (Active, Scheduled, Expired, Draft / Upcoming, Ongoing, Past) for Announcements and Events libraries.
+* Updated English, Bangla, and Arabic translation packs (1,751 strings).
+
 = 1.6.1 =
 * **Fix:** Elementor "Ask the Imam" widget caused a fatal error in form mode.
 * **Fix:** PHP 7.4 parse error caused by PHP 8-only return types in the prayer REST routes.
@@ -316,6 +322,9 @@ Public widgets display only what an administrator has explicitly configured: pra
 * Features page with live shortcode previews and Docs with shortcode generators.
 
 == Upgrade Notice ==
+
+= 1.7.0 =
+Adds Website Widget Brand Color synchronization, an offline TV Display QR Code in Settings, and live search/status filters for Notices and Events.
 
 = 1.6.1 =
 Important fixes: Elementor Ask the Imam fatal error and PHP 7.4 compatibility. Adds location warning, safer delete confirmations and coordinate validation.

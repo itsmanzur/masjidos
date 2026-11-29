@@ -524,6 +524,7 @@
 		} );
 
 		bindAnnouncementEvents();
+		bindListToolbars();
 		bindEventEvents();
 		bindMinbarEvents( api, render, switchTab );
 		if ( window.itmms.dashboard && window.itmms.dashboard.bindDashboardEvents ) {
@@ -722,6 +723,46 @@
 				}
 			} );
 		}
+	}
+
+	function bindListToolbars() {
+		var app = document.getElementById( 'itmms-app' );
+		if ( ! app ) {
+			return;
+		}
+		app.querySelectorAll( '[data-list-toolbar]' ).forEach( function ( toolbar ) {
+			var key = toolbar.getAttribute( 'data-list-toolbar' );
+			var container = app.querySelector( '[data-list-container="' + key + '"]' );
+			if ( ! container ) {
+				return;
+			}
+			var searchInput = toolbar.querySelector( '[data-list-search="' + key + '"]' );
+			var activeStatus = 'all';
+
+			function applyFilter() {
+				var query = ( searchInput ? searchInput.value : '' ).trim().toLowerCase();
+				container.querySelectorAll( '[data-list-item]' ).forEach( function ( row ) {
+					var rowStatus = row.getAttribute( 'data-item-status' ) || '';
+					var rowText = row.getAttribute( 'data-item-text' ) || '';
+					var statusMatch = activeStatus === 'all' || rowStatus === activeStatus;
+					var textMatch = ! query || rowText.indexOf( query ) !== -1;
+					row.hidden = ! ( statusMatch && textMatch );
+				} );
+			}
+
+			if ( searchInput ) {
+				searchInput.addEventListener( 'input', applyFilter );
+			}
+			toolbar.querySelectorAll( '[data-list-filter="' + key + '"]' ).forEach( function ( pill ) {
+				pill.addEventListener( 'click', function () {
+					activeStatus = pill.getAttribute( 'data-filter-value' ) || 'all';
+					toolbar.querySelectorAll( '[data-list-filter="' + key + '"]' ).forEach( function ( btn ) {
+						btn.classList.toggle( 'is-active', btn === pill );
+					} );
+					applyFilter();
+				} );
+			} );
+		} );
 	}
 
 	function bindAnnouncementEvents() {
@@ -1003,6 +1044,32 @@
 				);
 			} );
 		}
+
+		var brandInput = document.getElementById( 'itmms-brand-color-input' );
+		var brandHex = document.getElementById( 'itmms-brand-color-hex' );
+		function syncBrandColorUi( hex ) {
+			if ( brandHex ) {
+				brandHex.textContent = hex;
+			}
+			app.querySelectorAll( '[data-brand-preset]' ).forEach( function ( sw ) {
+				sw.classList.toggle( 'is-active', sw.getAttribute( 'data-brand-preset' ) === hex.toLowerCase() );
+			} );
+		}
+		if ( brandInput ) {
+			brandInput.addEventListener( 'input', function () {
+				syncBrandColorUi( brandInput.value );
+			} );
+		}
+		app.querySelectorAll( '[data-brand-preset]' ).forEach( function ( btn ) {
+			btn.addEventListener( 'click', function () {
+				var hex = btn.getAttribute( 'data-brand-preset' );
+				if ( brandInput && hex ) {
+					brandInput.value = hex;
+					brandInput.dispatchEvent( new Event( 'input', { bubbles: true } ) );
+					brandInput.dispatchEvent( new Event( 'change', { bubbles: true } ) );
+				}
+			} );
+		} );
 
 		app.querySelectorAll( '[data-copy-tv-url]' ).forEach( function ( btn ) {
 			btn.addEventListener( 'click', function () {
