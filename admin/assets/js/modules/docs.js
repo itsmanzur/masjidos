@@ -138,8 +138,9 @@
 		return '<section class="itmms-docs-section itmms-docs-paste">' +
 			'<h3>' + esc( __( 'Display modes and blocks', 'masjidos' ) ) + '</h3>' +
 			'<div class="itmms-paste-grid">' +
-				pasteItem( __( 'TV Display', 'masjidos' ), __( 'Open /masjidos-display/ on the site to show a fullscreen mosque board with prayer times, Iqamah, Hijri date, Jumuah, and notices.', 'masjidos' ) ) +
-				pasteItem( __( 'TV Settings', 'masjidos' ), __( 'Go to Settings > TV Display to choose theme, logo, font size, and announcement rotation speed.', 'masjidos' ) ) +
+				pasteItem( __( 'TV Display & QR Code', 'masjidos' ), __( 'Open /masjidos-display/ on your mosque TV, or scan the offline QR code in Settings > TV Display on a tablet or smart TV.', 'masjidos' ) ) +
+				pasteItem( __( 'TV Settings', 'masjidos' ), __( 'Go to Settings > TV Display to choose theme, logo, font size, quiet Salah mode, and announcement rotation speed.', 'masjidos' ) ) +
+				pasteItem( __( 'Brand Color Sync', 'masjidos' ), __( 'Go to Settings > Profile > Website Widget Brand Color to pick a preset or custom color that styles all public widgets to match your theme.', 'masjidos' ) ) +
 				pasteItem( __( 'Prayer Block', 'masjidos' ), __( 'In the block editor, add the MasjidOS Prayer Times block when you want visual controls instead of shortcode text.', 'masjidos' ) ) +
 				pasteItem( __( 'Calendar Block', 'masjidos' ), __( 'In the block editor, add the MasjidOS Islamic Calendar block for a Hijri + Gregorian calendar section.', 'masjidos' ) ) +
 			'</div>' +

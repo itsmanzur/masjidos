@@ -1904,5 +1904,10 @@
 	"Slate": "স্লেট",
 	"Scan on TV / Tablet": "টিভি / ট্যাবলেটে স্ক্যান করুন",
 	"Search notices...": "নোটিশ খুঁজুন...",
-	"Search events...": "ইভেন্ট খুঁজুন..."
+	"Search events...": "ইভেন্ট খুঁজুন...",
+	"TV Display & QR Code": "টিভি ডিসপ্লে ও QR কোড",
+	"Open /masjidos-display/ on your mosque TV, or scan the offline QR code in Settings > TV Display on a tablet or smart TV.": "মসজিদের টিভিতে /masjidos-display/ খুলুন, অথবা ট্যাবলেট বা স্মার্ট টিভি থেকে সেটিংস > টিভি ডিসপ্লের অফলাইন QR কোড স্ক্যান করুন।",
+	"Go to Settings > TV Display to choose theme, logo, font size, quiet Salah mode, and announcement rotation speed.": "থিম, লোগো, ফন্ট সাইজ, সালাত মোড এবং ঘোষণার গতি নির্ধারণ করতে সেটিংস > টিভি ডিসপ্লেতে যান।",
+	"Brand Color Sync": "ব্র্যান্ড কালার সিঙ্ক",
+	"Go to Settings > Profile > Website Widget Brand Color to pick a preset or custom color that styles all public widgets to match your theme.": "আপনার থিমের সাথে মিলিয়ে সব পাবলিক উইজেটের রঙ পরিবর্তন করতে সেটিংস > প্রোফাইল > ওয়েবসাইট উইজেট ব্র্যান্ড রঙ ব্যবহার করুন।"
 }

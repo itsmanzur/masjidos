@@ -1777,5 +1777,10 @@
 	"Slate": "رمادي داكن",
 	"Scan on TV / Tablet": "امسح عبر التلفاز / الجهاز اللوحي",
 	"Search notices...": "ابحث في الإعلانات...",
-	"Search events...": "ابحث في الفعاليات..."
+	"Search events...": "ابحث في الفعاليات...",
+	"TV Display & QR Code": "شاشة العرض ورمز QR",
+	"Open /masjidos-display/ on your mosque TV, or scan the offline QR code in Settings > TV Display on a tablet or smart TV.": "افتح /masjidos-display/ على تلفاز المسجد، أو امسح رمز QR المحلي في الإعدادات > شاشة التلفاز عبر الجهاز اللوحي أو التلفاز الذكي.",
+	"Go to Settings > TV Display to choose theme, logo, font size, quiet Salah mode, and announcement rotation speed.": "انتقل إلى الإعدادات > شاشة التلفاز لاختيار المظهر والشعار وحجم الخط ووضع الصلاة الصامت وسرعة الإعلانات.",
+	"Brand Color Sync": "مزامنة لون العلامة التجارية",
+	"Go to Settings > Profile > Website Widget Brand Color to pick a preset or custom color that styles all public widgets to match your theme.": "انتقل إلى الإعدادات > الملف الشخصي > لون العلامة التجارية للودجات لاختيار لون مخصص يطابق قالب موقعك."
 }
