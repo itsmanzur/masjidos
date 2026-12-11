@@ -3,7 +3,7 @@ Contributors: itsmanzur, readscope
 Tags: prayer times, mosque, islamic calendar, duas, quran
 Requires at least: 6.2
 Tested up to: 7.2
-Stable tag: 1.7.0
+Stable tag: 1.7.1
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -254,6 +254,11 @@ Public widgets display only what an administrator has explicitly configured: pra
 
 == Changelog ==
 
+= 1.7.1 =
+* **Fix:** the public prayer times REST API (`/prayer-times/today` and `/date`) returned the text "Array" for the Hijri date instead of the date details.
+* Tested with WordPress 7.2.
+* Code quality fixes for Ask the Imam reported by Plugin Check.
+
 = 1.7.0 =
 * **Website Brand Color Sync** — pick a custom primary brand color or curated preset (Emerald, Royal Navy, Sapphire, Burgundy, Olive, Slate) in Settings to automatically style all public widgets to match your theme.
 * **Offline TV Display QR Code** — instant, self-hosted SVG QR code in Settings → TV Display so mosque admins can scan and open `/masjidos-display/` on Smart TVs or tablets without typing long URLs.
@@ -322,6 +327,9 @@ Public widgets display only what an administrator has explicitly configured: pra
 * Features page with live shortcode previews and Docs with shortcode generators.
 
 == Upgrade Notice ==
+
+= 1.7.1 =
+Fixes the Hijri date in the public prayer times API. Tested with WordPress 7.2.
 
 = 1.7.0 =
 Adds Website Widget Brand Color synchronization, an offline TV Display QR Code in Settings, and live search/status filters for Notices and Events.

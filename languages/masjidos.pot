@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MasjidOS 1.4.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/masjidos/\n"
-"POT-Creation-Date: 2026-11-29T14:57:26.789Z\n"
+"POT-Creation-Date: 2026-12-11T14:24:53.172Z\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -28,7 +28,8 @@ msgstr ""
 msgid "%1$d of %2$d steps completed (%3$d%%)"
 msgstr ""
 
-#: includes/class-itmms-ask-imam.php:293
+#. translators: 1: view count, 2: helpful vote count.
+#: includes/class-itmms-ask-imam.php:294
 msgid "%1$d views, %2$d helpful"
 msgstr ""
 
@@ -52,7 +53,7 @@ msgid "%d days"
 msgstr ""
 
 #. translators: %d: helpful vote count
-#: includes/class-itmms-ask-imam.php:675
+#: includes/class-itmms-ask-imam.php:676
 msgid "%d helpful"
 msgid_plural "%d helpful"
 msgstr[0] ""
@@ -72,7 +73,7 @@ msgid "%d results"
 msgstr ""
 
 #. translators: %d: view count
-#: includes/class-itmms-ask-imam.php:682
+#: includes/class-itmms-ask-imam.php:683
 msgid "%d view"
 msgid_plural "%d views"
 msgstr[0] ""
@@ -373,7 +374,7 @@ msgstr ""
 msgid "AI Assistant is available in MasjidOS Pro. Free includes outline editor, bookmarks, and print."
 msgstr ""
 
-#: includes/class-itmms-ask-imam.php:1028 includes/class-itmms-khutbah.php:23
+#: includes/class-itmms-ask-imam.php:1029 includes/class-itmms-khutbah.php:23
 msgid "Akhlaq"
 msgstr ""
 
@@ -389,7 +390,7 @@ msgstr ""
 msgid "All Articles"
 msgstr ""
 
-#: admin/assets/js/modules/minbar.js:176 includes/class-itmms-ask-imam.php:947 public/templates/khutbah-archive.php:16
+#: admin/assets/js/modules/minbar.js:176 includes/class-itmms-ask-imam.php:948 public/templates/khutbah-archive.php:16
 msgid "All categories"
 msgstr ""
 
@@ -469,15 +470,15 @@ msgstr ""
 msgid "Answer with care. Public answers will later be shown in the Ask the Imam public archive when the public widget is enabled."
 msgstr ""
 
-#: includes/class-itmms-ask-imam.php:1016 includes/class-itmms-ask-imam.php:260
+#: includes/class-itmms-ask-imam.php:1017 includes/class-itmms-ask-imam.php:260
 msgid "Answered"
 msgstr ""
 
-#: includes/class-itmms-ask-imam.php:944
+#: includes/class-itmms-ask-imam.php:945
 msgid "Answered by the Imam"
 msgstr ""
 
-#: admin/assets/js/modules/docs.js:936 includes/class-itmms-ask-imam.php:504
+#: admin/assets/js/modules/docs.js:936 includes/class-itmms-ask-imam.php:505
 msgid "Answered Questions"
 msgstr ""
 
@@ -497,7 +498,7 @@ msgstr ""
 msgid "April"
 msgstr ""
 
-#: includes/class-itmms-ask-imam.php:1027 includes/class-itmms-khutbah.php:22
+#: includes/class-itmms-ask-imam.php:1028 includes/class-itmms-khutbah.php:22
 msgid "Aqeedah"
 msgstr ""
 
@@ -577,7 +578,7 @@ msgstr ""
 msgid "Articles work like a normal WordPress post, with extra Islamic fields on the side."
 msgstr ""
 
-#: includes/class-itmms-ask-imam.php:938
+#: includes/class-itmms-ask-imam.php:939
 msgid "Ask another question"
 msgstr ""
 
@@ -585,7 +586,7 @@ msgstr ""
 msgid "Ask for pardon"
 msgstr ""
 
-#: admin/assets/js/app.js:136 admin/assets/js/modules/docs.js:910 admin/assets/js/modules/features.js:213 admin/class-itmms-admin.php:129 admin/class-itmms-admin.php:130 includes/class-itmms-ask-imam.php:420 includes/class-itmms-ask-imam.php:87 includes/class-itmms-ask-imam.php:96
+#: admin/assets/js/app.js:136 admin/assets/js/modules/docs.js:910 admin/assets/js/modules/features.js:213 admin/class-itmms-admin.php:129 admin/class-itmms-admin.php:130 includes/class-itmms-ask-imam.php:421 includes/class-itmms-ask-imam.php:87 includes/class-itmms-ask-imam.php:96
 msgid "Ask the Imam"
 msgstr ""
 
@@ -974,7 +975,7 @@ msgstr ""
 msgid "Categories come from MasjidOS > Duas Library."
 msgstr ""
 
-#: admin/assets/js/block-editor.js:448 admin/assets/js/block-editor.js:603 admin/assets/js/modules/docs.js:753 admin/assets/js/modules/features.js:158 admin/assets/js/modules/features.js:228 admin/assets/js/modules/features.js:92 admin/assets/js/modules/minbar.js:191 admin/assets/js/modules/minbar.js:278 includes/class-itmms-ask-imam.php:256 includes/class-itmms-ask-imam.php:925 includes/class-itmms-duas-azkar.php:27 includes/class-itmms-education.php:451 public/templates/khutbah-archive.php:15
+#: admin/assets/js/block-editor.js:448 admin/assets/js/block-editor.js:603 admin/assets/js/modules/docs.js:753 admin/assets/js/modules/features.js:158 admin/assets/js/modules/features.js:228 admin/assets/js/modules/features.js:92 admin/assets/js/modules/minbar.js:191 admin/assets/js/modules/minbar.js:278 includes/class-itmms-ask-imam.php:256 includes/class-itmms-ask-imam.php:926 includes/class-itmms-duas-azkar.php:27 includes/class-itmms-education.php:451 public/templates/khutbah-archive.php:15
 msgid "Category"
 msgstr ""
 
@@ -1126,7 +1127,7 @@ msgstr ""
 msgid "Choose Admin Language"
 msgstr ""
 
-#: includes/class-itmms-ask-imam.php:926
+#: includes/class-itmms-ask-imam.php:927
 msgid "Choose category"
 msgstr ""
 
@@ -1230,7 +1231,7 @@ msgstr ""
 msgid "Close preview"
 msgstr ""
 
-#: includes/class-itmms-ask-imam.php:1017
+#: includes/class-itmms-ask-imam.php:1018
 msgid "Closed"
 msgstr ""
 
@@ -1454,7 +1455,7 @@ msgstr ""
 msgid "Could not save. Please try again."
 msgstr ""
 
-#: includes/class-itmms-ask-imam.php:940
+#: includes/class-itmms-ask-imam.php:941
 msgid "Could not submit the question. Please try again."
 msgstr ""
 
@@ -1618,7 +1619,7 @@ msgstr ""
 msgid "Daily duas, azkar counters, sharing, and audio-ready cards"
 msgstr ""
 
-#: includes/class-itmms-ask-imam.php:1029
+#: includes/class-itmms-ask-imam.php:1030
 msgid "Daily Life"
 msgstr ""
 
@@ -2070,7 +2071,7 @@ msgstr ""
 msgid "Elevated prayer times layout for homepage heroes. Available in MasjidOS Pro."
 msgstr ""
 
-#: admin/assets/js/modules/minbar.js:450 includes/class-itmms-ask-imam.php:928
+#: admin/assets/js/modules/minbar.js:450 includes/class-itmms-ask-imam.php:929
 msgid "Email"
 msgstr ""
 
@@ -2218,7 +2219,7 @@ msgstr ""
 msgid "Example: Imam & Khatib, Madani Masjid."
 msgstr ""
 
-#: includes/class-itmms-ask-imam.php:922
+#: includes/class-itmms-ask-imam.php:923
 msgid "Example: Is Friday ghusl Sunnah?"
 msgstr ""
 
@@ -2346,7 +2347,7 @@ msgstr ""
 msgid "Finish Setup — Open Dashboard ✓"
 msgstr ""
 
-#: includes/class-itmms-ask-imam.php:1026 includes/class-itmms-khutbah.php:24
+#: includes/class-itmms-ask-imam.php:1027 includes/class-itmms-khutbah.php:24
 msgid "Fiqh"
 msgstr ""
 
@@ -2740,7 +2741,7 @@ msgstr ""
 msgid "How to use Minbar (Friday tools)"
 msgstr ""
 
-#: includes/class-itmms-ask-imam.php:937
+#: includes/class-itmms-ask-imam.php:938
 msgid "If the answer is marked public, it will appear in the answered questions library."
 msgstr ""
 
@@ -2760,7 +2761,7 @@ msgstr ""
 msgid "Imam Question"
 msgstr ""
 
-#: includes/class-itmms-ask-imam.php:952
+#: includes/class-itmms-ask-imam.php:953
 msgid "Imam's answer"
 msgstr ""
 
@@ -3103,7 +3104,7 @@ msgstr ""
 msgid "Keep this location"
 msgstr ""
 
-#: includes/class-itmms-ask-imam.php:931
+#: includes/class-itmms-ask-imam.php:932
 msgid "Keep this question private"
 msgstr ""
 
@@ -3738,7 +3739,7 @@ msgstr ""
 msgid "Minbar is for khatibs and Friday planning. Start simple: one schedule entry, then later add archive or sermon notes."
 msgstr ""
 
-#: includes/class-itmms-ask-imam.php:919
+#: includes/class-itmms-ask-imam.php:920
 msgid "Minbar Q&A"
 msgstr ""
 
@@ -3902,7 +3903,7 @@ msgstr ""
 msgid "Muslim World League"
 msgstr ""
 
-#: admin/assets/js/modules/minbar.js:447 includes/class-itmms-ask-imam.php:927
+#: admin/assets/js/modules/minbar.js:447 includes/class-itmms-ask-imam.php:928
 msgid "Name"
 msgstr ""
 
@@ -4099,7 +4100,7 @@ msgstr ""
 msgid "No profiles yet."
 msgstr ""
 
-#: includes/class-itmms-ask-imam.php:949
+#: includes/class-itmms-ask-imam.php:950
 msgid "No public answers found"
 msgstr ""
 
@@ -4427,7 +4428,7 @@ msgstr ""
 msgid "Open with praise, greeting, and the theme."
 msgstr ""
 
-#: admin/assets/js/modules/minbar.js:447 includes/class-itmms-ask-imam.php:929
+#: admin/assets/js/modules/minbar.js:447 includes/class-itmms-ask-imam.php:930
 msgid "Optional"
 msgstr ""
 
@@ -4495,7 +4496,7 @@ msgstr ""
 msgid "Optional URL override, for example /masjidos-display/?theme=light."
 msgstr ""
 
-#: includes/class-itmms-ask-imam.php:930
+#: includes/class-itmms-ask-imam.php:931
 msgid "Optional, never shown publicly"
 msgstr ""
 
@@ -4607,7 +4608,7 @@ msgstr ""
 msgid "PDF / Doc URL"
 msgstr ""
 
-#: admin/assets/js/modules/minbar.js:501 admin/assets/js/modules/minbar.js:659 includes/class-itmms-ask-imam.php:1015
+#: admin/assets/js/modules/minbar.js:501 admin/assets/js/modules/minbar.js:659 includes/class-itmms-ask-imam.php:1016
 msgid "Pending"
 msgstr ""
 
@@ -4679,11 +4680,11 @@ msgstr ""
 msgid "Play"
 msgstr ""
 
-#: includes/class-itmms-ask-imam.php:939
+#: includes/class-itmms-ask-imam.php:940
 msgid "Please check the form"
 msgstr ""
 
-#: includes/class-itmms-ask-imam.php:942
+#: includes/class-itmms-ask-imam.php:943
 msgid "Please write a clear question before submitting."
 msgstr ""
 
@@ -4972,7 +4973,7 @@ msgstr ""
 msgid "Qibla Direction"
 msgstr ""
 
-#: includes/class-itmms-ask-imam.php:951
+#: includes/class-itmms-ask-imam.php:952
 msgid "Question asked"
 msgstr ""
 
@@ -4988,7 +4989,7 @@ msgstr ""
 msgid "Question Details"
 msgstr ""
 
-#: includes/class-itmms-ask-imam.php:935
+#: includes/class-itmms-ask-imam.php:936
 msgid "Question received"
 msgstr ""
 
@@ -4996,11 +4997,11 @@ msgstr ""
 msgid "Question Submission Form"
 msgstr ""
 
-#: includes/class-itmms-ask-imam.php:936
+#: includes/class-itmms-ask-imam.php:937
 msgid "Question submitted. The imam can now review it from the admin panel."
 msgstr ""
 
-#: includes/class-itmms-ask-imam.php:932
+#: includes/class-itmms-ask-imam.php:933
 msgid "Questions are reviewed before answers appear publicly."
 msgstr ""
 
@@ -5359,11 +5360,11 @@ msgstr ""
 msgid "Scrolling or list-style mosque announcements with priority, types, and expiry dates."
 msgstr ""
 
-#: admin/assets/js/modules/minbar.js:326 includes/class-itmms-ask-imam.php:948 public/templates/khutbah-archive.php:13 public/templates/khutbah-search.php:13
+#: admin/assets/js/modules/minbar.js:326 includes/class-itmms-ask-imam.php:949 public/templates/khutbah-archive.php:13 public/templates/khutbah-search.php:13
 msgid "Search"
 msgstr ""
 
-#: includes/class-itmms-ask-imam.php:946
+#: includes/class-itmms-ask-imam.php:947
 msgid "Search answers..."
 msgstr ""
 
@@ -5419,7 +5420,7 @@ msgstr ""
 msgid "Search Questions"
 msgstr ""
 
-#: includes/class-itmms-ask-imam.php:945
+#: includes/class-itmms-ask-imam.php:946
 msgid "Search the answered library before submitting a new question."
 msgstr ""
 
@@ -5467,7 +5468,7 @@ msgstr ""
 msgid "Seconds between slides (6 to 60)."
 msgstr ""
 
-#: includes/class-itmms-ask-imam.php:943
+#: includes/class-itmms-ask-imam.php:944
 msgid "Security check failed. Please refresh the page and try again."
 msgstr ""
 
@@ -5635,7 +5636,7 @@ msgstr ""
 msgid "Share"
 msgstr ""
 
-#: includes/class-itmms-ask-imam.php:921
+#: includes/class-itmms-ask-imam.php:922
 msgid "Short title"
 msgstr ""
 
@@ -6115,15 +6116,15 @@ msgstr ""
 msgid "Stream high quality Surah recitations directly"
 msgstr ""
 
-#: includes/class-itmms-ask-imam.php:933
+#: includes/class-itmms-ask-imam.php:934
 msgid "Submit Question"
 msgstr ""
 
-#: includes/class-itmms-ask-imam.php:920
+#: includes/class-itmms-ask-imam.php:921
 msgid "Submit your Islamic question. The imam will review it before answering."
 msgstr ""
 
-#: includes/class-itmms-ask-imam.php:934
+#: includes/class-itmms-ask-imam.php:935
 msgid "Submitting..."
 msgstr ""
 
@@ -6395,7 +6396,7 @@ msgstr ""
 msgid "Toggle menu"
 msgstr ""
 
-#: includes/class-itmms-ask-imam.php:941
+#: includes/class-itmms-ask-imam.php:942
 msgid "Too many questions were submitted recently. Please try again later."
 msgstr ""
 
@@ -6467,7 +6468,7 @@ msgstr ""
 msgid "Try another category or increase the limit."
 msgstr ""
 
-#: includes/class-itmms-ask-imam.php:950
+#: includes/class-itmms-ask-imam.php:951
 msgid "Try another search term or submit a new question."
 msgstr ""
 
@@ -6911,7 +6912,7 @@ msgstr ""
 msgid "Visitors can switch month and year without reloading the page"
 msgstr ""
 
-#: admin/assets/js/modules/minbar.js:454 admin/assets/js/modules/minbar.js:560 includes/class-itmms-ask-imam.php:451
+#: admin/assets/js/modules/minbar.js:454 admin/assets/js/modules/minbar.js:560 includes/class-itmms-ask-imam.php:452
 msgid "Website"
 msgstr ""
 
@@ -7003,7 +7004,7 @@ msgstr ""
 msgid "Write the basics"
 msgstr ""
 
-#: includes/class-itmms-ask-imam.php:924
+#: includes/class-itmms-ask-imam.php:925
 msgid "Write the question clearly. Avoid sharing sensitive personal details."
 msgstr ""
 
@@ -7043,7 +7044,7 @@ msgstr ""
 msgid "Your prayer calculation is ready! Publish a ready-to-use Prayer Times page in one click or open the Mosque TV screen."
 msgstr ""
 
-#: includes/class-itmms-ask-imam.php:923
+#: includes/class-itmms-ask-imam.php:924
 msgid "Your question"
 msgstr ""
 

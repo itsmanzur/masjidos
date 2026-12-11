@@ -31,7 +31,8 @@ msgstr "%1$d/%2$d সম্পন্ন (%3$d%%)"
 msgid "%1$d of %2$d steps completed (%3$d%%)"
 msgstr "%1$d/%2$d ধাপ সম্পন্ন (%3$d%%)"
 
-#: includes/class-itmms-ask-imam.php:293
+#. translators: 1: view count, 2: helpful vote count.
+#: includes/class-itmms-ask-imam.php:294
 msgid "%1$d views, %2$d helpful"
 msgstr "%1$d ভিউ, %2$d সহায়ক"
 
@@ -55,7 +56,7 @@ msgid "%d days"
 msgstr "%d দিন"
 
 #. translators: %d: helpful vote count
-#: includes/class-itmms-ask-imam.php:675
+#: includes/class-itmms-ask-imam.php:676
 msgid "%d helpful"
 msgid_plural "%d helpful"
 msgstr[0] "%d সহায়ক"
@@ -75,7 +76,7 @@ msgid "%d results"
 msgstr "%dটি ফলাফল"
 
 #. translators: %d: view count
-#: includes/class-itmms-ask-imam.php:682
+#: includes/class-itmms-ask-imam.php:683
 msgid "%d view"
 msgid_plural "%d views"
 msgstr[0] "%d ভিউ"
@@ -376,7 +377,7 @@ msgstr "AI Assistant একটি MasjidOS Pro ফিচার।"
 msgid "AI Assistant is available in MasjidOS Pro. Free includes outline editor, bookmarks, and print."
 msgstr "AI Assistant পাওয়া যায় MasjidOS Pro-তে। Free-এ আউটলাইন এডিটর, বুকমার্ক ও প্রিন্ট আছে।"
 
-#: includes/class-itmms-ask-imam.php:1028 includes/class-itmms-khutbah.php:23
+#: includes/class-itmms-ask-imam.php:1029 includes/class-itmms-khutbah.php:23
 msgid "Akhlaq"
 msgstr "আখলাক"
 
@@ -392,7 +393,7 @@ msgstr "সব"
 msgid "All Articles"
 msgstr "সব আর্টিকেল"
 
-#: admin/assets/js/modules/minbar.js:176 includes/class-itmms-ask-imam.php:947 public/templates/khutbah-archive.php:16
+#: admin/assets/js/modules/minbar.js:176 includes/class-itmms-ask-imam.php:948 public/templates/khutbah-archive.php:16
 msgid "All categories"
 msgstr "সব ক্যাটাগরি"
 
@@ -472,15 +473,15 @@ msgstr "প্রশ্নের উত্তর দিন"
 msgid "Answer with care. Public answers will later be shown in the Ask the Imam public archive when the public widget is enabled."
 msgstr "সতর্কতার সাথে উত্তর দিন। পাবলিক উত্তরগুলো পরবর্তীতে আস্ক দ্য ইমাম পাবলিক আর্কাইভে প্রদর্শিত হবে যখন পাবলিক উইজেট সক্রিয় করা হবে।"
 
-#: includes/class-itmms-ask-imam.php:1016 includes/class-itmms-ask-imam.php:260
+#: includes/class-itmms-ask-imam.php:1017 includes/class-itmms-ask-imam.php:260
 msgid "Answered"
 msgstr "উত্তর দেওয়া হয়েছে"
 
-#: includes/class-itmms-ask-imam.php:944
+#: includes/class-itmms-ask-imam.php:945
 msgid "Answered by the Imam"
 msgstr "ইমাম কর্তৃক উত্তর দেওয়া হয়েছে"
 
-#: admin/assets/js/modules/docs.js:936 includes/class-itmms-ask-imam.php:504
+#: admin/assets/js/modules/docs.js:936 includes/class-itmms-ask-imam.php:505
 msgid "Answered Questions"
 msgstr "উত্তর দেওয়া প্রশ্নসমূহ"
 
@@ -500,7 +501,7 @@ msgstr "অ্যাপল ক্যালেন্ডার (.ics)"
 msgid "April"
 msgstr "এপ্রিল"
 
-#: includes/class-itmms-ask-imam.php:1027 includes/class-itmms-khutbah.php:22
+#: includes/class-itmms-ask-imam.php:1028 includes/class-itmms-khutbah.php:22
 msgid "Aqeedah"
 msgstr "আকিদা"
 
@@ -580,7 +581,7 @@ msgstr "আর্টিকেল শর্টকোড অ্যাট্রি�
 msgid "Articles work like a normal WordPress post, with extra Islamic fields on the side."
 msgstr "আর্টিকেল সাধারণ ওয়ার্ডপ্রেস পোস্টের মতো, পাশে অতিরিক্ত ইসলামিক ফিল্ডসহ।"
 
-#: includes/class-itmms-ask-imam.php:938
+#: includes/class-itmms-ask-imam.php:939
 msgid "Ask another question"
 msgstr "আরেকটি প্রশ্ন জিজ্ঞাসা করুন"
 
@@ -588,7 +589,7 @@ msgstr "আরেকটি প্রশ্ন জিজ্ঞাসা করু
 msgid "Ask for pardon"
 msgstr "ক্ষমা প্রার্থনা"
 
-#: admin/assets/js/app.js:136 admin/assets/js/modules/docs.js:910 admin/assets/js/modules/features.js:213 admin/class-itmms-admin.php:129 admin/class-itmms-admin.php:130 includes/class-itmms-ask-imam.php:420 includes/class-itmms-ask-imam.php:87 includes/class-itmms-ask-imam.php:96
+#: admin/assets/js/app.js:136 admin/assets/js/modules/docs.js:910 admin/assets/js/modules/features.js:213 admin/class-itmms-admin.php:129 admin/class-itmms-admin.php:130 includes/class-itmms-ask-imam.php:421 includes/class-itmms-ask-imam.php:87 includes/class-itmms-ask-imam.php:96
 msgid "Ask the Imam"
 msgstr "ইমামকে জিজ্ঞাসা করুন"
 
@@ -977,7 +978,7 @@ msgstr "ক্যাটাগরি"
 msgid "Categories come from MasjidOS > Duas Library."
 msgstr "ক্যাটাগরিগুলো MasjidOS > দোয়া লাইব্রেরি থেকে আসে।"
 
-#: admin/assets/js/block-editor.js:448 admin/assets/js/block-editor.js:603 admin/assets/js/modules/docs.js:753 admin/assets/js/modules/features.js:158 admin/assets/js/modules/features.js:228 admin/assets/js/modules/features.js:92 admin/assets/js/modules/minbar.js:191 admin/assets/js/modules/minbar.js:278 includes/class-itmms-ask-imam.php:256 includes/class-itmms-ask-imam.php:925 includes/class-itmms-duas-azkar.php:27 includes/class-itmms-education.php:451 public/templates/khutbah-archive.php:15
+#: admin/assets/js/block-editor.js:448 admin/assets/js/block-editor.js:603 admin/assets/js/modules/docs.js:753 admin/assets/js/modules/features.js:158 admin/assets/js/modules/features.js:228 admin/assets/js/modules/features.js:92 admin/assets/js/modules/minbar.js:191 admin/assets/js/modules/minbar.js:278 includes/class-itmms-ask-imam.php:256 includes/class-itmms-ask-imam.php:926 includes/class-itmms-duas-azkar.php:27 includes/class-itmms-education.php:451 public/templates/khutbah-archive.php:15
 msgid "Category"
 msgstr "ক্যাটাগরি"
 
@@ -1129,7 +1130,7 @@ msgstr "Settings > Calculation থেকে local calculation preset অথব�
 msgid "Choose Admin Language"
 msgstr "অ্যাডমিন ভাষা বেছে নিন"
 
-#: includes/class-itmms-ask-imam.php:926
+#: includes/class-itmms-ask-imam.php:927
 msgid "Choose category"
 msgstr "ক্যাটাগরি বেছে নিন"
 
@@ -1233,7 +1234,7 @@ msgstr "পপআপ বন্ধ করুন"
 msgid "Close preview"
 msgstr "প্রিভিউ বন্ধ করুন"
 
-#: includes/class-itmms-ask-imam.php:1017
+#: includes/class-itmms-ask-imam.php:1018
 msgid "Closed"
 msgstr "বন্ধ"
 
@@ -1457,7 +1458,7 @@ msgstr "দিনের সময় রিলিজ করা যায়নি।"
 msgid "Could not save. Please try again."
 msgstr "সংরক্ষণ করা যায়নি। আবার চেষ্টা করুন।"
 
-#: includes/class-itmms-ask-imam.php:940
+#: includes/class-itmms-ask-imam.php:941
 msgid "Could not submit the question. Please try again."
 msgstr "প্রশ্নটি জমা দেওয়া যায়নি। দয়া করে আবার চেষ্টা করুন।"
 
@@ -1621,7 +1622,7 @@ msgstr "আরবি, অর্থ, কাউন্টার, শেয়ার
 msgid "Daily duas, azkar counters, sharing, and audio-ready cards"
 msgstr "দৈনিক দোয়া, আজকার কাউন্টার, শেয়ারিং এবং অডিও-ready কার্ড"
 
-#: includes/class-itmms-ask-imam.php:1029
+#: includes/class-itmms-ask-imam.php:1030
 msgid "Daily Life"
 msgstr "দৈনন্দিন জীবন"
 
@@ -2073,7 +2074,7 @@ msgstr "ঈদের ঘোষণা"
 msgid "Elevated prayer times layout for homepage heroes. Available in MasjidOS Pro."
 msgstr "হোমপেজের হিরো অংশের জন্য আকর্ষণীয় নামাজের সময়ের লেআউট। MasjidOS Pro-তে পাওয়া যায়।"
 
-#: admin/assets/js/modules/minbar.js:450 includes/class-itmms-ask-imam.php:928
+#: admin/assets/js/modules/minbar.js:450 includes/class-itmms-ask-imam.php:929
 msgid "Email"
 msgstr "ইমেইল"
 
@@ -2221,7 +2222,7 @@ msgstr "উদাহরণ: শুক্রবারের পার্কিং
 msgid "Example: Imam & Khatib, Madani Masjid."
 msgstr "উদাহরণ: ইমাম ও খতিব, মাদানি মসজিদ।"
 
-#: includes/class-itmms-ask-imam.php:922
+#: includes/class-itmms-ask-imam.php:923
 msgid "Example: Is Friday ghusl Sunnah?"
 msgstr "উদাহরণ: শুক্রবারের গোসল কি সুন্নাহ?"
 
@@ -2349,7 +2350,7 @@ msgstr "মসজিদের অফিসিয়াল সময়সূচির 
 msgid "Finish Setup — Open Dashboard ✓"
 msgstr "সেটআপ শেষ — ড্যাশবোর্ড খুলুন ✓"
 
-#: includes/class-itmms-ask-imam.php:1026 includes/class-itmms-khutbah.php:24
+#: includes/class-itmms-ask-imam.php:1027 includes/class-itmms-khutbah.php:24
 msgid "Fiqh"
 msgstr "ফিকহ"
 
@@ -2743,7 +2744,7 @@ msgstr "ইসলামিক আর্টিকেল কীভাবে প্
 msgid "How to use Minbar (Friday tools)"
 msgstr "মিম্বার কীভাবে ব্যবহার করবেন (জুমার টুলস)"
 
-#: includes/class-itmms-ask-imam.php:937
+#: includes/class-itmms-ask-imam.php:938
 msgid "If the answer is marked public, it will appear in the answered questions library."
 msgstr "যদি উত্তরটি পাবলিক হিসেবে চিহ্নিত করা হয়, তবে এটি উত্তর দেওয়া প্রশ্নগুলোর লাইব্রেরিতে প্রদর্শিত হবে।"
 
@@ -2763,7 +2764,7 @@ msgstr "ইমামের উত্তরের লাইব্রেরি"
 msgid "Imam Question"
 msgstr "ইমামের প্রশ্ন"
 
-#: includes/class-itmms-ask-imam.php:952
+#: includes/class-itmms-ask-imam.php:953
 msgid "Imam's answer"
 msgstr "ইমামের উত্তর"
 
@@ -3106,7 +3107,7 @@ msgstr "নিজের প্রস্তুতির জন্য আয়াত
 msgid "Keep this location"
 msgstr "এই লোকেশনই রাখুন"
 
-#: includes/class-itmms-ask-imam.php:931
+#: includes/class-itmms-ask-imam.php:932
 msgid "Keep this question private"
 msgstr "এই প্রশ্নটি প্রাইভেট রাখুন"
 
@@ -3741,7 +3742,7 @@ msgstr "মিম্বার"
 msgid "Minbar is for khatibs and Friday planning. Start simple: one schedule entry, then later add archive or sermon notes."
 msgstr "মিম্বার খতিব ও জুমা পরিকল্পনার জন্য। সহজ করে শুরু করুন: একটি সময়সূচি এন্ট্রি, পরে আর্কাইভ বা খুতবার নোট।"
 
-#: includes/class-itmms-ask-imam.php:919
+#: includes/class-itmms-ask-imam.php:920
 msgid "Minbar Q&A"
 msgstr "মিম্বার প্রশ্নোত্তর"
 
@@ -3905,7 +3906,7 @@ msgstr "মুসলিম"
 msgid "Muslim World League"
 msgstr "মুসলিম ওয়ার্ল্ড লিগ"
 
-#: admin/assets/js/modules/minbar.js:447 includes/class-itmms-ask-imam.php:927
+#: admin/assets/js/modules/minbar.js:447 includes/class-itmms-ask-imam.php:928
 msgid "Name"
 msgstr "নাম"
 
@@ -4102,7 +4103,7 @@ msgstr "নামাজের সময় পাওয়া যায়নি"
 msgid "No profiles yet."
 msgstr "এখনো কোনো প্রোফাইল নেই।"
 
-#: includes/class-itmms-ask-imam.php:949
+#: includes/class-itmms-ask-imam.php:950
 msgid "No public answers found"
 msgstr "কোনো পাবলিক উত্তর পাওয়া যায়নি"
 
@@ -4430,7 +4431,7 @@ msgstr "ওয়েলকাম গাইড খুলুন"
 msgid "Open with praise, greeting, and the theme."
 msgstr "প্রশংসা, সালাম ও মূল বিষয় দিয়ে শুরু করুন।"
 
-#: admin/assets/js/modules/minbar.js:447 includes/class-itmms-ask-imam.php:929
+#: admin/assets/js/modules/minbar.js:447 includes/class-itmms-ask-imam.php:930
 msgid "Optional"
 msgstr "ঐচ্ছিক"
 
@@ -4498,7 +4499,7 @@ msgstr "বড় স্ক্রিনের জন্য ঐচ্ছিক UR
 msgid "Optional URL override, for example /masjidos-display/?theme=light."
 msgstr "ঐচ্ছিক URL, যেমন /masjidos-display/?theme=light।"
 
-#: includes/class-itmms-ask-imam.php:930
+#: includes/class-itmms-ask-imam.php:931
 msgid "Optional, never shown publicly"
 msgstr "ঐচ্ছিক, কখনোই প্রকাশ্যে দেখানো হবে না"
 
@@ -4610,7 +4611,7 @@ msgstr "পিডিএফ"
 msgid "PDF / Doc URL"
 msgstr "PDF / ডক URL"
 
-#: admin/assets/js/modules/minbar.js:501 admin/assets/js/modules/minbar.js:659 includes/class-itmms-ask-imam.php:1015
+#: admin/assets/js/modules/minbar.js:501 admin/assets/js/modules/minbar.js:659 includes/class-itmms-ask-imam.php:1016
 msgid "Pending"
 msgstr "অপেক্ষমাণ"
 
@@ -4682,11 +4683,11 @@ msgstr "প্ল্যানার"
 msgid "Play"
 msgstr "চালান"
 
-#: includes/class-itmms-ask-imam.php:939
+#: includes/class-itmms-ask-imam.php:940
 msgid "Please check the form"
 msgstr "দয়া করে ফর্মটি পরীক্ষা করুন"
 
-#: includes/class-itmms-ask-imam.php:942
+#: includes/class-itmms-ask-imam.php:943
 msgid "Please write a clear question before submitting."
 msgstr "জমা দেওয়ার আগে দয়া করে একটি স্পষ্ট প্রশ্ন লিখুন।"
 
@@ -4975,7 +4976,7 @@ msgstr "কিবলা"
 msgid "Qibla Direction"
 msgstr "কিবলার দিক"
 
-#: includes/class-itmms-ask-imam.php:951
+#: includes/class-itmms-ask-imam.php:952
 msgid "Question asked"
 msgstr "প্রশ্ন করা হয়েছে"
 
@@ -4991,7 +4992,7 @@ msgstr "প্রশ্ন ক্যাটাগরি"
 msgid "Question Details"
 msgstr "প্রশ্নের বিবরণ"
 
-#: includes/class-itmms-ask-imam.php:935
+#: includes/class-itmms-ask-imam.php:936
 msgid "Question received"
 msgstr "প্রশ্ন পাওয়া গেছে"
 
@@ -4999,11 +5000,11 @@ msgstr "প্রশ্ন পাওয়া গেছে"
 msgid "Question Submission Form"
 msgstr "প্রশ্ন জমা দেওয়ার ফর্ম"
 
-#: includes/class-itmms-ask-imam.php:936
+#: includes/class-itmms-ask-imam.php:937
 msgid "Question submitted. The imam can now review it from the admin panel."
 msgstr "প্রশ্ন জমা দেওয়া হয়েছে। ইমাম এখন অ্যাডমিন প্যানেল থেকে এটি পর্যালোচনা করতে পারেন।"
 
-#: includes/class-itmms-ask-imam.php:932
+#: includes/class-itmms-ask-imam.php:933
 msgid "Questions are reviewed before answers appear publicly."
 msgstr "উত্তরগুলো প্রকাশ্যে আসার আগে প্রশ্নগুলো পর্যালোচনা করা হয়।"
 
@@ -5362,11 +5363,11 @@ msgstr "নির্ধারিত নোটিশ, পাবলিক তা�
 msgid "Scrolling or list-style mosque announcements with priority, types, and expiry dates."
 msgstr "অগ্রাধিকার, ধরন ও মেয়াদ সহ স্ক্রলিং বা তালিকা আকারে মসজিদের ঘোষণা।"
 
-#: admin/assets/js/modules/minbar.js:326 includes/class-itmms-ask-imam.php:948 public/templates/khutbah-archive.php:13 public/templates/khutbah-search.php:13
+#: admin/assets/js/modules/minbar.js:326 includes/class-itmms-ask-imam.php:949 public/templates/khutbah-archive.php:13 public/templates/khutbah-search.php:13
 msgid "Search"
 msgstr "অনুসন্ধান"
 
-#: includes/class-itmms-ask-imam.php:946
+#: includes/class-itmms-ask-imam.php:947
 msgid "Search answers..."
 msgstr "উত্তর খুঁজুন..."
 
@@ -5422,7 +5423,7 @@ msgstr "প্রশ্ন ক্যাটাগরি খুঁজুন"
 msgid "Search Questions"
 msgstr "প্রশ্ন খুঁজুন"
 
-#: includes/class-itmms-ask-imam.php:945
+#: includes/class-itmms-ask-imam.php:946
 msgid "Search the answered library before submitting a new question."
 msgstr "নতুন প্রশ্ন জমা দেওয়ার আগে উত্তর দেওয়া লাইব্রেরিটি সার্চ করে দেখুন।"
 
@@ -5470,7 +5471,7 @@ msgstr "দ্বিতীয় খুতবা"
 msgid "Seconds between slides (6 to 60)."
 msgstr "স্লাইডের মধ্যে সেকেন্ড (৬ থেকে ৬০)।"
 
-#: includes/class-itmms-ask-imam.php:943
+#: includes/class-itmms-ask-imam.php:944
 msgid "Security check failed. Please refresh the page and try again."
 msgstr "নিরাপত্তা পরীক্ষা ব্যর্থ হয়েছে। অনুগ্রহ করে পেজটি রিফ্রেশ করে আবার চেষ্টা করুন।"
 
@@ -5638,7 +5639,7 @@ msgstr "সেটআপ উইজার্ড"
 msgid "Share"
 msgstr "শেয়ার"
 
-#: includes/class-itmms-ask-imam.php:921
+#: includes/class-itmms-ask-imam.php:922
 msgid "Short title"
 msgstr "সংক্ষিপ্ত শিরোনাম"
 
@@ -6118,15 +6119,15 @@ msgstr "কিবলা সক্রিয় থাকলে এখনো কি�
 msgid "Stream high quality Surah recitations directly"
 msgstr "উচ্চমানের সুরা তিলাওয়াত সরাসরি stream করে"
 
-#: includes/class-itmms-ask-imam.php:933
+#: includes/class-itmms-ask-imam.php:934
 msgid "Submit Question"
 msgstr "প্রশ্ন জমা দিন"
 
-#: includes/class-itmms-ask-imam.php:920
+#: includes/class-itmms-ask-imam.php:921
 msgid "Submit your Islamic question. The imam will review it before answering."
 msgstr "আপনার ইসলামিক প্রশ্নটি জমা দিন। উত্তর দেওয়ার আগে ইমাম এটি পর্যালোচনা করবেন।"
 
-#: includes/class-itmms-ask-imam.php:934
+#: includes/class-itmms-ask-imam.php:935
 msgid "Submitting..."
 msgstr "জমা দেওয়া হচ্ছে..."
 
@@ -6398,7 +6399,7 @@ msgstr "%s চালু বা বন্ধ করুন"
 msgid "Toggle menu"
 msgstr "মেনু টগল"
 
-#: includes/class-itmms-ask-imam.php:941
+#: includes/class-itmms-ask-imam.php:942
 msgid "Too many questions were submitted recently. Please try again later."
 msgstr "সম্প্রতি খুব বেশি প্রশ্ন জমা দেওয়া হয়েছে। অনুগ্রহ করে পরে আবার চেষ্টা করুন।"
 
@@ -6470,7 +6471,7 @@ msgstr "আল্লাহর ওপর ভরসা"
 msgid "Try another category or increase the limit."
 msgstr "অন্য ক্যাটাগরি চেষ্টা করুন অথবা লিমিট বাড়ান।"
 
-#: includes/class-itmms-ask-imam.php:950
+#: includes/class-itmms-ask-imam.php:951
 msgid "Try another search term or submit a new question."
 msgstr "অন্য কোনো সার্চ টার্ম চেষ্টা করুন অথবা নতুন প্রশ্ন জমা দিন।"
 
@@ -6914,7 +6915,7 @@ msgstr "দর্শনার্থীরা নতুন প্রশ্ন জ
 msgid "Visitors can switch month and year without reloading the page"
 msgstr "দর্শনার্থীরা পাতা রিলোড না করেই মাস ও বছর বদলাতে পারেন"
 
-#: admin/assets/js/modules/minbar.js:454 admin/assets/js/modules/minbar.js:560 includes/class-itmms-ask-imam.php:451
+#: admin/assets/js/modules/minbar.js:454 admin/assets/js/modules/minbar.js:560 includes/class-itmms-ask-imam.php:452
 msgid "Website"
 msgstr "ওয়েবসাইট"
 
@@ -7006,7 +7007,7 @@ msgstr "WP সাইট টাইমজোন %s"
 msgid "Write the basics"
 msgstr "মূল অংশ লিখুন"
 
-#: includes/class-itmms-ask-imam.php:924
+#: includes/class-itmms-ask-imam.php:925
 msgid "Write the question clearly. Avoid sharing sensitive personal details."
 msgstr "প্রশ্নটি স্পষ্টভাবে লিখুন। সংবেদনশীল ব্যক্তিগত তথ্য শেয়ার করা এড়িয়ে চলুন।"
 
@@ -7046,7 +7047,7 @@ msgstr "আপনার নিজের কনটেন্ট"
 msgid "Your prayer calculation is ready! Publish a ready-to-use Prayer Times page in one click or open the Mosque TV screen."
 msgstr "আপনার নামাজের গণনা প্রস্তুত! এক ক্লিকে তৈরি নামাজের সময়ের পেজ প্রকাশ করুন অথবা মসজিদের TV স্ক্রিন খুলুন।"
 
-#: includes/class-itmms-ask-imam.php:923
+#: includes/class-itmms-ask-imam.php:924
 msgid "Your question"
 msgstr "আপনার প্রশ্ন"
 
