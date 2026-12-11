@@ -1,6 +1,6 @@
 const fs = require('node:fs');
 const path = require('node:path');
-const { execSync } = require('node:child_process');
+const { execFileSync } = require('node:child_process');
 
 const rootDir = path.resolve(__dirname, '..', '..');
 const releaseDir = path.join(rootDir, '_release');
@@ -55,16 +55,15 @@ for (const item of items) {
     }
 }
 
-// Run Compress-Archive via powershell
+// Windows ships bsdtar, which writes real ZIP files. Call it by full path so
+// Git Bash does not pick GNU tar (that silently produces a broken .zip).
 console.log(`Zipping to ${zipPath}...`);
 try {
-    try {
-        execSync(`tar -a -c -f "_release/${zipName}" -C "_release" masjidos`, { cwd: rootDir, stdio: 'inherit' });
-    } catch (e) {
-        execSync(`powershell -Command "Compress-Archive -Path _release/masjidos -DestinationPath _release/${zipName} -Force"`, {
-            cwd: rootDir,
-            stdio: 'inherit'
-        });
+    if (process.platform === 'win32') {
+        const tar = path.join(process.env.SystemRoot || 'C:\\Windows', 'System32', 'tar.exe');
+        execFileSync(tar, ['-a', '-c', '-f', zipName, 'masjidos'], { cwd: releaseDir, stdio: 'inherit' });
+    } else {
+        execFileSync('zip', ['-r', '-q', zipName, 'masjidos'], { cwd: releaseDir, stdio: 'inherit' });
     }
 } catch (err) {
     console.error('Error zipping archive:', err.message);

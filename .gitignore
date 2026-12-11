@@ -3,3 +3,5 @@
 /.git/
 Thumbs.db
 .DS_Store
+/_release/*.zip
+/_release/masjidos*/
