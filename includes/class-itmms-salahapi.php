@@ -158,7 +158,7 @@ final class ITMMS_SalahAPI {
 		return [
 			'date'        => (string) ( $day['date'] ?? '' ),
 			'timezone'    => (string) ( $day['timezone'] ?? '' ),
-			'hijri_date'  => (string) ( $day['hijri_date'] ?? '' ),
+			'hijri_date'  => is_array( $day['hijri_date'] ?? null ) ? $day['hijri_date'] : [],
 			'prayers'     => $prayers,
 			'next_prayer' => $next,
 			'meta'        => is_array( $day['meta'] ?? null ) ? $day['meta'] : [],

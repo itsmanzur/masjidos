@@ -70,6 +70,9 @@ jobs:
           wp core version --path=/tmp/wp
       - name: Activate plugin and exercise it
         run: |
+          # Repeat the output as annotations on failure, so the reason shows without opening the log.
+          exec 3>&1 > /tmp/smoke.log 2>&1
+          trap 'code=$?; cat /tmp/smoke.log >&3; if [ "$code" != 0 ]; then tail -n 10 /tmp/smoke.log | sed "s/^/::error::/" >&3; fi' EXIT
           mkdir -p /tmp/wp/wp-content/plugins/masjidos
           cp -R masjidos.php uninstall.php readme.txt admin includes public languages /tmp/wp/wp-content/plugins/masjidos/
           wp plugin activate masjidos --path=/tmp/wp

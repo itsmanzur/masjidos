@@ -290,6 +290,7 @@ final class ITMMS_Ask_Imam {
 		if ( 'itmms_qa_popularity' === $column ) {
 			$views = (int) get_post_meta( $post_id, '_itmms_qa_views', true );
 			$helpful = (int) get_post_meta( $post_id, '_itmms_qa_helpful', true );
+			/* translators: 1: view count, 2: helpful vote count. */
 			echo esc_html( sprintf( __( '%1$d views, %2$d helpful', 'masjidos' ), max( 0, $views ), max( 0, $helpful ) ) );
 			return;
 		}
@@ -440,7 +441,7 @@ final class ITMMS_Ask_Imam {
 				<h2><?php echo esc_html( (string) $atts['title'] ); ?></h2>
 				<p><?php echo esc_html( $labels['form_intro'] ); ?></p>
 			</header>
-			<?php echo $this->sanitize_public_html( $message ); ?>
+			<?php echo $this->sanitize_public_html( $message ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Sanitized with wp_kses. ?>
 			<?php if ( ! $submitted ) : ?>
 			<form class="itmms-public-qa__form" method="post" action="">
 				<?php wp_nonce_field( 'itmms_public_ask_imam', 'itmms_ask_imam_nonce' ); ?>
