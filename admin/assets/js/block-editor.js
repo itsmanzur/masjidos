@@ -213,7 +213,6 @@
 				var data = canEditData ? siteData.use( config.dataKey ) : null;
 				var editingState = canEditData ? siteData.useEditing( data ) : [ false, null ];
 				var isEditingData = editingState[ 0 ];
-				var setIsEditingData = editingState[ 1 ];
 
 				var canvasContent;
 				if ( isEditingData ) {
@@ -233,16 +232,7 @@
 
 				return [
 					BlockControls && ToolbarGroup && ToolbarButton ? createElement( BlockControls, { key: 'toolbar' },
-						canEditData ? createElement( ToolbarGroup, null,
-							createElement( ToolbarButton, {
-								icon: 'edit',
-								text: isEditingData ? __( 'Show preview', 'masjidos' ) : __( 'Edit information', 'masjidos' ),
-								isPressed: isEditingData,
-								onClick: function () {
-									setIsEditingData( ! isEditingData );
-								}
-							} )
-						) : null,
+						canEditData ? siteData.toolbar( editingState ) : null,
 						createElement( ToolbarGroup, null,
 							createElement( ToolbarButton, {
 								icon: isLivePreview ? 'visibility' : 'exerpt-view',
@@ -260,9 +250,7 @@
 							[ manageBox ].concat( controls )
 						)
 					),
-					data && data.dirty && ! isEditingData ? createElement( 'p', { key: 'unsaved', className: 'itmms-data-note is-warning' },
-						__( 'Unsaved information is not in this preview yet. It appears after you save.', 'masjidos' )
-					) : null,
+					data && data.dirty && ! isEditingData ? siteData.unsavedNote() : null,
 					canvasContent
 				];
 			},
@@ -652,6 +640,7 @@
 
 	registerMasjidBlock( {
 		name: 'masjidos/duas-azkar',
+		dataKey: 'duas',
 		title: __( 'MasjidOS Duas & Azkar', 'masjidos' ),
 		description: __( 'Display curated duas and azkar with optional counter and share buttons.', 'masjidos' ),
 		icon: 'book-alt',
@@ -739,6 +728,7 @@
 
 	registerMasjidBlock( {
 		name: 'masjidos/custom-duas',
+		dataKey: 'duas',
 		title: __( 'MasjidOS Custom Duas', 'masjidos' ),
 		description: __( 'Show only the duas you added in MasjidOS > Duas Library.', 'masjidos' ),
 		icon: 'book-alt',
@@ -814,6 +804,7 @@
 
 	registerMasjidBlock( {
 		name: 'masjidos/khutbah-archive',
+		dataKey: 'khutbahs',
 		title: __( 'MasjidOS Khutbah Archive', 'masjidos' ),
 		description: __( 'Browse published Jumuah khutbah records with search and filters.', 'masjidos' ),
 		icon: 'portfolio',
@@ -867,6 +858,7 @@
 
 	registerMasjidBlock( {
 		name: 'masjidos/khatib-this-week',
+		dataKey: 'khutbah_schedule',
 		title: __( 'MasjidOS This Week\'s Khatib', 'masjidos' ),
 		description: __( 'Show this Friday\'s scheduled khatib and topic.', 'masjidos' ),
 		icon: 'groups',
@@ -902,6 +894,7 @@
 
 	registerMasjidBlock( {
 		name: 'masjidos/upcoming-khutbah',
+		dataKey: 'khutbah_schedule',
 		title: __( 'MasjidOS Upcoming Khutbahs', 'masjidos' ),
 		description: __( 'List upcoming scheduled or planned Friday topics.', 'masjidos' ),
 		icon: 'calendar-alt',
@@ -946,6 +939,7 @@
 
 	registerMasjidBlock( {
 		name: 'masjidos/khutbah-search',
+		dataKey: 'khutbahs',
 		title: __( 'MasjidOS Khutbah Search', 'masjidos' ),
 		description: __( 'Compact public search for the Minbar archive.', 'masjidos' ),
 		icon: 'search',
@@ -1188,6 +1182,7 @@
 
 	registerMasjidBlock( {
 		name: 'masjidos/articles',
+		dataKey: 'articles',
 		title: __( 'MasjidOS Articles', 'masjidos' ),
 		description: __( 'List published Islamic articles from the MasjidOS Articles CPT.', 'masjidos' ),
 		icon: 'media-document',

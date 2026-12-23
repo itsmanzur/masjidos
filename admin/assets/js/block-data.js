@@ -1,5 +1,5 @@
 /**
- * Edit masjid information (Iqamah, Jumuah, notices, events) inside the block editor.
+ * Edit masjid information (Iqamah, Jumuah, notices, khutbahs and more) inside the block editor.
  *
  * Each module is one record in the core data store. That way WordPress itself
  * tracks unsaved changes, undo, the leave-page warning, and the save panel.
@@ -27,7 +27,11 @@
 		iqamah: __( 'Iqamah times', 'masjidos' ),
 		jumuah: __( 'Jumuah information', 'masjidos' ),
 		announcements: __( 'Notices', 'masjidos' ),
-		events: __( 'Events', 'masjidos' )
+		events: __( 'Events', 'masjidos' ),
+		khutbahs: __( 'Khutbah archive', 'masjidos' ),
+		khutbah_schedule: __( 'Khatib schedule', 'masjidos' ),
+		duas: __( 'Your own duas', 'masjidos' ),
+		articles: __( 'Articles', 'masjidos' )
 	};
 
 	var prayers = [
@@ -222,7 +226,7 @@
 	function field( ui, props ) {
 		var onCanvas = 'canvas' === ui;
 		var type = props.type || 'text';
-		var help = props.required && ! String( props.value || '' ).trim() ? __( 'Title is required.', 'masjidos' ) : props.help;
+		var help = props.required && ! String( props.value || '' ).trim() ? ( 'string' === typeof props.required ? props.required : __( 'Title is required.', 'masjidos' ) ) : props.help;
 
 		if ( 'time' === type ) {
 			return el( TimeField, Object.assign( {}, props, { key: props.key || props.label } ) );
@@ -234,21 +238,23 @@
 				label: props.label,
 				value: props.value,
 				help: help,
+				dir: props.rtl ? 'rtl' : undefined,
 				onChange: props.onChange,
 				__nextHasNoMarginBottom: true
 			};
 			if ( 'textarea' === type ) {
-				return el( components.TextareaControl, Object.assign( common, { rows: 3 } ) );
+				return el( components.TextareaControl, Object.assign( common, { rows: props.rows || 3 } ) );
 			}
 			common.__next40pxDefaultSize = true;
 			if ( props.options ) {
 				return el( Select, { key: common.key, label: props.label, value: props.value, options: props.options, onChange: props.onChange } );
 			}
-			return el( components.TextControl, Object.assign( common, { type: type, min: props.min, max: props.max } ) );
+			return el( components.TextControl, Object.assign( common, { type: type, min: props.min, max: props.max, step: props.step } ) );
 		}
 
 		var inputProps = {
 			value: props.value,
+			dir: props.rtl ? 'rtl' : undefined,
 			onChange: function ( event ) {
 				props.onChange( event.target.value );
 			}
@@ -259,9 +265,9 @@
 				return el( 'option', { key: option.value, value: option.value }, option.label );
 			} ) );
 		} else if ( 'textarea' === type ) {
-			input = el( 'textarea', Object.assign( inputProps, { rows: 2 } ) );
+			input = el( 'textarea', Object.assign( inputProps, { rows: props.rows || 2 } ) );
 		} else {
-			input = el( 'input', Object.assign( inputProps, { type: type, min: props.min, max: props.max } ) );
+			input = el( 'input', Object.assign( inputProps, { type: type, min: props.min, max: props.max, step: props.step } ) );
 		}
 		return el( 'label', { key: props.key || props.label, className: 'itmms-data-field' + ( props.wide ? ' is-wide' : '' ) },
 			el( 'span', null, props.label ),
@@ -282,7 +288,7 @@
 					el( MediaUpload, {
 						allowedTypes: [ 'image' ],
 						onSelect: function ( media ) {
-							onChange( media.url );
+							onChange( media.url, media.id );
 						},
 						render: function ( upload ) {
 							return el( components.Button, { variant: 'secondary', onClick: upload.open },
@@ -291,9 +297,32 @@
 						}
 					} )
 				),
-				url ? el( components.Button, { variant: 'tertiary', onClick: function () { onChange( '' ); } }, __( 'Remove image', 'masjidos' ) ) : null
+				url ? el( components.Button, { variant: 'tertiary', onClick: function () { onChange( '', 0 ); } }, __( 'Remove image', 'masjidos' ) ) : null
 			)
 		);
+	}
+
+	function toggle( label, checked, onChange ) {
+		return el( components.ToggleControl, { key: label, label: label, checked: !! checked, __nextHasNoMarginBottom: true, onChange: onChange } );
+	}
+
+	/**
+	 * Short form of field() for one property of a list item.
+	 */
+	function fieldsOf( ui, item, set ) {
+		return function ( key, label, options ) {
+			return field( ui, Object.assign( {
+				key: key,
+				label: label,
+				value: item[ key ],
+				onChange: function ( value ) {
+					var patch = {};
+					// Decimals stay as typed; the server makes a number of them.
+					patch[ key ] = 'number' === ( options || {} ).type && ! options.step ? Math.max( 0, parseInt( value, 10 ) || 0 ) : value;
+					set( patch );
+				}
+			}, options ) );
+		};
 	}
 
 	/* Iqamah */
@@ -482,7 +511,7 @@
 		];
 	}
 
-	/* Notices and events */
+	/* Lists */
 
 	function toInputDate( value ) {
 		return String( value || '' ).slice( 0, 16 ).replace( ' ', 'T' );
@@ -494,6 +523,29 @@
 		return new Date( date.getTime() - date.getTimezoneOffset() * 60000 ).toISOString().slice( 0, 16 );
 	}
 
+	function nextFriday() {
+		var date = new Date();
+		date.setDate( date.getDate() + ( 12 - date.getDay() ) % 7 );
+		return date.getFullYear() + '-' + pad( date.getMonth() + 1 ) + '-' + pad( date.getDate() );
+	}
+
+	function categoryOptions( name ) {
+		var categories = ( window.itmmsBlockData || {} )[ name ] || {};
+		return [ { label: __( 'No category', 'masjidos' ), value: '' } ].concat( Object.keys( categories ).map( function ( key ) {
+			return { label: categories[ key ], value: key };
+		} ) );
+	}
+
+	/**
+	 * What a list shows, by record id:
+	 *
+	 * - add, empty: button and empty-list texts. note: optional hint above the list.
+	 * - create( record ): values of a new item.
+	 * - fields( ui, item, set, record ): fields of one item; the canvas ('canvas' === ui) shows the main ones only.
+	 * - name( item, record ): optional, when the item has no `title`.
+	 * - status( item ): optional badge text.
+	 * - keep: optional, true when saved items cannot be deleted.
+	 */
 	var lists = {
 		announcements: {
 			add: __( 'Add notice', 'masjidos' ),
@@ -540,8 +592,157 @@
 					imageField( __( 'Image', 'masjidos' ), item.image_url, function ( url ) { set( { image_url: url } ); } )
 				] );
 			}
+		},
+		khutbahs: {
+			add: __( 'Add khutbah', 'masjidos' ),
+			empty: __( 'No khutbahs in the archive yet.', 'masjidos' ),
+			create: function () {
+				return { topic: '', khatib: '', date: nextFriday(), category: '', language: '', summary: '', duration_minutes: 0, audio_url: '', doc_url: '', is_public: true };
+			},
+			name: function ( item ) {
+				return item.topic;
+			},
+			status: function ( item ) {
+				return item.is_public ? '' : __( 'Hidden', 'masjidos' );
+			},
+			fields: function ( ui, item, set ) {
+				var add = fieldsOf( ui, item, set );
+				return [
+					add( 'topic', __( 'Khutbah topic', 'masjidos' ), { required: __( 'Khutbah topic is required.', 'masjidos' ), wide: true } ),
+					add( 'khatib', __( 'Khatib name', 'masjidos' ), { required: __( 'Khatib name is required.', 'masjidos' ) } ),
+					add( 'date', __( 'Date', 'masjidos' ), { type: 'date', required: __( 'Khutbah date is required.', 'masjidos' ) } ),
+					add( 'category', __( 'Category', 'masjidos' ), { options: categoryOptions( 'khutbahCategories' ) } ),
+					add( 'summary', __( 'Summary', 'masjidos' ), { type: 'textarea', wide: true } )
+				].concat( 'sidebar' !== ui ? [] : [
+					add( 'language', __( 'Khutbah language', 'masjidos' ) ),
+					add( 'duration_minutes', __( 'Length in minutes', 'masjidos' ), { type: 'number', min: 0, max: 180 } ),
+					add( 'audio_url', __( 'Audio link', 'masjidos' ), { type: 'url' } ),
+					add( 'doc_url', __( 'Document link', 'masjidos' ), { type: 'url' } ),
+					toggle( __( 'Show on the website', 'masjidos' ), item.is_public, function ( value ) { set( { is_public: value } ); } )
+				] );
+			}
+		},
+		khutbah_schedule: {
+			add: __( 'Schedule a khatib', 'masjidos' ),
+			empty: __( 'No khatib is scheduled yet.', 'masjidos' ),
+			create: function ( record ) {
+				return { scheduled_date: nextFriday(), khatib_id: record.khatibs.length ? record.khatibs[ 0 ].id : 0, new_khatib: '', topic: '', status: 'confirmed' };
+			},
+			name: function ( item, record ) {
+				var khatib = record.khatibs.filter( function ( candidate ) {
+					return candidate.id === item.khatib_id;
+				} )[ 0 ];
+				return [ item.scheduled_date, khatib ? khatib.name : item.new_khatib ].filter( Boolean ).join( ' · ' );
+			},
+			status: function ( item ) {
+				return { guest: __( 'Guest', 'masjidos' ), pending: __( 'Pending', 'masjidos' ) }[ item.status ];
+			},
+			fields: function ( ui, item, set, record ) {
+				var add = fieldsOf( ui, item, set );
+				return [
+					add( 'scheduled_date', __( 'Date', 'masjidos' ), { type: 'date', required: __( 'Valid schedule date is required.', 'masjidos' ) } ),
+					record.khatibs.length ? add( 'khatib_id', __( 'Khatib', 'masjidos' ), {
+						options: record.khatibs.map( function ( khatib ) {
+							return { label: khatib.name, value: khatib.id };
+						} ).concat( [ { label: __( 'Another khatib…', 'masjidos' ), value: 0 } ] ),
+						onChange: function ( value ) { set( { khatib_id: Number( value ) } ); }
+					} ) : null,
+					item.khatib_id ? null : add( 'new_khatib', __( 'Name of the new khatib', 'masjidos' ), { value: item.new_khatib || '', required: __( 'Khatib name is required.', 'masjidos' ) } ),
+					add( 'topic', __( 'Khutbah topic', 'masjidos' ), { wide: true } ),
+					add( 'status', __( 'Status', 'masjidos' ), {
+						options: [
+							{ label: __( 'Confirmed', 'masjidos' ), value: 'confirmed' },
+							{ label: __( 'Guest', 'masjidos' ), value: 'guest' },
+							{ label: __( 'Pending', 'masjidos' ), value: 'pending' }
+						]
+					} )
+				];
+			}
+		},
+		duas: {
+			add: __( 'Add dua', 'masjidos' ),
+			empty: __( 'You have not added a dua yet.', 'masjidos' ),
+			note: __( 'These are the duas you added. The built-in duas of MasjidOS cannot be changed here.', 'masjidos' ),
+			create: function () {
+				return { title: '', title_bn: '', title_ar: '', arabic: '', latin: '', meaning_en: '', meaning_bn: '', meaning_ar: '', source: '', repeat: 1, audio_url: '', categories: '', is_published: true };
+			},
+			status: publishedStatus,
+			fields: function ( ui, item, set ) {
+				var add = fieldsOf( ui, item, set );
+				var onCanvas = 'canvas' === ui;
+				return [
+					add( 'title', __( 'Title', 'masjidos' ), { required: true, wide: true } ),
+					add( 'arabic', __( 'Arabic text', 'masjidos' ), { type: 'textarea', wide: true, rtl: true } ),
+					add( 'meaning_bn', __( 'Meaning in Bangla', 'masjidos' ), { type: 'textarea', wide: true } ),
+					add( 'meaning_en', __( 'Meaning in English', 'masjidos' ), { type: 'textarea', wide: true } )
+				].concat( onCanvas ? [] : [
+					add( 'meaning_ar', __( 'Meaning in Arabic', 'masjidos' ), { type: 'textarea', rtl: true } ),
+					add( 'latin', __( 'Pronunciation', 'masjidos' ), { type: 'textarea' } ),
+					add( 'title_bn', __( 'Title in Bangla', 'masjidos' ) ),
+					add( 'title_ar', __( 'Title in Arabic', 'masjidos' ), { rtl: true } ),
+					add( 'categories', __( 'Categories', 'masjidos' ), { help: __( 'Separate several categories with commas.', 'masjidos' ) } ),
+					add( 'source', __( 'Source', 'masjidos' ) ),
+					add( 'repeat', __( 'How many times to say it', 'masjidos' ), { type: 'number', min: 1, max: 1000 } ),
+					add( 'audio_url', __( 'Audio link', 'masjidos' ), { type: 'url' } ),
+					publishedToggle( item, set )
+				] );
+			}
+		},
+		articles: {
+			add: __( 'Add article', 'masjidos' ),
+			empty: __( 'No articles yet.', 'masjidos' ),
+			create: function () {
+				return { title: '', excerpt: '', body: '', category: '', image_id: 0, image_url: '', language: ( window.itmmsBlockData || {} ).defaultLanguage || 'en', author: '', takeaway: '', external: '', audio: '', is_published: true };
+			},
+			status: publishedStatus,
+			fields: function ( ui, item, set ) {
+				var add = fieldsOf( ui, item, set );
+				return [
+					add( 'title', __( 'Title', 'masjidos' ), { required: true, wide: true } ),
+					add( 'excerpt', __( 'Short summary', 'masjidos' ), { type: 'textarea', wide: true } ),
+					'string' === typeof item.id ? add( 'body', __( 'Article text', 'masjidos' ), { type: 'textarea', wide: true, rows: 6, help: 'sidebar' === ui ? __( 'Leave an empty line between paragraphs. Pictures and headings can be added later in the full editor.', 'masjidos' ) : '' } ) : null,
+					add( 'category', __( 'Category', 'masjidos' ), { options: categoryOptions( 'articleCategories' ) } )
+				].concat( 'sidebar' !== ui ? [] : [
+					add( 'language', __( 'Language', 'masjidos' ), {
+						options: [
+							{ label: 'বাংলা', value: 'bn' },
+							{ label: 'English', value: 'en' },
+							{ label: 'العربية', value: 'ar' }
+						]
+					} ),
+					imageField( __( 'Image', 'masjidos' ), item.image_url, function ( url, id ) { set( { image_url: url, image_id: id } ); } ),
+					add( 'author', __( 'Author', 'masjidos' ) ),
+					add( 'takeaway', __( 'Key takeaway', 'masjidos' ) ),
+					add( 'external', __( 'Link to the original', 'masjidos' ), { type: 'url' } ),
+					add( 'audio', __( 'Audio link', 'masjidos' ), { type: 'url' } ),
+					publishedToggle( item, set )
+				] ).concat( [
+					item.edit_url ? el( 'div', { key: 'edit', className: 'itmms-data-actions is-wide' },
+						el( components.Button, { variant: 'secondary', href: item.edit_url, target: '_blank' }, __( 'Edit the full text ↗', 'masjidos' ) )
+					) : null
+				] );
+			}
 		}
 	};
+
+	function publishedStatus( item ) {
+		return item.is_published ? '' : __( 'Not published', 'masjidos' );
+	}
+
+	function publishedToggle( item, set ) {
+		return toggle( __( 'Show on the website', 'masjidos' ), item.is_published, function ( value ) { set( { is_published: value } ); } );
+	}
+
+	/**
+	 * Add a list from another plugin. The server side is the masjidos_editor_data_lists filter.
+	 */
+	function addList( id, title, list ) {
+		titles[ id ] = title;
+		lists[ id ] = list;
+	}
+
+	/** Items shown on the canvas before "Show more". */
+	var CANVAS_ITEMS = 5;
 
 	var statusLabels = {
 		inactive: __( 'Hidden', 'masjidos' ),
@@ -565,7 +766,12 @@
 		var openState = useState( null );
 		var open = openState[ 0 ];
 		var setOpen = openState[ 1 ];
+		var allState = useState( false );
 		var changes = data.record.changes;
+
+		function nameOf( item ) {
+			return ( list.name ? list.name( item, data.record ) : item.title ) || __( '(no title)', 'masjidos' );
+		}
 
 		// Replaces one entry in the change list, or drops it when nothing differs any more.
 		function change( id, next ) {
@@ -593,23 +799,25 @@
 			} )[ 0 ];
 			return { item: entry || item, original: item };
 		} ) );
+		var hidden = 'canvas' === ui && ! allState[ 0 ] ? Math.max( 0, rows.length - CANVAS_ITEMS ) : 0;
 
 		return el( 'div', { className: 'itmms-data-list' },
+			list.note ? el( 'p', { className: 'itmms-data-muted' }, list.note ) : null,
 			el( components.Button, {
 				variant: 'secondary',
 				onClick: function () {
 					var id = 'new-' + ( ++newItemCount );
-					change( id, Object.assign( { id: id }, list.create() ) );
+					change( id, Object.assign( { id: id }, list.create( data.record ) ) );
 					setOpen( id );
 				}
 			}, list.add ),
 			rows.length ? null : el( 'p', { className: 'itmms-data-muted' }, list.empty ),
-			rows.map( function ( row ) {
+			rows.slice( 0, rows.length - hidden ).map( function ( row ) {
 				var item = row.item;
 
 				if ( item.deleted ) {
 					return el( 'div', { key: item.id, className: 'itmms-data-item is-deleted' },
-						el( 'del', null, row.original.title ),
+						el( 'del', null, nameOf( row.original ) ),
 						el( components.Button, { variant: 'link', onClick: function () { change( item.id, null ); } }, __( 'Undo delete', 'masjidos' ) )
 					);
 				}
@@ -620,7 +828,7 @@
 				}
 
 				var isOpen = 'canvas' === ui || open === item.id;
-				var status = row.isNew ? __( 'New', 'masjidos' ) : statusLabels[ item.status ];
+				var status = row.isNew ? __( 'New', 'masjidos' ) : ( list.status ? list.status( item ) : statusLabels[ item.status ] );
 
 				return el( 'div', { key: item.id, className: 'itmms-data-item' },
 					el( 'div', { className: 'itmms-data-item__head' },
@@ -628,11 +836,11 @@
 							variant: 'link',
 							'aria-expanded': isOpen,
 							onClick: function () { setOpen( isOpen ? null : item.id ); }
-						}, item.title || __( '(no title)', 'masjidos' ) ) : null,
+						}, nameOf( item ) ) : null,
 						status ? el( 'span', { className: 'itmms-data-badge' }, status ) : null
 					),
-					isOpen ? el( 'div', { className: 'itmms-data-grid' }, list.fields( ui, item, set ) ) : null,
-					isOpen ? el( components.Button, {
+					isOpen ? el( 'div', { className: 'itmms-data-grid' }, list.fields( ui, item, set, data.record ) ) : null,
+					isOpen && ( row.isNew || ! list.keep ) ? el( components.Button, {
 						variant: 'tertiary',
 						isDestructive: true,
 						onClick: function () {
@@ -640,7 +848,11 @@
 						}
 					}, __( 'Delete', 'masjidos' ) ) : null
 				);
-			} )
+			} ),
+			hidden ? el( components.Button, { variant: 'tertiary', onClick: function () { allState[ 1 ]( true ); } },
+				/* translators: %d: number of items that are not shown yet. */
+				sprintf( __( 'Show %d more', 'masjidos' ), hidden )
+			) : null
 		);
 	}
 
@@ -715,8 +927,36 @@
 		return state;
 	}
 
+	/**
+	 * Toolbar button that switches between the preview and the quick editor.
+	 */
+	function toolbar( editing ) {
+		return el( components.ToolbarGroup, { key: 'site-data' },
+			el( components.ToolbarButton, {
+				icon: 'edit',
+				text: editing[ 0 ] ? __( 'Show preview', 'masjidos' ) : __( 'Edit information', 'masjidos' ),
+				isPressed: editing[ 0 ],
+				onClick: function () {
+					editing[ 1 ]( ! editing[ 0 ] );
+				}
+			} )
+		);
+	}
+
+	function unsavedNote() {
+		return el( 'p', { key: 'unsaved', className: 'itmms-data-note is-warning' },
+			__( 'Unsaved information is not in this preview yet. It appears after you save.', 'masjidos' )
+		);
+	}
+
 	window.itmmsSiteData = {
 		Select: Select,
+		addList: addList,
+		fieldsOf: fieldsOf,
+		imageField: imageField,
+		toggle: toggle,
+		toolbar: toolbar,
+		unsavedNote: unsavedNote,
 		canEdit: canEdit,
 		use: useSiteData,
 		useEditing: useEditing,

@@ -123,6 +123,10 @@
 	display: none;
 }
 
+.itmms-data-item > .itmms-data-item__head:empty + * {
+	margin-top: 0;
+}
+
 .itmms-data-badge {
 	flex: none;
 	padding: 1px 8px;
@@ -159,6 +163,12 @@
 	color: #1e1e1e;
 	font: inherit;
 	font-size: 15px;
+}
+
+/* Date and select boxes would otherwise be a little taller or shorter than text boxes. */
+.itmms-data-canvas .itmms-data-field > input,
+.itmms-data-canvas .itmms-data-field > select {
+	height: 40px;
 }
 
 .itmms-data-canvas .itmms-data-field > input:hover,
@@ -316,6 +326,11 @@
 .itmms-block-panel .components-input-control__container:focus-within .components-input-control__backdrop {
 	border-color: var(--itmms-green) !important;
 	box-shadow: var(--itmms-ring) !important;
+}
+
+.itmms-data-panel .itmms-data-grid .components-base-control,
+.itmms-data-panel .itmms-data-grid .components-base-control__field {
+	margin-bottom: 0;
 }
 
 /* Block settings: the same distance between all fields, whatever their type. */

@@ -8,8 +8,9 @@
 defined( 'ABSPATH' ) || exit;
 
 /**
- * Exposes Iqamah, Jumuah, notices, and events as single records so the block
- * editor can load, edit, and save them next to the page being edited.
+ * Exposes Iqamah, Jumuah, and lists such as notices, events and khutbahs as
+ * single records so the block editor can load, edit, and save them next to the
+ * page being edited.
  */
 final class ITMMS_Editor_Data {
 
@@ -18,17 +19,55 @@ final class ITMMS_Editor_Data {
 
 	private const LIST_LIMIT = 50;
 
+	/** Capabilities that allow editing prayer information (any one is enough). */
+	private const PRAYER_CAPABILITIES = [ 'manage_options', 'itmms_manage_settings', 'itmms_manage_prayers' ];
+
 	/**
-	 * Capabilities that allow editing each record (any one is enough).
+	 * Lists that can be edited, by record id. ITMMS_Editor_Lists explains the callbacks.
 	 *
-	 * @return array<string,string[]>
+	 * @return array<string,array<string,callable>>
 	 */
-	private static function capabilities(): array {
+	private static function lists(): array {
+		$lists = array_merge(
+			[
+				'announcements' => self::repository( ITMMS_Announcements::class, 'all', 'itmms_manage_announcements' ),
+				'events'        => self::repository( ITMMS_Events::class, 'stored', 'itmms_manage_events' ),
+			],
+			ITMMS_Editor_Lists::all()
+		);
+
+		/**
+		 * Filter the lists of site data that can be edited in the block editor.
+		 *
+		 * @param array<string,array<string,callable>> $lists Lists by record id.
+		 */
+		return (array) apply_filters( 'masjidos_editor_data_lists', $lists );
+	}
+
+	/**
+	 * Notices and events share the same repository methods.
+	 *
+	 * @return array<string,callable>
+	 */
+	private static function repository( string $repository, string $load, string $capability ): array {
 		return [
-			'iqamah'        => [ 'manage_options', 'itmms_manage_settings', 'itmms_manage_prayers' ],
-			'jumuah'        => [ 'manage_options', 'itmms_manage_settings', 'itmms_manage_prayers' ],
-			'announcements' => [ 'manage_options', 'itmms_manage_announcements' ],
-			'events'        => [ 'manage_options', 'itmms_manage_events' ],
+			'can'      => static function () use ( $capability ): bool {
+				// phpcs:ignore WordPress.WP.Capabilities.Undetermined -- One of the fixed names in lists().
+				return current_user_can( 'manage_options' ) || current_user_can( $capability );
+			},
+			'items'    => static function () use ( $repository, $load ): array {
+				return $repository::$load( self::LIST_LIMIT );
+			},
+			'validate' => static function ( int $id, array $change ) use ( $repository ) {
+				return $id ? $repository::validate_update( $id, $change ) : $repository::validate( $change );
+			},
+			'save'     => static function ( int $id, array $change ) use ( $repository ) {
+				return $id ? $repository::update( $id, $change ) : $repository::create( $change );
+			},
+			'exists'   => static function ( int $id ) use ( $repository ): bool {
+				return (bool) $repository::find( $id );
+			},
+			'delete'   => [ $repository, 'delete' ],
 		];
 	}
 
@@ -36,14 +75,18 @@ final class ITMMS_Editor_Data {
 	 * Whether the current user may edit a record.
 	 */
 	public static function can_edit( string $id ): bool {
-		foreach ( self::capabilities()[ $id ] ?? [] as $capability ) {
-			// phpcs:ignore WordPress.WP.Capabilities.Undetermined -- Capability names come from the fixed map above.
-			if ( current_user_can( $capability ) ) {
-				return true;
+		if ( 'iqamah' === $id || 'jumuah' === $id ) {
+			foreach ( self::PRAYER_CAPABILITIES as $capability ) {
+				// phpcs:ignore WordPress.WP.Capabilities.Undetermined -- Capability names come from the fixed list above.
+				if ( current_user_can( $capability ) ) {
+					return true;
+				}
 			}
+			return false;
 		}
 
-		return false;
+		$list = self::lists()[ $id ] ?? null;
+		return $list && call_user_func( $list['can'] );
 	}
 
 	/**
@@ -53,7 +96,7 @@ final class ITMMS_Editor_Data {
 	 */
 	public static function permissions(): array {
 		$permissions = [];
-		foreach ( array_keys( self::capabilities() ) as $id ) {
+		foreach ( array_merge( [ 'iqamah', 'jumuah' ], array_keys( self::lists() ) ) as $id ) {
 			$permissions[ $id ] = self::can_edit( $id );
 		}
 
@@ -73,11 +116,12 @@ final class ITMMS_Editor_Data {
 			case 'jumuah':
 				$data = [ 'jumuah' => self::jumuah_fields( ITMMS_Settings::get_all()['jumuah'] ) ];
 				break;
-			case 'events':
-				$data = [ 'items' => ITMMS_Events::stored( self::LIST_LIMIT ) ];
-				break;
 			default:
-				$data = [ 'items' => ITMMS_Announcements::all( self::LIST_LIMIT ) ];
+				$list = self::lists()[ $id ];
+				$data = [ 'items' => call_user_func( $list['items'] ) ];
+				if ( isset( $list['extra'] ) ) {
+					$data += call_user_func( $list['extra'] );
+				}
 		}
 
 		if ( isset( $data['items'] ) ) {
@@ -269,7 +313,7 @@ final class ITMMS_Editor_Data {
 	}
 
 	/**
-	 * Apply only the notices or events the editor says were changed, so items
+	 * Apply only the items the editor says were changed, so items
 	 * added elsewhere in the meantime are never touched.
 	 *
 	 * @param array<string,mixed> $input Raw input.
@@ -283,7 +327,7 @@ final class ITMMS_Editor_Data {
 			return self::invalid_data();
 		}
 
-		$repository = 'events' === $id ? ITMMS_Events::class : ITMMS_Announcements::class;
+		$list = self::lists()[ $id ];
 		$changes = [];
 		foreach ( $input['changes'] as $change ) {
 			if ( ! is_array( $change ) ) {
@@ -293,26 +337,28 @@ final class ITMMS_Editor_Data {
 			$item_id = $change['id'] ?? 0;
 			$item_id = is_numeric( $item_id ) ? absint( $item_id ) : 0;
 			$deleted = ! empty( $change['deleted'] );
-			if ( $deleted && ( ! $item_id || ! $repository::find( $item_id ) ) ) {
+			if ( $deleted && ( ! $item_id || ! call_user_func( $list['exists'], $item_id ) ) ) {
 				continue;
 			}
-			if ( ! $deleted ) {
-				// Check everything before writing anything, so a failed save can be retried without duplicates.
-				$valid = $item_id ? $repository::validate_update( $item_id, $change ) : $repository::validate( $change );
-				if ( is_wp_error( $valid ) ) {
-					return $valid;
-				}
+			// Check everything before writing anything, so a failed save can be retried without duplicates.
+			if ( $deleted ) {
+				$valid = isset( $list['can_delete'] ) ? call_user_func( $list['can_delete'], $item_id ) : true;
+			} else {
+				$valid = call_user_func( $list['validate'], $item_id, $change );
+			}
+			if ( is_wp_error( $valid ) ) {
+				return $valid;
 			}
 			$changes[] = [ $item_id, $deleted, $change ];
 		}
 
 		foreach ( $changes as [ $item_id, $deleted, $change ] ) {
 			if ( $deleted ) {
-				$result = $repository::delete( $item_id )
+				$result = call_user_func( $list['delete'], $item_id )
 					? true
 					: new WP_Error( 'itmms_editor_delete', __( 'An item could not be deleted. Reload the editor and try again.', 'masjidos' ), [ 'status' => 500 ] );
 			} else {
-				$result = $item_id ? $repository::update( $item_id, $change ) : $repository::create( $change );
+				$result = call_user_func( $list['save'], $item_id, $change );
 			}
 			if ( is_wp_error( $result ) ) {
 				return $result;

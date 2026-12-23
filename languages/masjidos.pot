@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MasjidOS 1.4.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/masjidos/\n"
-"POT-Creation-Date: 2026-12-23T15:39:39.276Z\n"
+"POT-Creation-Date: 2026-12-23T15:50:50.149Z\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -17,7 +17,7 @@ msgstr ""
 msgid "(copy)"
 msgstr ""
 
-#: admin/assets/js/block-data.js:631
+#: admin/assets/js/block-data.js:773
 msgid "(no title)"
 msgstr ""
 
@@ -202,7 +202,7 @@ msgstr ""
 msgid "1. Starter Prayer Times Page"
 msgstr ""
 
-#: admin/assets/js/block-data.js:385
+#: admin/assets/js/block-data.js:414
 msgid "10 minutes"
 msgstr ""
 
@@ -210,7 +210,7 @@ msgstr ""
 msgid "12-hour (2:30:05 PM)"
 msgstr ""
 
-#: admin/assets/js/block-data.js:386
+#: admin/assets/js/block-data.js:415
 msgid "15 minutes"
 msgstr ""
 
@@ -238,11 +238,11 @@ msgstr ""
 msgid "4. Publish & TV"
 msgstr ""
 
-#: admin/assets/js/block-data.js:384
+#: admin/assets/js/block-data.js:413
 msgid "5 minutes"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:1095 admin/assets/js/modules/docs.js:1005 admin/assets/js/modules/docs.js:1040 admin/assets/js/modules/features.js:263 public/class-itmms-public.php:966 public/trait-itmms-public-blocks.php:261
+#: admin/assets/js/block-editor.js:1089 admin/assets/js/modules/docs.js:1005 admin/assets/js/modules/docs.js:1040 admin/assets/js/modules/features.js:263 public/class-itmms-public.php:966 public/trait-itmms-public-blocks.php:261
 msgid "99 Names of Allah"
 msgstr ""
 
@@ -274,7 +274,7 @@ msgstr ""
 msgid "A simple one-page website for a small masjid, with a menu that follows the visitor."
 msgstr ""
 
-#: admin/assets/js/block-data.js:479
+#: admin/assets/js/block-data.js:508
 msgid "About the khatib"
 msgstr ""
 
@@ -342,15 +342,23 @@ msgstr ""
 msgid "Add an event"
 msgstr ""
 
-#: admin/assets/js/block-data.js:476
+#: admin/assets/js/block-data.js:505
 msgid "Add another Jumuah"
+msgstr ""
+
+#: admin/assets/js/block-data.js:692
+msgid "Add article"
+msgstr ""
+
+#: admin/assets/js/block-data.js:663
+msgid "Add dua"
 msgstr ""
 
 #: admin/assets/js/modules/docs.js:276
 msgid "Add duas in MasjidOS > Duas Library and click Publish"
 msgstr ""
 
-#: admin/assets/js/block-data.js:527
+#: admin/assets/js/block-data.js:579
 msgid "Add event"
 msgstr ""
 
@@ -368,6 +376,10 @@ msgstr ""
 
 #: admin/assets/js/modules/docs.js:155
 msgid "Add khatib name, short bio, and use Select Photo to choose an image from WordPress Media Library."
+msgstr ""
+
+#: admin/assets/js/block-data.js:597
+msgid "Add khutbah"
 msgstr ""
 
 #: includes/class-itmms-education.php:90
@@ -394,7 +406,7 @@ msgstr ""
 msgid "Add New Question Category"
 msgstr ""
 
-#: admin/assets/js/block-data.js:499 admin/assets/js/modules/dashboard.js:379
+#: admin/assets/js/block-data.js:551 admin/assets/js/modules/dashboard.js:379
 msgid "Add notice"
 msgstr ""
 
@@ -490,15 +502,15 @@ msgstr ""
 msgid "Aligned with site timezone"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:1250 admin/assets/js/block-editor.js:1341 admin/assets/js/block-editor.js:57 admin/assets/js/block-editor.js:702 admin/assets/js/block-editor.js:863 admin/assets/js/modules/announcements.js:56 admin/assets/js/modules/docs.js:758 admin/assets/js/modules/events.js:53 admin/assets/js/modules/features.js:496 admin/assets/js/modules/features.js:92 admin/assets/js/modules/minbar.js:321 includes/class-itmms-duas-azkar.php:97 includes/class-itmms-templates.php:612 includes/elementor/widgets/class-itmms-elementor-custom-duas.php:73 public/templates/duas-azkar.php:44
+#: admin/assets/js/block-editor.js:1245 admin/assets/js/block-editor.js:1336 admin/assets/js/block-editor.js:57 admin/assets/js/block-editor.js:691 admin/assets/js/block-editor.js:854 admin/assets/js/modules/announcements.js:56 admin/assets/js/modules/docs.js:758 admin/assets/js/modules/events.js:53 admin/assets/js/modules/features.js:496 admin/assets/js/modules/features.js:92 admin/assets/js/modules/minbar.js:321 includes/class-itmms-duas-azkar.php:97 includes/class-itmms-templates.php:612 includes/elementor/widgets/class-itmms-elementor-custom-duas.php:73 public/templates/duas-azkar.php:44
 msgid "All"
 msgstr ""
 
-#: admin/assets/js/block-data.js:417
+#: admin/assets/js/block-data.js:446
 msgid "All 5 minutes earlier"
 msgstr ""
 
-#: admin/assets/js/block-data.js:416
+#: admin/assets/js/block-data.js:445
 msgid "All 5 minutes later"
 msgstr ""
 
@@ -542,7 +554,7 @@ msgstr ""
 msgid "All Question Categories"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:580
+#: admin/assets/js/block-editor.js:568
 msgid "All types"
 msgstr ""
 
@@ -562,7 +574,7 @@ msgstr ""
 msgid "Also available: [masjidos_khatib_this_week], [masjidos_upcoming_khutbah], [masjidos_khutbah_search]. Manage content in Admin → Minbar."
 msgstr ""
 
-#: admin/assets/js/block-data.js:189
+#: admin/assets/js/block-data.js:193
 msgid "AM"
 msgstr ""
 
@@ -570,7 +582,7 @@ msgstr ""
 msgid "An embedded audio player for listening to Surah recitations."
 msgstr ""
 
-#: includes/class-itmms-editor-data.php:313
+#: includes/class-itmms-editor-data.php:359
 msgid "An item could not be deleted. Reload the editor and try again."
 msgstr ""
 
@@ -594,6 +606,10 @@ msgstr ""
 msgid "Announcements are disabled"
 msgstr ""
 
+#: admin/assets/js/block-data.js:647
+msgid "Another khatib…"
+msgstr ""
+
 #: includes/class-itmms-ask-imam.php:132
 msgid "Answer & Visibility"
 msgstr ""
@@ -614,7 +630,7 @@ msgstr ""
 msgid "Answered by the Imam"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:1302 admin/assets/js/modules/docs.js:941 includes/class-itmms-ask-imam.php:505 public/trait-itmms-public-blocks.php:312
+#: admin/assets/js/block-editor.js:1297 admin/assets/js/modules/docs.js:941 includes/class-itmms-ask-imam.php:505 public/trait-itmms-public-blocks.php:312
 msgid "Answered Questions"
 msgstr ""
 
@@ -658,6 +674,10 @@ msgstr ""
 msgid "Arabic Meaning"
 msgstr ""
 
+#: admin/assets/js/block-data.js:675
+msgid "Arabic text"
+msgstr ""
+
 #: includes/class-itmms-duas-library.php:255
 msgid "Arabic Text"
 msgstr ""
@@ -678,7 +698,7 @@ msgstr ""
 msgid "Archive total"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:1231 includes/elementor/widgets/class-itmms-elementor-education.php:185
+#: admin/assets/js/block-editor.js:1226 includes/elementor/widgets/class-itmms-elementor-education.php:185
 msgid "Article Category"
 msgstr ""
 
@@ -690,11 +710,15 @@ msgstr ""
 msgid "Article Language"
 msgstr ""
 
+#: admin/assets/js/block-data.js:703
+msgid "Article text"
+msgstr ""
+
 #: admin/assets/js/modules/docs.js:119
 msgid "Article titles, notice text, khutbah topics, and khatib names are never auto-translated. Write them in the language your community reads."
 msgstr ""
 
-#: admin/assets/js/modules/docs.js:38
+#: admin/assets/js/block-data.js:34 admin/assets/js/modules/docs.js:38
 msgid "Articles"
 msgstr ""
 
@@ -734,7 +758,7 @@ msgstr ""
 msgid "Ask the imam"
 msgstr ""
 
-#: admin/assets/js/app.js:136 admin/assets/js/block-editor.js:1265 admin/assets/js/modules/docs.js:915 admin/assets/js/modules/features.js:213 admin/class-itmms-admin.php:195 admin/class-itmms-admin.php:205 includes/class-itmms-ask-imam.php:421 includes/class-itmms-ask-imam.php:87 includes/class-itmms-ask-imam.php:96 includes/class-itmms-templates.php:463 public/trait-itmms-public-blocks.php:301
+#: admin/assets/js/app.js:136 admin/assets/js/block-editor.js:1260 admin/assets/js/modules/docs.js:915 admin/assets/js/modules/features.js:213 admin/class-itmms-admin.php:195 admin/class-itmms-admin.php:205 includes/class-itmms-ask-imam.php:421 includes/class-itmms-ask-imam.php:87 includes/class-itmms-ask-imam.php:96 includes/class-itmms-templates.php:463 public/trait-itmms-public-blocks.php:301
 msgid "Ask the Imam"
 msgstr ""
 
@@ -770,7 +794,7 @@ msgstr ""
 msgid "Asma ul Husna"
 msgstr ""
 
-#: admin/assets/js/block-data.js:36 admin/assets/js/modules/dashboard.js:104 admin/assets/js/modules/dashboard.js:517 admin/assets/js/modules/dashboard.js:55 admin/assets/js/modules/dashboard.js:551 admin/assets/js/modules/settings.js:102 admin/assets/js/modules/settings.js:1045 admin/assets/js/modules/settings.js:322 admin/assets/js/modules/settings.js:895 admin/assets/js/modules/settings.js:93 admin/assets/js/modules/welcome.js:217 admin/assets/js/modules/welcome.js:294 public/trait-itmms-public-helpers.php:152 public/trait-itmms-public-helpers.php:331 public/trait-itmms-public-helpers.php:428
+#: admin/assets/js/block-data.js:40 admin/assets/js/modules/dashboard.js:104 admin/assets/js/modules/dashboard.js:517 admin/assets/js/modules/dashboard.js:55 admin/assets/js/modules/dashboard.js:551 admin/assets/js/modules/settings.js:102 admin/assets/js/modules/settings.js:1045 admin/assets/js/modules/settings.js:322 admin/assets/js/modules/settings.js:895 admin/assets/js/modules/settings.js:93 admin/assets/js/modules/welcome.js:217 admin/assets/js/modules/welcome.js:294 public/trait-itmms-public-helpers.php:152 public/trait-itmms-public-helpers.php:331 public/trait-itmms-public-helpers.php:428
 msgid "Asr"
 msgstr ""
 
@@ -814,6 +838,10 @@ msgstr ""
 msgid "Audio available"
 msgstr ""
 
+#: admin/assets/js/block-data.js:619 admin/assets/js/block-data.js:686 admin/assets/js/block-data.js:717
+msgid "Audio link"
+msgstr ""
+
 #: admin/assets/js/modules/docs.js:1009
 msgid "Audio player to stream beautiful recitations of Surahs."
 msgstr ""
@@ -822,7 +850,7 @@ msgstr ""
 msgid "Audio Quran"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:1149 admin/assets/js/modules/docs.js:1009 admin/assets/js/modules/docs.js:1050 admin/assets/js/modules/features.js:276 includes/elementor/widgets/class-itmms-elementor-education.php:72 public/class-itmms-public.php:1018 public/trait-itmms-public-blocks.php:274
+#: admin/assets/js/block-editor.js:1143 admin/assets/js/modules/docs.js:1009 admin/assets/js/modules/docs.js:1050 admin/assets/js/modules/features.js:276 includes/elementor/widgets/class-itmms-elementor-education.php:72 public/class-itmms-public.php:1018 public/trait-itmms-public-blocks.php:274
 msgid "Audio Quran Player"
 msgstr ""
 
@@ -838,7 +866,7 @@ msgstr ""
 msgid "August"
 msgstr ""
 
-#: includes/class-itmms-education.php:385 includes/class-itmms-education.php:454
+#: admin/assets/js/block-data.js:714 includes/class-itmms-education.php:385 includes/class-itmms-education.php:454
 msgid "Author"
 msgstr ""
 
@@ -895,7 +923,7 @@ msgid "Azan / Iqamah"
 msgstr ""
 
 #. translators: %s: Azan time.
-#: admin/assets/js/block-data.js:397
+#: admin/assets/js/block-data.js:426
 msgid "Azan %s"
 msgstr ""
 
@@ -959,7 +987,7 @@ msgstr ""
 msgid "Bangladesh often starts with Karachi + Hanafi"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:567 admin/assets/js/modules/docs.js:772 admin/assets/js/modules/features.js:126
+#: admin/assets/js/block-editor.js:555 admin/assets/js/modules/docs.js:772 admin/assets/js/modules/features.js:126
 msgid "Banner"
 msgstr ""
 
@@ -1056,7 +1084,7 @@ msgstr ""
 msgid "Brown"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:818
+#: admin/assets/js/block-editor.js:809
 msgid "Browse published Jumuah khutbah records with search and filters."
 msgstr ""
 
@@ -1128,7 +1156,7 @@ msgstr ""
 msgid "Calendar Block"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:346 includes/elementor/widgets/class-itmms-elementor-islamic-calendar.php:52
+#: admin/assets/js/block-editor.js:334 includes/elementor/widgets/class-itmms-elementor-islamic-calendar.php:52
 msgid "Calendar Settings"
 msgstr ""
 
@@ -1152,7 +1180,7 @@ msgstr ""
 msgid "Card-style monthly timetable for narrower sections."
 msgstr ""
 
-#: admin/assets/js/block-editor.js:565 admin/assets/js/block-editor.js:692 admin/assets/js/block-editor.js:788 admin/assets/js/modules/docs.js:756 admin/assets/js/modules/docs.js:772 admin/assets/js/modules/features.js:91 includes/elementor/widgets/class-itmms-elementor-announcements.php:75 includes/elementor/widgets/class-itmms-elementor-custom-duas.php:106 includes/elementor/widgets/class-itmms-elementor-education.php:155
+#: admin/assets/js/block-editor.js:553 admin/assets/js/block-editor.js:681 admin/assets/js/block-editor.js:778 admin/assets/js/modules/docs.js:756 admin/assets/js/modules/docs.js:772 admin/assets/js/modules/features.js:91 includes/elementor/widgets/class-itmms-elementor-announcements.php:75 includes/elementor/widgets/class-itmms-elementor-custom-duas.php:106 includes/elementor/widgets/class-itmms-elementor-education.php:155
 msgid "Cards"
 msgstr ""
 
@@ -1160,15 +1188,15 @@ msgstr ""
 msgid "Cards stack into one column on phones"
 msgstr ""
 
-#: includes/class-itmms-duas-library.php:328 includes/class-itmms-education.php:92
+#: admin/assets/js/block-data.js:683 includes/class-itmms-duas-library.php:328 includes/class-itmms-education.php:92
 msgid "Categories"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:780 includes/elementor/widgets/class-itmms-elementor-custom-duas.php:85
+#: admin/assets/js/block-editor.js:770 includes/elementor/widgets/class-itmms-elementor-custom-duas.php:85
 msgid "Categories come from MasjidOS > Duas Library."
 msgstr ""
 
-#: admin/assets/js/block-editor.js:699 admin/assets/js/modules/docs.js:758 admin/assets/js/modules/features.js:158 admin/assets/js/modules/features.js:228 admin/assets/js/modules/features.js:92 admin/assets/js/modules/minbar.js:191 admin/assets/js/modules/minbar.js:278 includes/class-itmms-ask-imam.php:256 includes/class-itmms-ask-imam.php:933 includes/class-itmms-duas-azkar.php:27 includes/class-itmms-education.php:451 public/templates/khutbah-archive.php:16
+#: admin/assets/js/block-data.js:614 admin/assets/js/block-data.js:704 admin/assets/js/block-editor.js:688 admin/assets/js/modules/docs.js:758 admin/assets/js/modules/features.js:158 admin/assets/js/modules/features.js:228 admin/assets/js/modules/features.js:92 admin/assets/js/modules/minbar.js:191 admin/assets/js/modules/minbar.js:278 includes/class-itmms-ask-imam.php:256 includes/class-itmms-ask-imam.php:933 includes/class-itmms-duas-azkar.php:27 includes/class-itmms-education.php:451 public/templates/khutbah-archive.php:16
 msgid "Category"
 msgstr ""
 
@@ -1180,7 +1208,7 @@ msgstr ""
 msgid "Category slug"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:1250 admin/assets/js/block-editor.js:1341 admin/assets/js/block-editor.js:735 admin/assets/js/block-editor.js:809 admin/assets/js/block-editor.js:863
+#: admin/assets/js/block-editor.js:1245 admin/assets/js/block-editor.js:1336 admin/assets/js/block-editor.js:724 admin/assets/js/block-editor.js:799 admin/assets/js/block-editor.js:854
 msgid "Category: "
 msgstr ""
 
@@ -1188,7 +1216,7 @@ msgstr ""
 msgid "Causes to choose from, the donation form and an open account of the money."
 msgstr ""
 
-#: admin/assets/js/block-data.js:289
+#: admin/assets/js/block-data.js:295
 msgid "Change image"
 msgstr ""
 
@@ -1208,7 +1236,7 @@ msgstr ""
 msgid "Changes headers, dates, and location prefixes"
 msgstr ""
 
-#: admin/assets/js/block-data.js:674
+#: admin/assets/js/block-data.js:886
 msgid "Changes here apply to the whole site, including other pages and the TV display."
 msgstr ""
 
@@ -1340,6 +1368,10 @@ msgstr ""
 msgid "Choose Admin Language"
 msgstr ""
 
+#: includes/class-itmms-editor-lists.php:352
+msgid "Choose an image from the media library."
+msgstr ""
+
 #: includes/class-itmms-ask-imam.php:934
 msgid "Choose category"
 msgstr ""
@@ -1348,7 +1380,7 @@ msgstr ""
 msgid "Choose from a selector dropdown in public widgets"
 msgstr ""
 
-#: admin/assets/js/block-data.js:289
+#: admin/assets/js/block-data.js:295
 msgid "Choose image"
 msgstr ""
 
@@ -1372,7 +1404,7 @@ msgstr ""
 msgid "City / masjid"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:1023 admin/assets/js/block-editor.js:1072 admin/assets/js/block-editor.js:1173 admin/assets/js/block-editor.js:307 admin/assets/js/block-editor.js:507 admin/assets/js/modules/docs.js:705 admin/assets/js/modules/docs.js:718 admin/assets/js/modules/features.js:42 includes/elementor/widgets/class-itmms-elementor-education.php:107 public/trait-itmms-public-designs.php:24 public/trait-itmms-public-designs.php:78
+#: admin/assets/js/block-editor.js:1017 admin/assets/js/block-editor.js:1066 admin/assets/js/block-editor.js:1167 admin/assets/js/block-editor.js:295 admin/assets/js/block-editor.js:495 admin/assets/js/modules/docs.js:705 admin/assets/js/modules/docs.js:718 admin/assets/js/modules/features.js:42 includes/elementor/widgets/class-itmms-elementor-education.php:107 public/trait-itmms-public-designs.php:24 public/trait-itmms-public-designs.php:78
 msgid "Classic"
 msgstr ""
 
@@ -1500,7 +1532,7 @@ msgstr ""
 msgid "Common range is 15–20 minutes after sunrise."
 msgstr ""
 
-#: admin/assets/js/block-editor.js:1024 admin/assets/js/block-editor.js:1073 admin/assets/js/block-editor.js:1121 admin/assets/js/block-editor.js:1174 admin/assets/js/block-editor.js:308 admin/assets/js/block-editor.js:436 admin/assets/js/block-editor.js:508 admin/assets/js/block-editor.js:693 admin/assets/js/block-editor.js:789 admin/assets/js/modules/docs.js:705 admin/assets/js/modules/docs.js:718 admin/assets/js/modules/docs.js:728 admin/assets/js/modules/docs.js:756 admin/assets/js/modules/features.js:42 admin/assets/js/modules/features.js:91 includes/elementor/widgets/class-itmms-elementor-custom-duas.php:107 includes/elementor/widgets/class-itmms-elementor-education.php:108 includes/elementor/widgets/class-itmms-elementor-education.php:124 includes/elementor/widgets/class-itmms-elementor-education.php:156 includes/elementor/widgets/class-itmms-elementor-jumuah.php:75 public/trait-itmms-public-designs.php:122 public/trait-itmms-public-designs.php:29 public/trait-itmms-public-designs.php:83
+#: admin/assets/js/block-editor.js:1018 admin/assets/js/block-editor.js:1067 admin/assets/js/block-editor.js:1115 admin/assets/js/block-editor.js:1168 admin/assets/js/block-editor.js:296 admin/assets/js/block-editor.js:424 admin/assets/js/block-editor.js:496 admin/assets/js/block-editor.js:682 admin/assets/js/block-editor.js:779 admin/assets/js/modules/docs.js:705 admin/assets/js/modules/docs.js:718 admin/assets/js/modules/docs.js:728 admin/assets/js/modules/docs.js:756 admin/assets/js/modules/features.js:42 admin/assets/js/modules/features.js:91 includes/elementor/widgets/class-itmms-elementor-custom-duas.php:107 includes/elementor/widgets/class-itmms-elementor-education.php:108 includes/elementor/widgets/class-itmms-elementor-education.php:124 includes/elementor/widgets/class-itmms-elementor-education.php:156 includes/elementor/widgets/class-itmms-elementor-jumuah.php:75 public/trait-itmms-public-designs.php:122 public/trait-itmms-public-designs.php:29 public/trait-itmms-public-designs.php:83
 msgid "Compact"
 msgstr ""
 
@@ -1524,7 +1556,7 @@ msgstr ""
 msgid "Compact List"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:950
+#: admin/assets/js/block-editor.js:944
 msgid "Compact public search for the Minbar archive."
 msgstr ""
 
@@ -1580,7 +1612,7 @@ msgstr ""
 msgid "Configure Hijri Adjustment & Events"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:480
+#: admin/assets/js/block-editor.js:468
 msgid "Configure Jumuah Sessions"
 msgstr ""
 
@@ -1592,11 +1624,11 @@ msgstr ""
 msgid "Configure Prayer & Iqamah Times"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:284
+#: admin/assets/js/block-editor.js:272
 msgid "Configure Prayer Times"
 msgstr ""
 
-#: admin/assets/js/modules/minbar.js:499 admin/assets/js/modules/minbar.js:661
+#: admin/assets/js/block-data.js:654 admin/assets/js/modules/minbar.js:499 admin/assets/js/modules/minbar.js:661
 msgid "Confirmed"
 msgstr ""
 
@@ -1880,7 +1912,7 @@ msgstr ""
 msgid "Current year"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:382 admin/assets/js/block-editor.js:454 includes/elementor/widgets/class-itmms-elementor-islamic-calendar.php:124 includes/elementor/widgets/class-itmms-elementor-monthly-timetable.php:133
+#: admin/assets/js/block-editor.js:370 admin/assets/js/block-editor.js:442 includes/elementor/widgets/class-itmms-elementor-islamic-calendar.php:124 includes/elementor/widgets/class-itmms-elementor-monthly-timetable.php:133
 msgid "Current Year (Auto)"
 msgstr ""
 
@@ -1896,7 +1928,7 @@ msgstr ""
 msgid "Customize"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:703 admin/assets/js/modules/docs.js:758 admin/assets/js/modules/features.js:92 includes/class-itmms-duas-azkar.php:98 includes/elementor/widgets/class-itmms-elementor-education.php:204
+#: admin/assets/js/block-editor.js:692 admin/assets/js/modules/docs.js:758 admin/assets/js/modules/features.js:92 includes/class-itmms-duas-azkar.php:98 includes/elementor/widgets/class-itmms-elementor-education.php:204
 msgid "Daily"
 msgstr ""
 
@@ -1932,7 +1964,7 @@ msgstr ""
 msgid "Dashboard"
 msgstr ""
 
-#: admin/assets/js/modules/dashboard.js:551 admin/assets/js/modules/minbar.js:188 admin/assets/js/modules/minbar.js:277 admin/assets/js/modules/minbar.js:497 admin/assets/js/modules/settings.js:322 public/templates/khutbah-archive.php:15 public/trait-itmms-public-helpers.php:315
+#: admin/assets/js/block-data.js:613 admin/assets/js/block-data.js:643 admin/assets/js/modules/dashboard.js:551 admin/assets/js/modules/minbar.js:188 admin/assets/js/modules/minbar.js:277 admin/assets/js/modules/minbar.js:497 admin/assets/js/modules/settings.js:322 public/templates/khutbah-archive.php:15 public/trait-itmms-public-helpers.php:315
 msgid "Date"
 msgstr ""
 
@@ -1976,7 +2008,7 @@ msgstr ""
 msgid "Defaults to 5 events"
 msgstr ""
 
-#: admin/assets/js/block-data.js:641 admin/assets/js/modules/announcements.js:84 admin/assets/js/modules/events.js:80 admin/assets/js/modules/minbar.js:250 admin/assets/js/modules/minbar.js:305 admin/assets/js/modules/minbar.js:486 admin/assets/js/modules/minbar.js:632
+#: admin/assets/js/block-data.js:849 admin/assets/js/modules/announcements.js:84 admin/assets/js/modules/events.js:80 admin/assets/js/modules/minbar.js:250 admin/assets/js/modules/minbar.js:305 admin/assets/js/modules/minbar.js:486 admin/assets/js/modules/minbar.js:632
 msgid "Delete"
 msgstr ""
 
@@ -2008,7 +2040,7 @@ msgstr ""
 msgid "Description"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:1020 admin/assets/js/block-editor.js:1069 admin/assets/js/block-editor.js:1117 admin/assets/js/block-editor.js:1170 admin/assets/js/block-editor.js:1221 admin/assets/js/block-editor.js:304 admin/assets/js/block-editor.js:432 admin/assets/js/block-editor.js:504 admin/assets/js/block-editor.js:561 admin/assets/js/block-editor.js:689 admin/assets/js/block-editor.js:785 admin/assets/js/modules/docs.js:705 admin/assets/js/modules/docs.js:718 admin/assets/js/modules/docs.js:728 admin/assets/js/modules/docs.js:756 admin/assets/js/modules/docs.js:772 admin/assets/js/modules/docs.js:784 admin/assets/js/modules/features.js:126 admin/assets/js/modules/features.js:42 admin/assets/js/modules/features.js:91 includes/elementor/widgets/class-itmms-elementor-custom-duas.php:102
+#: admin/assets/js/block-editor.js:1014 admin/assets/js/block-editor.js:1063 admin/assets/js/block-editor.js:1111 admin/assets/js/block-editor.js:1164 admin/assets/js/block-editor.js:1216 admin/assets/js/block-editor.js:292 admin/assets/js/block-editor.js:420 admin/assets/js/block-editor.js:492 admin/assets/js/block-editor.js:549 admin/assets/js/block-editor.js:678 admin/assets/js/block-editor.js:775 admin/assets/js/modules/docs.js:705 admin/assets/js/modules/docs.js:718 admin/assets/js/modules/docs.js:728 admin/assets/js/modules/docs.js:756 admin/assets/js/modules/docs.js:772 admin/assets/js/modules/docs.js:784 admin/assets/js/modules/features.js:126 admin/assets/js/modules/features.js:42 admin/assets/js/modules/features.js:91 includes/elementor/widgets/class-itmms-elementor-custom-duas.php:102
 msgid "Design"
 msgstr ""
 
@@ -2020,7 +2052,7 @@ msgstr ""
 msgid "Design Layout"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:1035 admin/assets/js/block-editor.js:1083 admin/assets/js/block-editor.js:1137 admin/assets/js/block-editor.js:1183 admin/assets/js/block-editor.js:1249 admin/assets/js/block-editor.js:334 admin/assets/js/block-editor.js:466 admin/assets/js/block-editor.js:521 admin/assets/js/block-editor.js:600 admin/assets/js/block-editor.js:734
+#: admin/assets/js/block-editor.js:1029 admin/assets/js/block-editor.js:1077 admin/assets/js/block-editor.js:1131 admin/assets/js/block-editor.js:1177 admin/assets/js/block-editor.js:1244 admin/assets/js/block-editor.js:322 admin/assets/js/block-editor.js:454 admin/assets/js/block-editor.js:509 admin/assets/js/block-editor.js:588 admin/assets/js/block-editor.js:723
 msgid "Design: "
 msgstr ""
 
@@ -2036,7 +2068,7 @@ msgstr ""
 msgid "Desktop view"
 msgstr ""
 
-#: admin/assets/js/block-data.js:507 admin/assets/js/block-data.js:539 admin/assets/js/modules/announcements.js:36 admin/assets/js/modules/dashboard.js:508 admin/assets/js/modules/dashboard.js:582
+#: admin/assets/js/block-data.js:559 admin/assets/js/block-data.js:591 admin/assets/js/modules/announcements.js:36 admin/assets/js/modules/dashboard.js:508 admin/assets/js/modules/dashboard.js:582
 msgid "Details"
 msgstr ""
 
@@ -2048,7 +2080,7 @@ msgstr ""
 msgid "Detecting location..."
 msgstr ""
 
-#: admin/assets/js/block-data.js:35 admin/assets/js/modules/dashboard.js:103 admin/assets/js/modules/dashboard.js:54 admin/assets/js/modules/dashboard.js:551 admin/assets/js/modules/settings.js:101 admin/assets/js/modules/settings.js:1044 admin/assets/js/modules/settings.js:322 admin/assets/js/modules/settings.js:894 admin/assets/js/modules/settings.js:92 admin/assets/js/modules/welcome.js:216 admin/assets/js/modules/welcome.js:293
+#: admin/assets/js/block-data.js:39 admin/assets/js/modules/dashboard.js:103 admin/assets/js/modules/dashboard.js:54 admin/assets/js/modules/dashboard.js:551 admin/assets/js/modules/settings.js:101 admin/assets/js/modules/settings.js:1044 admin/assets/js/modules/settings.js:322 admin/assets/js/modules/settings.js:894 admin/assets/js/modules/settings.js:92 admin/assets/js/modules/welcome.js:216 admin/assets/js/modules/welcome.js:293
 msgid "Dhuhr"
 msgstr ""
 
@@ -2056,7 +2088,7 @@ msgstr ""
 msgid "Differs from WP timezone (%s)"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:570 admin/assets/js/modules/docs.js:477 public/trait-itmms-public-designs.php:186
+#: admin/assets/js/block-editor.js:558 admin/assets/js/modules/docs.js:477 public/trait-itmms-public-designs.php:186
 msgid "Digital Board"
 msgstr ""
 
@@ -2084,27 +2116,27 @@ msgstr ""
 msgid "Display"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:343
+#: admin/assets/js/block-editor.js:331
 msgid "Display a dual Gregorian + Hijri calendar with Islamic holy days and events."
 msgstr ""
 
-#: admin/assets/js/block-editor.js:1259
+#: admin/assets/js/block-editor.js:1254
 msgid "Display a public question submission form for the Imam."
 msgstr ""
 
-#: admin/assets/js/block-editor.js:1296
+#: admin/assets/js/block-editor.js:1291
 msgid "Display answered public questions from the Ask the Imam library with search and category filters."
 msgstr ""
 
-#: admin/assets/js/block-editor.js:656
+#: admin/assets/js/block-editor.js:645
 msgid "Display curated duas and azkar with optional counter and share buttons."
 msgstr ""
 
-#: admin/assets/js/block-editor.js:278
+#: admin/assets/js/block-editor.js:266
 msgid "Display daily prayer times, countdown, Qibla compass, and timezone details."
 msgstr ""
 
-#: admin/assets/js/block-editor.js:475
+#: admin/assets/js/block-editor.js:463
 msgid "Display Friday prayer sessions, khutbah times, and khatib details."
 msgstr ""
 
@@ -2116,7 +2148,7 @@ msgstr ""
 msgid "Display modes and blocks"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:1092
+#: admin/assets/js/block-editor.js:1086
 msgid "Display the 99 Names of Allah with meanings."
 msgstr ""
 
@@ -2140,7 +2172,7 @@ msgstr ""
 msgid "Displays today's prayer times with countdown to next prayer, Qibla compass, and Hijri date."
 msgstr ""
 
-#: admin/assets/js/block-data.js:350
+#: admin/assets/js/block-data.js:379
 msgid "Do not show"
 msgstr ""
 
@@ -2150,6 +2182,10 @@ msgstr ""
 
 #: admin/assets/js/modules/docs.js:130
 msgid "Docs (reference)"
+msgstr ""
+
+#: admin/assets/js/block-data.js:620
+msgid "Document link"
 msgstr ""
 
 #: admin/assets/js/modules/docs.js:67
@@ -2236,7 +2272,7 @@ msgstr ""
 msgid "Dua Details"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:777 includes/elementor/widgets/class-itmms-elementor-custom-duas.php:81
+#: admin/assets/js/block-editor.js:767 includes/elementor/widgets/class-itmms-elementor-custom-duas.php:81
 msgid "Dua Library category"
 msgstr ""
 
@@ -2248,7 +2284,7 @@ msgstr ""
 msgid "Duas"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:662 admin/assets/js/block-editor.js:750 admin/assets/js/modules/docs.js:626 admin/assets/js/modules/features.js:86 includes/class-itmms-duas-azkar.php:23 includes/class-itmms-settings.php:242 includes/elementor/widgets/class-itmms-elementor-custom-duas.php:68 includes/elementor/widgets/class-itmms-elementor-custom-duas.php:69 public/class-itmms-public.php:384 public/trait-itmms-public-blocks.php:150 public/trait-itmms-public-blocks.php:168
+#: admin/assets/js/block-editor.js:651 admin/assets/js/block-editor.js:740 admin/assets/js/modules/docs.js:626 admin/assets/js/modules/features.js:86 includes/class-itmms-duas-azkar.php:23 includes/class-itmms-settings.php:242 includes/elementor/widgets/class-itmms-elementor-custom-duas.php:68 includes/elementor/widgets/class-itmms-elementor-custom-duas.php:69 public/class-itmms-public.php:384 public/trait-itmms-public-blocks.php:150 public/trait-itmms-public-blocks.php:168
 msgid "Duas & Azkar"
 msgstr ""
 
@@ -2336,7 +2372,7 @@ msgstr ""
 msgid "Edit in Gutenberg / Elementor"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:239
+#: admin/assets/js/block-data.js:937
 msgid "Edit information"
 msgstr ""
 
@@ -2368,6 +2404,10 @@ msgstr ""
 msgid "Edit slot"
 msgstr ""
 
+#: admin/assets/js/block-data.js:721
+msgid "Edit the full text ↗"
+msgstr ""
+
 #: public/trait-itmms-public-helpers.php:645
 msgid "Edit this module in MasjidOS Admin"
 msgstr ""
@@ -2376,7 +2416,7 @@ msgstr ""
 msgid "Edit times to match your official mosque committee table (YYYY-MM-DD + 24h or AM/PM)."
 msgstr ""
 
-#: admin/assets/js/block-editor.js:404
+#: admin/assets/js/block-editor.js:392
 msgid "Edit Timetable & Overrides"
 msgstr ""
 
@@ -2408,7 +2448,7 @@ msgstr ""
 msgid "Email"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:1146
+#: admin/assets/js/block-editor.js:1140
 msgid "Embed an audio Quran player for selected Surahs."
 msgstr ""
 
@@ -2456,7 +2496,7 @@ msgstr ""
 msgid "Enabled"
 msgstr ""
 
-#: admin/assets/js/block-data.js:536 admin/assets/js/modules/announcements.js:41 admin/assets/js/modules/events.js:38
+#: admin/assets/js/block-data.js:588 admin/assets/js/modules/announcements.js:41 admin/assets/js/modules/events.js:38
 msgid "Ends"
 msgstr ""
 
@@ -2492,7 +2532,7 @@ msgstr ""
 msgid "Error"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:705 admin/assets/js/modules/docs.js:758 admin/assets/js/modules/features.js:92 includes/class-itmms-duas-azkar.php:100 includes/elementor/widgets/class-itmms-elementor-education.php:206
+#: admin/assets/js/block-editor.js:694 admin/assets/js/modules/docs.js:758 admin/assets/js/modules/features.js:92 includes/class-itmms-duas-azkar.php:100 includes/elementor/widgets/class-itmms-elementor-education.php:206
 msgid "Evening"
 msgstr ""
 
@@ -2584,7 +2624,7 @@ msgstr ""
 msgid "Expertise"
 msgstr ""
 
-#: admin/assets/js/block-data.js:549 admin/assets/js/modules/announcements.js:103 admin/assets/js/modules/announcements.js:59
+#: admin/assets/js/block-data.js:750 admin/assets/js/modules/announcements.js:103 admin/assets/js/modules/announcements.js:59
 msgid "Expired"
 msgstr ""
 
@@ -2644,7 +2684,7 @@ msgstr ""
 msgid "Failed to save override."
 msgstr ""
 
-#: admin/assets/js/block-data.js:34 admin/assets/js/modules/dashboard.js:52 admin/assets/js/modules/dashboard.js:551 admin/assets/js/modules/dashboard.js:99 admin/assets/js/modules/settings.js:100 admin/assets/js/modules/settings.js:1042 admin/assets/js/modules/settings.js:322 admin/assets/js/modules/settings.js:892 admin/assets/js/modules/settings.js:90 admin/assets/js/modules/welcome.js:215 admin/assets/js/modules/welcome.js:292
+#: admin/assets/js/block-data.js:38 admin/assets/js/modules/dashboard.js:52 admin/assets/js/modules/dashboard.js:551 admin/assets/js/modules/dashboard.js:99 admin/assets/js/modules/settings.js:100 admin/assets/js/modules/settings.js:1042 admin/assets/js/modules/settings.js:322 admin/assets/js/modules/settings.js:892 admin/assets/js/modules/settings.js:90 admin/assets/js/modules/welcome.js:215 admin/assets/js/modules/welcome.js:292
 msgid "Fajr"
 msgstr ""
 
@@ -2668,7 +2708,7 @@ msgstr ""
 msgid "Fill Article Details"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:845 includes/elementor/widgets/class-itmms-elementor-minbar.php:108
+#: admin/assets/js/block-editor.js:836 includes/elementor/widgets/class-itmms-elementor-minbar.php:108
 msgid "Filter by Category"
 msgstr ""
 
@@ -2768,7 +2808,7 @@ msgstr ""
 msgid "Fixed Iqamah"
 msgstr ""
 
-#: admin/assets/js/block-data.js:347 admin/assets/js/modules/settings.js:392
+#: admin/assets/js/block-data.js:376 admin/assets/js/modules/settings.js:392
 msgid "Fixed time"
 msgstr ""
 
@@ -2784,7 +2824,7 @@ msgstr ""
 msgid "Font"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:706 admin/assets/js/modules/docs.js:758 admin/assets/js/modules/features.js:92 includes/class-itmms-duas-azkar.php:101
+#: admin/assets/js/block-editor.js:695 admin/assets/js/modules/docs.js:758 admin/assets/js/modules/features.js:92 includes/class-itmms-duas-azkar.php:101
 msgid "Food"
 msgstr ""
 
@@ -2804,7 +2844,7 @@ msgstr ""
 msgid "Forbidden"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:712 admin/assets/js/modules/docs.js:758 admin/assets/js/modules/features.js:92 includes/class-itmms-duas-azkar.php:107 includes/elementor/widgets/class-itmms-elementor-education.php:213
+#: admin/assets/js/block-editor.js:701 admin/assets/js/modules/docs.js:758 admin/assets/js/modules/features.js:92 includes/class-itmms-duas-azkar.php:107 includes/elementor/widgets/class-itmms-elementor-education.php:213
 msgid "Forgiveness"
 msgstr ""
 
@@ -2865,7 +2905,7 @@ msgstr ""
 msgid "Fullscreen mosque TV board — prayer times, countdown, Hijri date, and notices."
 msgstr ""
 
-#: admin/assets/js/block-data.js:512 admin/assets/js/block-editor.js:581 admin/assets/js/modules/announcements.js:90 admin/assets/js/modules/docs.js:774 includes/elementor/widgets/class-itmms-elementor-announcements.php:113 public/class-itmms-public.php:1093 public/trait-itmms-public-helpers.php:485
+#: admin/assets/js/block-data.js:564 admin/assets/js/block-editor.js:569 admin/assets/js/modules/announcements.js:90 admin/assets/js/modules/docs.js:774 includes/elementor/widgets/class-itmms-elementor-announcements.php:113 public/class-itmms-public.php:1093 public/trait-itmms-public-helpers.php:485
 msgid "General"
 msgstr ""
 
@@ -2986,11 +3026,11 @@ msgstr ""
 msgid "Green Mode (Emerald & Gold)"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:1120 admin/assets/js/block-editor.js:1224 includes/elementor/widgets/class-itmms-elementor-education.php:123 includes/elementor/widgets/class-itmms-elementor-education.php:139
+#: admin/assets/js/block-editor.js:1114 admin/assets/js/block-editor.js:1219 includes/elementor/widgets/class-itmms-elementor-education.php:123 includes/elementor/widgets/class-itmms-elementor-education.php:139
 msgid "Grid"
 msgstr ""
 
-#: admin/assets/js/modules/minbar.js:500 admin/assets/js/modules/minbar.js:656
+#: admin/assets/js/block-data.js:638 admin/assets/js/block-data.js:655 admin/assets/js/modules/minbar.js:500 admin/assets/js/modules/minbar.js:656
 msgid "Guest"
 msgstr ""
 
@@ -3002,7 +3042,7 @@ msgstr ""
 msgid "Hadith of Day"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:1047 admin/assets/js/modules/docs.js:1030 admin/assets/js/modules/features.js:250 includes/elementor/widgets/class-itmms-elementor-education.php:70 public/class-itmms-public.php:914 public/trait-itmms-public-blocks.php:248
+#: admin/assets/js/block-editor.js:1041 admin/assets/js/modules/docs.js:1030 admin/assets/js/modules/features.js:250 includes/elementor/widgets/class-itmms-elementor-education.php:70 public/class-itmms-public.php:914 public/trait-itmms-public-blocks.php:248
 msgid "Hadith of the Day"
 msgstr ""
 
@@ -3042,7 +3082,7 @@ msgstr ""
 msgid "Helpful Votes"
 msgstr ""
 
-#: admin/assets/js/block-data.js:547 admin/assets/js/modules/settings.js:394
+#: admin/assets/js/block-data.js:606 admin/assets/js/block-data.js:748 admin/assets/js/modules/settings.js:394
 msgid "Hidden"
 msgstr ""
 
@@ -3138,7 +3178,7 @@ msgstr ""
 msgid "Hijri adjustment"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:348
+#: admin/assets/js/block-editor.js:336
 msgid "Hijri Adjustment & Settings"
 msgstr ""
 
@@ -3154,11 +3194,11 @@ msgstr ""
 msgid "Hijri dates may differ by one day based on local moon sighting."
 msgstr ""
 
-#: admin/assets/js/block-editor.js:708 admin/assets/js/modules/docs.js:758 admin/assets/js/modules/features.js:92 includes/class-itmms-duas-azkar.php:103 includes/elementor/widgets/class-itmms-elementor-education.php:209
+#: admin/assets/js/block-editor.js:697 admin/assets/js/modules/docs.js:758 admin/assets/js/modules/features.js:92 includes/class-itmms-duas-azkar.php:103 includes/elementor/widgets/class-itmms-elementor-education.php:209
 msgid "Home"
 msgstr ""
 
-#: admin/assets/js/block-data.js:184
+#: admin/assets/js/block-data.js:188
 msgid "Hour"
 msgstr ""
 
@@ -3174,6 +3214,10 @@ msgstr ""
 msgid "How many articles to list."
 msgstr ""
 
+#: admin/assets/js/block-data.js:685
+msgid "How many times to say it"
+msgstr ""
+
 #: admin/assets/js/modules/settings.js:341
 msgid "How to find latitude and longitude"
 msgstr ""
@@ -3182,7 +3226,7 @@ msgstr ""
 msgid "How to publish an Islamic Article"
 msgstr ""
 
-#: admin/assets/js/block-data.js:344
+#: admin/assets/js/block-data.js:373
 msgid "How to set Iqamah"
 msgstr ""
 
@@ -3198,7 +3242,7 @@ msgstr ""
 msgid "If you feel stuck"
 msgstr ""
 
-#: admin/assets/js/block-data.js:540
+#: admin/assets/js/block-data.js:592 admin/assets/js/block-data.js:713
 msgid "Image"
 msgstr ""
 
@@ -3334,11 +3378,11 @@ msgstr ""
 msgid "Includes share button and Tafsir reference link"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:374 admin/assets/js/block-editor.js:446 includes/elementor/widgets/class-itmms-elementor-islamic-calendar.php:97 includes/elementor/widgets/class-itmms-elementor-monthly-timetable.php:106
+#: admin/assets/js/block-editor.js:362 admin/assets/js/block-editor.js:434 includes/elementor/widgets/class-itmms-elementor-islamic-calendar.php:97 includes/elementor/widgets/class-itmms-elementor-monthly-timetable.php:106
 msgid "Initial Month"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:381 admin/assets/js/block-editor.js:453 includes/elementor/widgets/class-itmms-elementor-islamic-calendar.php:121 includes/elementor/widgets/class-itmms-elementor-monthly-timetable.php:130
+#: admin/assets/js/block-editor.js:369 admin/assets/js/block-editor.js:441 includes/elementor/widgets/class-itmms-elementor-islamic-calendar.php:121 includes/elementor/widgets/class-itmms-elementor-monthly-timetable.php:130
 msgid "Initial Year (Optional)"
 msgstr ""
 
@@ -3379,7 +3423,7 @@ msgstr ""
 msgid "Invalid time for %s."
 msgstr ""
 
-#: admin/assets/js/block-data.js:358 admin/assets/js/modules/dashboard.js:68 admin/assets/js/modules/settings.js:179 admin/assets/js/modules/settings.js:943 public/trait-itmms-public-helpers.php:148 public/trait-itmms-public-helpers.php:317
+#: admin/assets/js/block-data.js:387 admin/assets/js/modules/dashboard.js:68 admin/assets/js/modules/settings.js:179 admin/assets/js/modules/settings.js:943 public/trait-itmms-public-helpers.php:148 public/trait-itmms-public-helpers.php:317
 msgid "Iqamah"
 msgstr ""
 
@@ -3391,7 +3435,7 @@ msgstr ""
 msgid "Iqamah & Jumuah times set"
 msgstr ""
 
-#: admin/assets/js/block-data.js:375
+#: admin/assets/js/block-data.js:404
 msgid "Iqamah is not shown"
 msgstr ""
 
@@ -3419,7 +3463,7 @@ msgstr ""
 msgid "Is there parking and wheelchair access?"
 msgstr ""
 
-#: admin/assets/js/block-data.js:38 admin/assets/js/modules/dashboard.js:106 admin/assets/js/modules/dashboard.js:551 admin/assets/js/modules/dashboard.js:57 admin/assets/js/modules/settings.js:104 admin/assets/js/modules/settings.js:1047 admin/assets/js/modules/settings.js:322 admin/assets/js/modules/settings.js:897 admin/assets/js/modules/settings.js:95 admin/assets/js/modules/welcome.js:219 admin/assets/js/modules/welcome.js:296
+#: admin/assets/js/block-data.js:42 admin/assets/js/modules/dashboard.js:106 admin/assets/js/modules/dashboard.js:551 admin/assets/js/modules/dashboard.js:57 admin/assets/js/modules/settings.js:104 admin/assets/js/modules/settings.js:1047 admin/assets/js/modules/settings.js:322 admin/assets/js/modules/settings.js:897 admin/assets/js/modules/settings.js:95 admin/assets/js/modules/welcome.js:219 admin/assets/js/modules/welcome.js:296
 msgid "Isha"
 msgstr ""
 
@@ -3431,7 +3475,7 @@ msgstr ""
 msgid "Ishraq Minutes After Sunrise"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:1197 admin/assets/js/modules/docs.js:986 admin/assets/js/modules/features.js:289 public/class-itmms-public.php:1067 public/class-itmms-public.php:1090 public/class-itmms-public.php:1099 public/trait-itmms-public-blocks.php:286
+#: admin/assets/js/block-editor.js:1192 admin/assets/js/modules/docs.js:986 admin/assets/js/modules/features.js:289 public/class-itmms-public.php:1067 public/class-itmms-public.php:1090 public/class-itmms-public.php:1099 public/trait-itmms-public-blocks.php:286
 msgid "Islamic Articles"
 msgstr ""
 
@@ -3439,7 +3483,7 @@ msgstr ""
 msgid "Islamic Articles Grid"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:350 admin/assets/js/modules/docs.js:235 admin/assets/js/modules/docs.js:616 admin/assets/js/modules/features.js:71 includes/elementor/widgets/class-itmms-elementor-islamic-calendar.php:67 includes/elementor/widgets/class-itmms-elementor-islamic-calendar.php:68 public/class-itmms-public.php:282 public/trait-itmms-public-blocks.php:79
+#: admin/assets/js/block-editor.js:338 admin/assets/js/modules/docs.js:235 admin/assets/js/modules/docs.js:616 admin/assets/js/modules/features.js:71 includes/elementor/widgets/class-itmms-elementor-islamic-calendar.php:67 includes/elementor/widgets/class-itmms-elementor-islamic-calendar.php:68 public/class-itmms-public.php:282 public/trait-itmms-public-blocks.php:79
 msgid "Islamic Calendar"
 msgstr ""
 
@@ -3499,7 +3543,7 @@ msgstr ""
 msgid "Jafari"
 msgstr ""
 
-#: admin/assets/js/block-data.js:454 admin/assets/js/modules/dashboard.js:440 admin/assets/js/modules/settings.js:425 public/trait-itmms-public-helpers.php:256
+#: admin/assets/js/block-data.js:483 admin/assets/js/modules/dashboard.js:440 admin/assets/js/modules/settings.js:425 public/trait-itmms-public-helpers.php:256
 msgid "Jamaat"
 msgstr ""
 
@@ -3519,7 +3563,7 @@ msgstr ""
 msgid "Jump to"
 msgstr ""
 
-#: admin/assets/js/block-data.js:514 admin/assets/js/block-editor.js:583 admin/assets/js/modules/announcements.js:90 admin/assets/js/modules/announcements.js:96 admin/assets/js/modules/dashboard.js:435 admin/assets/js/modules/docs.js:32 admin/assets/js/modules/docs.js:774 admin/assets/js/modules/minbar.js:504 admin/assets/js/modules/settings.js:173 includes/class-itmms-salahapi.php:284 includes/class-itmms-templates.php:678 includes/elementor/widgets/class-itmms-elementor-announcements.php:115 public/trait-itmms-public-helpers.php:487
+#: admin/assets/js/block-data.js:566 admin/assets/js/block-editor.js:571 admin/assets/js/modules/announcements.js:90 admin/assets/js/modules/announcements.js:96 admin/assets/js/modules/dashboard.js:435 admin/assets/js/modules/docs.js:32 admin/assets/js/modules/docs.js:774 admin/assets/js/modules/minbar.js:504 admin/assets/js/modules/settings.js:173 includes/class-itmms-salahapi.php:284 includes/class-itmms-templates.php:678 includes/elementor/widgets/class-itmms-elementor-announcements.php:115 public/trait-itmms-public-helpers.php:487
 msgid "Jumuah"
 msgstr ""
 
@@ -3533,7 +3577,7 @@ msgstr ""
 
 #. translators: %d: Jumuah session number
 #. translators: %d: Jumuah session number.
-#: admin/assets/js/block-data.js:449 admin/assets/js/block-data.js:471 includes/class-itmms-salahapi.php:264
+#: admin/assets/js/block-data.js:478 admin/assets/js/block-data.js:500 includes/class-itmms-salahapi.php:264
 msgid "Jumuah %d"
 msgstr ""
 
@@ -3545,7 +3589,7 @@ msgstr ""
 msgid "Jumuah information"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:823 admin/assets/js/modules/docs.js:884 includes/elementor/widgets/class-itmms-elementor-minbar.php:72 public/class-itmms-public.php:682 public/class-itmms-public.php:696 public/trait-itmms-public-blocks.php:186
+#: admin/assets/js/block-editor.js:814 admin/assets/js/modules/docs.js:884 includes/elementor/widgets/class-itmms-elementor-minbar.php:72 public/class-itmms-public.php:682 public/class-itmms-public.php:696 public/trait-itmms-public-blocks.php:186
 msgid "Jumuah Khutbah Archive"
 msgstr ""
 
@@ -3562,7 +3606,7 @@ msgstr ""
 msgid "Jumuah Notice"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:482 admin/assets/js/modules/docs.js:588 includes/class-itmms-templates.php:458 public/class-itmms-public.php:598 public/trait-itmms-public-blocks.php:110 public/trait-itmms-public-helpers.php:253
+#: admin/assets/js/block-editor.js:470 admin/assets/js/modules/docs.js:588 includes/class-itmms-templates.php:458 public/class-itmms-public.php:598 public/trait-itmms-public-blocks.php:110 public/trait-itmms-public-helpers.php:253
 msgid "Jumuah Prayer"
 msgstr ""
 
@@ -3650,7 +3694,7 @@ msgstr ""
 msgid "Keeps your custom event title and description unchanged"
 msgstr ""
 
-#: includes/class-itmms-education.php:474
+#: admin/assets/js/block-data.js:715 includes/class-itmms-education.php:474
 msgid "Key takeaway"
 msgstr ""
 
@@ -3658,11 +3702,11 @@ msgstr ""
 msgid "Key Takeaway"
 msgstr ""
 
-#: admin/assets/js/modules/dashboard.js:441 admin/assets/js/modules/minbar.js:189 admin/assets/js/modules/minbar.js:493 includes/class-itmms-minbar.php:53 public/templates/khatib-this-week.php:12 public/templates/khutbah-archive.php:18 public/templates/khutbah-search.php:17 public/templates/upcoming-khutbah.php:13 public/trait-itmms-public-helpers.php:259
+#: admin/assets/js/block-data.js:644 admin/assets/js/modules/dashboard.js:441 admin/assets/js/modules/minbar.js:189 admin/assets/js/modules/minbar.js:493 includes/class-itmms-minbar.php:53 public/templates/khatib-this-week.php:12 public/templates/khutbah-archive.php:18 public/templates/khutbah-search.php:17 public/templates/upcoming-khutbah.php:13 public/trait-itmms-public-helpers.php:259
 msgid "Khatib"
 msgstr ""
 
-#: admin/assets/js/block-data.js:442
+#: admin/assets/js/block-data.js:471 admin/assets/js/block-data.js:612
 msgid "Khatib name"
 msgstr ""
 
@@ -3670,11 +3714,11 @@ msgstr ""
 msgid "Khatib Name"
 msgstr ""
 
-#: includes/class-itmms-khutbah.php:355
+#: admin/assets/js/block-data.js:612 admin/assets/js/block-data.js:650 includes/class-itmms-khutbah.php:366
 msgid "Khatib name is required."
 msgstr ""
 
-#: admin/assets/js/block-data.js:480
+#: admin/assets/js/block-data.js:509
 msgid "Khatib photo"
 msgstr ""
 
@@ -3694,6 +3738,10 @@ msgstr ""
 msgid "Khatib profiles"
 msgstr ""
 
+#: admin/assets/js/block-data.js:32
+msgid "Khatib schedule"
+msgstr ""
+
 #: admin/assets/js/modules/settings.js:117
 msgid "Khatib Short Bio"
 msgstr ""
@@ -3710,7 +3758,7 @@ msgstr ""
 msgid "Khutbah"
 msgstr ""
 
-#: public/templates/khutbah-archive.php:11
+#: admin/assets/js/block-data.js:31 public/templates/khutbah-archive.php:11
 msgid "Khutbah archive"
 msgstr ""
 
@@ -3722,11 +3770,11 @@ msgstr ""
 msgid "Khutbah Archive Search"
 msgstr ""
 
-#: includes/class-itmms-khutbah.php:358
+#: admin/assets/js/block-data.js:613 includes/class-itmms-khutbah.php:369
 msgid "Khutbah date is required."
 msgstr ""
 
-#: admin/assets/js/block-data.js:443
+#: admin/assets/js/block-data.js:472 admin/assets/js/block-data.js:617
 msgid "Khutbah language"
 msgstr ""
 
@@ -3746,11 +3794,11 @@ msgstr ""
 msgid "Khutbah Search"
 msgstr ""
 
-#: admin/assets/js/block-data.js:453
+#: admin/assets/js/block-data.js:482
 msgid "Khutbah starts"
 msgstr ""
 
-#: admin/assets/js/block-data.js:441
+#: admin/assets/js/block-data.js:470 admin/assets/js/block-data.js:611 admin/assets/js/block-data.js:651
 msgid "Khutbah topic"
 msgstr ""
 
@@ -3758,7 +3806,7 @@ msgstr ""
 msgid "Khutbah Topic"
 msgstr ""
 
-#: includes/class-itmms-khutbah.php:352
+#: admin/assets/js/block-data.js:611 includes/class-itmms-khutbah.php:363
 msgid "Khutbah topic is required."
 msgstr ""
 
@@ -3778,7 +3826,7 @@ msgstr ""
 msgid "Label"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:1013 admin/assets/js/block-editor.js:1062 admin/assets/js/block-editor.js:1110 admin/assets/js/block-editor.js:1163 admin/assets/js/block-editor.js:1214 admin/assets/js/block-editor.js:1278 admin/assets/js/block-editor.js:1317 admin/assets/js/block-editor.js:320 admin/assets/js/block-editor.js:366 admin/assets/js/block-editor.js:425 admin/assets/js/block-editor.js:497 admin/assets/js/block-editor.js:554 admin/assets/js/block-editor.js:631 admin/assets/js/block-editor.js:682 admin/assets/js/block-editor.js:770 admin/assets/js/block-editor.js:838 admin/assets/js/block-editor.js:889 admin/assets/js/block-editor.js:925 admin/assets/js/block-editor.js:969 admin/assets/js/modules/docs.js:706 admin/assets/js/modules/docs.js:719 admin/assets/js/modules/docs.js:731 admin/assets/js/modules/docs.js:743 admin/assets/js/modules/docs.js:757 admin/assets/js/modules/docs.js:773 admin/assets/js/modules/docs.js:785 admin/assets/js/modules/features.js:110 admin/assets/js/modules/features.js:125 admin/assets/js/modules/features.js:141 admin/assets/js/modules/features.js:156 admin/assets/js/modules/features.js:171 admin/assets/js/modules/features.js:184 admin/assets/js/modules/features.js:198 admin/assets/js/modules/features.js:212 admin/assets/js/modules/features.js:226 admin/assets/js/modules/features.js:241 admin/assets/js/modules/features.js:254 admin/assets/js/modules/features.js:267 admin/assets/js/modules/features.js:280 admin/assets/js/modules/features.js:293 admin/assets/js/modules/features.js:41 admin/assets/js/modules/features.js:59 admin/assets/js/modules/features.js:75 admin/assets/js/modules/features.js:90 admin/assets/js/modules/minbar.js:190 includes/class-itmms-education.php:384 includes/class-itmms-education.php:449 includes/elementor/widgets/class-itmms-elementor-announcements.php:98 includes/elementor/widgets/class-itmms-elementor-ask-imam.php:88 includes/elementor/widgets/class-itmms-elementor-custom-duas.php:92 includes/elementor/widgets/class-itmms-elementor-education.php:92 includes/elementor/widgets/class-itmms-elementor-events.php:76 includes/elementor/widgets/class-itmms-elementor-islamic-calendar.php:75 includes/elementor/widgets/class-itmms-elementor-jumuah.php:95 includes/elementor/widgets/class-itmms-elementor-minbar.php:93 includes/elementor/widgets/class-itmms-elementor-monthly-timetable.php:96 includes/elementor/widgets/class-itmms-elementor-prayer-times.php:101 public/trait-itmms-public-helpers.php:261
+#: admin/assets/js/block-data.js:706 admin/assets/js/block-editor.js:1007 admin/assets/js/block-editor.js:1056 admin/assets/js/block-editor.js:1104 admin/assets/js/block-editor.js:1157 admin/assets/js/block-editor.js:1209 admin/assets/js/block-editor.js:1273 admin/assets/js/block-editor.js:1312 admin/assets/js/block-editor.js:308 admin/assets/js/block-editor.js:354 admin/assets/js/block-editor.js:413 admin/assets/js/block-editor.js:485 admin/assets/js/block-editor.js:542 admin/assets/js/block-editor.js:619 admin/assets/js/block-editor.js:671 admin/assets/js/block-editor.js:760 admin/assets/js/block-editor.js:829 admin/assets/js/block-editor.js:881 admin/assets/js/block-editor.js:918 admin/assets/js/block-editor.js:963 admin/assets/js/modules/docs.js:706 admin/assets/js/modules/docs.js:719 admin/assets/js/modules/docs.js:731 admin/assets/js/modules/docs.js:743 admin/assets/js/modules/docs.js:757 admin/assets/js/modules/docs.js:773 admin/assets/js/modules/docs.js:785 admin/assets/js/modules/features.js:110 admin/assets/js/modules/features.js:125 admin/assets/js/modules/features.js:141 admin/assets/js/modules/features.js:156 admin/assets/js/modules/features.js:171 admin/assets/js/modules/features.js:184 admin/assets/js/modules/features.js:198 admin/assets/js/modules/features.js:212 admin/assets/js/modules/features.js:226 admin/assets/js/modules/features.js:241 admin/assets/js/modules/features.js:254 admin/assets/js/modules/features.js:267 admin/assets/js/modules/features.js:280 admin/assets/js/modules/features.js:293 admin/assets/js/modules/features.js:41 admin/assets/js/modules/features.js:59 admin/assets/js/modules/features.js:75 admin/assets/js/modules/features.js:90 admin/assets/js/modules/minbar.js:190 includes/class-itmms-education.php:384 includes/class-itmms-education.php:449 includes/elementor/widgets/class-itmms-elementor-announcements.php:98 includes/elementor/widgets/class-itmms-elementor-ask-imam.php:88 includes/elementor/widgets/class-itmms-elementor-custom-duas.php:92 includes/elementor/widgets/class-itmms-elementor-education.php:92 includes/elementor/widgets/class-itmms-elementor-events.php:76 includes/elementor/widgets/class-itmms-elementor-islamic-calendar.php:75 includes/elementor/widgets/class-itmms-elementor-jumuah.php:95 includes/elementor/widgets/class-itmms-elementor-minbar.php:93 includes/elementor/widgets/class-itmms-elementor-monthly-timetable.php:96 includes/elementor/widgets/class-itmms-elementor-prayer-times.php:101 public/trait-itmms-public-helpers.php:261
 msgid "Language"
 msgstr ""
 
@@ -3786,7 +3834,7 @@ msgstr ""
 msgid "Language of this article’s content. Does not auto-translate the title."
 msgstr ""
 
-#: admin/assets/js/block-editor.js:1036 admin/assets/js/block-editor.js:1084 admin/assets/js/block-editor.js:1184 admin/assets/js/block-editor.js:1288 admin/assets/js/block-editor.js:335 admin/assets/js/block-editor.js:391 admin/assets/js/block-editor.js:467 admin/assets/js/block-editor.js:522
+#: admin/assets/js/block-editor.js:1030 admin/assets/js/block-editor.js:1078 admin/assets/js/block-editor.js:1178 admin/assets/js/block-editor.js:1283 admin/assets/js/block-editor.js:323 admin/assets/js/block-editor.js:379 admin/assets/js/block-editor.js:455 admin/assets/js/block-editor.js:510
 msgid "Language: "
 msgstr ""
 
@@ -3822,6 +3870,10 @@ msgstr ""
 msgid "Learn about Pro"
 msgstr ""
 
+#: admin/assets/js/block-data.js:703
+msgid "Leave an empty line between paragraphs. Pictures and headings can be added later in the full editor."
+msgstr ""
+
 #: admin/assets/js/modules/settings.js:426
 msgid "Leave blank if your masjid has only one Jumuah."
 msgstr ""
@@ -3838,7 +3890,7 @@ msgstr ""
 msgid "Leave empty for default title"
 msgstr ""
 
-#: admin/assets/js/block-data.js:520
+#: admin/assets/js/block-data.js:572
 msgid "Leave empty for no end date."
 msgstr ""
 
@@ -3846,7 +3898,7 @@ msgstr ""
 msgid "Leave empty to show all categories"
 msgstr ""
 
-#: admin/assets/js/block-data.js:519
+#: admin/assets/js/block-data.js:571
 msgid "Leave empty to show it now."
 msgstr ""
 
@@ -3866,6 +3918,10 @@ msgstr ""
 msgid "Legacy shortcut. Use design=\"compact\" for new pages."
 msgstr ""
 
+#: admin/assets/js/block-data.js:618
+msgid "Length in minutes"
+msgstr ""
+
 #: admin/assets/js/modules/docs.js:937
 msgid "Let congregants submit Islamic questions from a public page."
 msgstr ""
@@ -3878,7 +3934,7 @@ msgstr ""
 msgid "Light Mode (Teal & Slate)"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:1127 admin/assets/js/block-editor.js:1238 admin/assets/js/block-editor.js:1331 admin/assets/js/block-editor.js:589 admin/assets/js/block-editor.js:638 admin/assets/js/block-editor.js:720 admin/assets/js/block-editor.js:795 admin/assets/js/block-editor.js:852 admin/assets/js/block-editor.js:932 admin/assets/js/block-editor.js:976 admin/assets/js/modules/docs.js:759 admin/assets/js/modules/docs.js:775 admin/assets/js/modules/docs.js:786 admin/assets/js/modules/features.js:157 admin/assets/js/modules/features.js:185 admin/assets/js/modules/features.js:199 admin/assets/js/modules/features.js:227 admin/assets/js/modules/features.js:295 includes/elementor/widgets/class-itmms-elementor-custom-duas.php:115
+#: admin/assets/js/block-editor.js:1121 admin/assets/js/block-editor.js:1233 admin/assets/js/block-editor.js:1326 admin/assets/js/block-editor.js:577 admin/assets/js/block-editor.js:626 admin/assets/js/block-editor.js:709 admin/assets/js/block-editor.js:785 admin/assets/js/block-editor.js:843 admin/assets/js/block-editor.js:925 admin/assets/js/block-editor.js:970 admin/assets/js/modules/docs.js:759 admin/assets/js/modules/docs.js:775 admin/assets/js/modules/docs.js:786 admin/assets/js/modules/features.js:157 admin/assets/js/modules/features.js:185 admin/assets/js/modules/features.js:199 admin/assets/js/modules/features.js:227 admin/assets/js/modules/features.js:295 includes/elementor/widgets/class-itmms-elementor-custom-duas.php:115
 msgid "Limit"
 msgstr ""
 
@@ -3898,7 +3954,7 @@ msgstr ""
 msgid "Limit the number of events displayed on the page."
 msgstr ""
 
-#: admin/assets/js/block-editor.js:1138 admin/assets/js/block-editor.js:1251 admin/assets/js/block-editor.js:1342 admin/assets/js/block-editor.js:602 admin/assets/js/block-editor.js:648 admin/assets/js/block-editor.js:810 admin/assets/js/block-editor.js:862 admin/assets/js/block-editor.js:942 admin/assets/js/block-editor.js:986
+#: admin/assets/js/block-editor.js:1132 admin/assets/js/block-editor.js:1246 admin/assets/js/block-editor.js:1337 admin/assets/js/block-editor.js:590 admin/assets/js/block-editor.js:636 admin/assets/js/block-editor.js:800 admin/assets/js/block-editor.js:853 admin/assets/js/block-editor.js:935 admin/assets/js/block-editor.js:980
 msgid "Limit: "
 msgstr ""
 
@@ -3929,15 +3985,19 @@ msgstr ""
 msgid "Line %d: no prayer or Iqamah times found."
 msgstr ""
 
+#: admin/assets/js/block-data.js:716
+msgid "Link to the original"
+msgstr ""
+
 #: admin/assets/js/modules/minbar.js:458 admin/assets/js/modules/minbar.js:564
 msgid "LinkedIn"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:1225 admin/assets/js/block-editor.js:564 admin/assets/js/modules/docs.js:772 admin/assets/js/modules/docs.js:784 admin/assets/js/modules/features.js:126 includes/elementor/widgets/class-itmms-elementor-announcements.php:74 includes/elementor/widgets/class-itmms-elementor-education.php:140
+#: admin/assets/js/block-editor.js:1220 admin/assets/js/block-editor.js:552 admin/assets/js/modules/docs.js:772 admin/assets/js/modules/docs.js:784 admin/assets/js/modules/features.js:126 includes/elementor/widgets/class-itmms-elementor-announcements.php:74 includes/elementor/widgets/class-itmms-elementor-education.php:140
 msgid "List"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:1192
+#: admin/assets/js/block-editor.js:1187
 msgid "List published Islamic articles from the MasjidOS Articles CPT."
 msgstr ""
 
@@ -3949,7 +4009,7 @@ msgstr ""
 msgid "List upcoming Friday topics from schedule and planner."
 msgstr ""
 
-#: admin/assets/js/block-editor.js:610
+#: admin/assets/js/block-editor.js:598
 msgid "List upcoming mosque events and community gatherings."
 msgstr ""
 
@@ -3957,7 +4017,7 @@ msgstr ""
 msgid "List upcoming scheduled or planned Friday topics for your congregation."
 msgstr ""
 
-#: admin/assets/js/block-editor.js:906 admin/assets/js/modules/docs.js:346
+#: admin/assets/js/block-editor.js:899 admin/assets/js/modules/docs.js:346
 msgid "List upcoming scheduled or planned Friday topics."
 msgstr ""
 
@@ -4017,7 +4077,7 @@ msgstr ""
 msgid "Local Calculation (Offline)"
 msgstr ""
 
-#: admin/assets/js/block-data.js:537 admin/assets/js/modules/dashboard.js:514 admin/assets/js/modules/events.js:39 admin/assets/js/modules/minbar.js:453 admin/assets/js/modules/welcome.js:82 public/templates/events.php:14 public/trait-itmms-public-helpers.php:150 public/trait-itmms-public-helpers.php:262
+#: admin/assets/js/block-data.js:589 admin/assets/js/modules/dashboard.js:514 admin/assets/js/modules/events.js:39 admin/assets/js/modules/minbar.js:453 admin/assets/js/modules/welcome.js:82 public/templates/events.php:14 public/trait-itmms-public-helpers.php:150 public/trait-itmms-public-helpers.php:262
 msgid "Location"
 msgstr ""
 
@@ -4045,7 +4105,7 @@ msgstr ""
 msgid "Lower = faster continuous ticker scroll (3 to 30)."
 msgstr ""
 
-#: admin/assets/js/block-data.js:37 admin/assets/js/modules/dashboard.js:105 admin/assets/js/modules/dashboard.js:551 admin/assets/js/modules/dashboard.js:56 admin/assets/js/modules/settings.js:103 admin/assets/js/modules/settings.js:1046 admin/assets/js/modules/settings.js:322 admin/assets/js/modules/settings.js:896 admin/assets/js/modules/settings.js:94 admin/assets/js/modules/welcome.js:218 admin/assets/js/modules/welcome.js:295 admin/assets/js/modules/welcome.js:40
+#: admin/assets/js/block-data.js:41 admin/assets/js/modules/dashboard.js:105 admin/assets/js/modules/dashboard.js:551 admin/assets/js/modules/dashboard.js:56 admin/assets/js/modules/settings.js:103 admin/assets/js/modules/settings.js:1046 admin/assets/js/modules/settings.js:322 admin/assets/js/modules/settings.js:896 admin/assets/js/modules/settings.js:94 admin/assets/js/modules/welcome.js:218 admin/assets/js/modules/welcome.js:295 admin/assets/js/modules/welcome.js:40
 msgid "Maghrib"
 msgstr ""
 
@@ -4093,15 +4153,15 @@ msgstr ""
 msgid "Manage"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:1195
+#: admin/assets/js/block-editor.js:1190
 msgid "Manage Articles"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:660 admin/assets/js/block-editor.js:748 includes/elementor/widgets/class-itmms-elementor-custom-duas.php:58
+#: admin/assets/js/block-editor.js:649 admin/assets/js/block-editor.js:738 includes/elementor/widgets/class-itmms-elementor-custom-duas.php:58
 msgid "Manage Duas Library"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:615
+#: admin/assets/js/block-editor.js:603
 msgid "Manage Events"
 msgstr ""
 
@@ -4109,7 +4169,7 @@ msgstr ""
 msgid "Manage Events in MasjidOS"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:1300
+#: admin/assets/js/block-editor.js:1295
 msgid "Manage Imam Answers"
 msgstr ""
 
@@ -4125,11 +4185,11 @@ msgstr ""
 msgid "Manage khatib profiles and the Friday roster."
 msgstr ""
 
-#: admin/assets/js/block-editor.js:821 admin/assets/js/block-editor.js:953
+#: admin/assets/js/block-editor.js:812 admin/assets/js/block-editor.js:947
 msgid "Manage Khutbah Archive"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:909
+#: admin/assets/js/block-editor.js:902
 msgid "Manage Khutbah Schedule"
 msgstr ""
 
@@ -4141,7 +4201,7 @@ msgstr ""
 msgid "Manage modules"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:535 admin/assets/js/modules/dashboard.js:305
+#: admin/assets/js/block-editor.js:523 admin/assets/js/modules/dashboard.js:305
 msgid "Manage Notices"
 msgstr ""
 
@@ -4173,7 +4233,7 @@ msgstr ""
 msgid "Maroon"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:709 admin/assets/js/modules/docs.js:758 admin/assets/js/modules/features.js:92 includes/class-itmms-duas-azkar.php:104
+#: admin/assets/js/block-editor.js:698 admin/assets/js/modules/docs.js:758 admin/assets/js/modules/features.js:92 includes/class-itmms-duas-azkar.php:104
 msgid "Masjid"
 msgstr ""
 
@@ -4193,7 +4253,7 @@ msgstr ""
 msgid "Masjid CSV Timetable"
 msgstr ""
 
-#: admin/assets/js/block-data.js:44
+#: admin/assets/js/block-data.js:48
 msgid "Masjid information (whole site)"
 msgstr ""
 
@@ -4205,7 +4265,7 @@ msgstr ""
 msgid "Masjid news"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:537 admin/assets/js/modules/docs.js:647 includes/class-itmms-templates.php:459 includes/elementor/widgets/class-itmms-elementor-announcements.php:68 includes/elementor/widgets/class-itmms-elementor-announcements.php:69 public/class-itmms-public.php:472 public/trait-itmms-public-blocks.php:123 public/trait-itmms-public-helpers.php:478
+#: admin/assets/js/block-editor.js:525 admin/assets/js/modules/docs.js:647 includes/class-itmms-templates.php:459 includes/elementor/widgets/class-itmms-elementor-announcements.php:68 includes/elementor/widgets/class-itmms-elementor-announcements.php:69 public/class-itmms-public.php:472 public/trait-itmms-public-blocks.php:123 public/trait-itmms-public-helpers.php:478
 msgid "Masjid Notices"
 msgstr ""
 
@@ -4241,19 +4301,19 @@ msgstr ""
 msgid "MasjidOS — Prayer Times & Setup Checklist"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:1091
+#: admin/assets/js/block-editor.js:1085
 msgid "MasjidOS 99 Names"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:1191
+#: admin/assets/js/block-editor.js:1186
 msgid "MasjidOS Articles"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:1258
+#: admin/assets/js/block-editor.js:1253
 msgid "MasjidOS Ask the Imam Form"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:1145
+#: admin/assets/js/block-editor.js:1139
 msgid "MasjidOS Audio Quran"
 msgstr ""
 
@@ -4261,7 +4321,7 @@ msgstr ""
 msgid "MasjidOS calculation timezone (%1$s) does not match your WordPress site settings timezone (%2$s). This can cause widget countdown calculations to be incorrect. Please align them."
 msgstr ""
 
-#: admin/assets/js/block-editor.js:742 includes/elementor/widgets/class-itmms-elementor-custom-duas.php:28
+#: admin/assets/js/block-editor.js:732 includes/elementor/widgets/class-itmms-elementor-custom-duas.php:28
 msgid "MasjidOS Custom Duas"
 msgstr ""
 
@@ -4269,11 +4329,11 @@ msgstr ""
 msgid "MasjidOS Dashboard"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:655
+#: admin/assets/js/block-editor.js:644
 msgid "MasjidOS Duas & Azkar"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:609
+#: admin/assets/js/block-editor.js:597
 msgid "MasjidOS Events"
 msgstr ""
 
@@ -4285,39 +4345,39 @@ msgstr ""
 msgid "MasjidOS Full Width"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:1043
+#: admin/assets/js/block-editor.js:1037
 msgid "MasjidOS Hadith"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:1295
+#: admin/assets/js/block-editor.js:1290
 msgid "MasjidOS Imam Answers (Q&A)"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:342
+#: admin/assets/js/block-editor.js:330
 msgid "MasjidOS Islamic Calendar"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:474
+#: admin/assets/js/block-editor.js:462
 msgid "MasjidOS Jumuah"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:817
+#: admin/assets/js/block-editor.js:808
 msgid "MasjidOS Khutbah Archive"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:949
+#: admin/assets/js/block-editor.js:943
 msgid "MasjidOS Khutbah Search"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:399
+#: admin/assets/js/block-editor.js:387
 msgid "MasjidOS Monthly Timetable"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:529
+#: admin/assets/js/block-editor.js:517
 msgid "MasjidOS Notices"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:277
+#: admin/assets/js/block-editor.js:265
 msgid "MasjidOS Prayer Times"
 msgstr ""
 
@@ -4329,7 +4389,7 @@ msgstr ""
 msgid "MasjidOS Pro is active"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:993
+#: admin/assets/js/block-editor.js:987
 msgid "MasjidOS Quran Verse"
 msgstr ""
 
@@ -4349,11 +4409,11 @@ msgstr ""
 msgid "MasjidOS templates"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:870
+#: admin/assets/js/block-editor.js:862
 msgid "MasjidOS This Week's Khatib"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:905
+#: admin/assets/js/block-editor.js:898
 msgid "MasjidOS Upcoming Khutbahs"
 msgstr ""
 
@@ -4379,6 +4439,18 @@ msgstr ""
 
 #: includes/class-itmms-duas-azkar.php:25
 msgid "Meaning"
+msgstr ""
+
+#: admin/assets/js/block-data.js:679
+msgid "Meaning in Arabic"
+msgstr ""
+
+#: admin/assets/js/block-data.js:676
+msgid "Meaning in Bangla"
+msgstr ""
+
+#: admin/assets/js/block-data.js:677
+msgid "Meaning in English"
 msgstr ""
 
 #: admin/assets/js/modules/minbar.js:779
@@ -4441,7 +4513,7 @@ msgstr ""
 msgid "Minbar shortcode attributes"
 msgstr ""
 
-#: admin/assets/js/block-data.js:186
+#: admin/assets/js/block-data.js:190
 msgid "Minute"
 msgstr ""
 
@@ -4449,7 +4521,7 @@ msgstr ""
 msgid "Minutes"
 msgstr ""
 
-#: admin/assets/js/block-data.js:348 admin/assets/js/block-data.js:367 admin/assets/js/modules/settings.js:393
+#: admin/assets/js/block-data.js:377 admin/assets/js/block-data.js:396 admin/assets/js/modules/settings.js:393
 msgid "Minutes after Azan"
 msgstr ""
 
@@ -4461,7 +4533,7 @@ msgstr ""
 msgid "Minutes before Azan/Iqamah to pulse the countdown (1 to 30)."
 msgstr ""
 
-#: admin/assets/js/block-data.js:349 admin/assets/js/block-data.js:367
+#: admin/assets/js/block-data.js:378 admin/assets/js/block-data.js:396
 msgid "Minutes before sunrise"
 msgstr ""
 
@@ -4485,7 +4557,7 @@ msgstr ""
 msgid "Mode"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:1263
+#: admin/assets/js/block-editor.js:1258
 msgid "Moderate Questions"
 msgstr ""
 
@@ -4521,7 +4593,7 @@ msgstr ""
 msgid "Month navigation"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:459
+#: admin/assets/js/block-editor.js:447
 msgid "Month Navigation"
 msgstr ""
 
@@ -4537,7 +4609,7 @@ msgstr ""
 msgid "Monthly Compact Design"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:406 admin/assets/js/modules/docs.js:602 includes/elementor/widgets/class-itmms-elementor-monthly-timetable.php:28 includes/elementor/widgets/class-itmms-elementor-monthly-timetable.php:68 includes/elementor/widgets/class-itmms-elementor-monthly-timetable.php:69 public/class-itmms-public.php:176 public/trait-itmms-public-blocks.php:93 public/trait-itmms-public-helpers.php:314
+#: admin/assets/js/block-editor.js:394 admin/assets/js/modules/docs.js:602 includes/elementor/widgets/class-itmms-elementor-monthly-timetable.php:28 includes/elementor/widgets/class-itmms-elementor-monthly-timetable.php:68 includes/elementor/widgets/class-itmms-elementor-monthly-timetable.php:69 public/class-itmms-public.php:176 public/trait-itmms-public-blocks.php:93 public/trait-itmms-public-helpers.php:314
 msgid "Monthly Prayer Timetable"
 msgstr ""
 
@@ -4561,7 +4633,7 @@ msgstr ""
 msgid "Monthly Timetable Generator"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:704 admin/assets/js/modules/docs.js:758 admin/assets/js/modules/features.js:92 includes/class-itmms-duas-azkar.php:99 includes/elementor/widgets/class-itmms-elementor-education.php:205
+#: admin/assets/js/block-editor.js:693 admin/assets/js/modules/docs.js:758 admin/assets/js/modules/features.js:92 includes/class-itmms-duas-azkar.php:99 includes/elementor/widgets/class-itmms-elementor-education.php:205
 msgid "Morning"
 msgstr ""
 
@@ -4573,7 +4645,7 @@ msgstr ""
 msgid "Mosque"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:439 admin/assets/js/modules/docs.js:475 public/trait-itmms-public-designs.php:132
+#: admin/assets/js/block-editor.js:427 admin/assets/js/modules/docs.js:475 public/trait-itmms-public-designs.php:132
 msgid "Mosque Board"
 msgstr ""
 
@@ -4581,7 +4653,7 @@ msgstr ""
 msgid "Mosque calendar"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:313 admin/assets/js/modules/docs.js:470 public/trait-itmms-public-designs.php:49
+#: admin/assets/js/block-editor.js:301 admin/assets/js/modules/docs.js:470 public/trait-itmms-public-designs.php:49
 msgid "Mosque Display"
 msgstr ""
 
@@ -4593,7 +4665,7 @@ msgstr ""
 msgid "Mosque Main Hall"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:511 admin/assets/js/modules/docs.js:473 public/trait-itmms-public-designs.php:93
+#: admin/assets/js/block-editor.js:499 admin/assets/js/modules/docs.js:473 public/trait-itmms-public-designs.php:93
 msgid "Mosque Notice"
 msgstr ""
 
@@ -4629,6 +4701,10 @@ msgstr ""
 msgid "Name"
 msgstr ""
 
+#: admin/assets/js/block-data.js:650
+msgid "Name of the new khatib"
+msgstr ""
+
 #: admin/assets/js/modules/docs.js:1038
 msgid "Names of Allah shortcode attributes"
 msgstr ""
@@ -4641,7 +4717,7 @@ msgstr ""
 msgid "Narrow prayer table for sidebars and smaller sections."
 msgstr ""
 
-#: admin/assets/js/block-editor.js:392
+#: admin/assets/js/block-editor.js:380
 msgid "Navigation: "
 msgstr ""
 
@@ -4662,7 +4738,7 @@ msgstr ""
 msgid "Net Balance"
 msgstr ""
 
-#: admin/assets/js/block-data.js:623 admin/assets/js/modules/features.js:436
+#: admin/assets/js/block-data.js:831 admin/assets/js/modules/features.js:436
 msgid "New"
 msgstr ""
 
@@ -4766,6 +4842,14 @@ msgstr ""
 msgid "No articles published yet."
 msgstr ""
 
+#: admin/assets/js/block-data.js:693
+msgid "No articles yet."
+msgstr ""
+
+#: admin/assets/js/block-data.js:534
+msgid "No category"
+msgstr ""
+
 #: admin/assets/js/template-library.js:323
 msgid "No design matches these choices."
 msgstr ""
@@ -4782,7 +4866,7 @@ msgstr ""
 msgid "No events registered yet. Create the first one using the editor."
 msgstr ""
 
-#: admin/assets/js/block-data.js:528
+#: admin/assets/js/block-data.js:580
 msgid "No events yet. Islamic days and Jumuah are added automatically."
 msgstr ""
 
@@ -4806,8 +4890,16 @@ msgstr ""
 msgid "No imported timetable yet"
 msgstr ""
 
+#: admin/assets/js/block-data.js:627
+msgid "No khatib is scheduled yet."
+msgstr ""
+
 #: public/templates/khutbah-archive.php:21
 msgid "No khutbahs found."
+msgstr ""
+
+#: admin/assets/js/block-data.js:598
+msgid "No khutbahs in the archive yet."
 msgstr ""
 
 #: admin/assets/js/modules/events.js:77
@@ -4830,7 +4922,7 @@ msgstr ""
 msgid "No notes"
 msgstr ""
 
-#: admin/assets/js/block-data.js:500
+#: admin/assets/js/block-data.js:552
 msgid "No notices yet."
 msgstr ""
 
@@ -4870,7 +4962,7 @@ msgstr ""
 msgid "No results."
 msgstr ""
 
-#: admin/assets/js/block-data.js:383 admin/assets/js/modules/settings.js:411
+#: admin/assets/js/block-data.js:412 admin/assets/js/modules/settings.js:411
 msgid "No rounding"
 msgstr ""
 
@@ -4902,7 +4994,7 @@ msgstr ""
 msgid "No verse available"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:333 admin/assets/js/block-editor.js:390 admin/assets/js/block-look.js:262 admin/assets/js/modules/dashboard.js:520
+#: admin/assets/js/block-editor.js:321 admin/assets/js/block-editor.js:378 admin/assets/js/block-look.js:262 admin/assets/js/modules/dashboard.js:520
 msgid "None"
 msgstr ""
 
@@ -4918,11 +5010,15 @@ msgstr ""
 msgid "Not allowed."
 msgstr ""
 
+#: admin/assets/js/block-data.js:729
+msgid "Not published"
+msgstr ""
+
 #: admin/assets/js/modules/dashboard.js:477 admin/assets/js/modules/dashboard.js:481 admin/assets/js/modules/dashboard.js:68
 msgid "Not set"
 msgstr ""
 
-#: admin/assets/js/block-data.js:478
+#: admin/assets/js/block-data.js:507
 msgid "Note for visitors"
 msgstr ""
 
@@ -5070,7 +5166,7 @@ msgstr ""
 msgid "One-line summary shown above the article."
 msgstr ""
 
-#: admin/assets/js/block-data.js:551 admin/assets/js/modules/events.js:30 admin/assets/js/modules/events.js:55 admin/assets/js/modules/events.js:88
+#: admin/assets/js/block-data.js:752 admin/assets/js/modules/events.js:30 admin/assets/js/modules/events.js:55 admin/assets/js/modules/events.js:88
 msgid "Ongoing"
 msgstr ""
 
@@ -5386,7 +5482,7 @@ msgstr ""
 msgid "Park future topic ideas before they are assigned to a Friday."
 msgstr ""
 
-#: admin/assets/js/block-data.js:552 admin/assets/js/modules/events.js:56 admin/assets/js/modules/events.js:89
+#: admin/assets/js/block-data.js:753 admin/assets/js/modules/events.js:56 admin/assets/js/modules/events.js:89
 msgid "Past"
 msgstr ""
 
@@ -5418,7 +5514,7 @@ msgstr ""
 msgid "PDF / Doc URL"
 msgstr ""
 
-#: admin/assets/js/modules/minbar.js:501 admin/assets/js/modules/minbar.js:659 includes/class-itmms-ask-imam.php:1023
+#: admin/assets/js/block-data.js:638 admin/assets/js/block-data.js:656 admin/assets/js/modules/minbar.js:501 admin/assets/js/modules/minbar.js:659 includes/class-itmms-ask-imam.php:1023
 msgid "Pending"
 msgstr ""
 
@@ -5510,7 +5606,7 @@ msgstr ""
 msgid "Please write a clear question before submitting."
 msgstr ""
 
-#: admin/assets/js/block-data.js:190
+#: admin/assets/js/block-data.js:194
 msgid "PM"
 msgstr ""
 
@@ -5518,7 +5614,7 @@ msgstr ""
 msgid "Popularity"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:568
+#: admin/assets/js/block-editor.js:556
 msgid "Popup"
 msgstr ""
 
@@ -5578,7 +5674,7 @@ msgstr ""
 msgid "Prayer shortcode attributes"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:309 admin/assets/js/modules/docs.js:705 admin/assets/js/modules/features.js:42 includes/elementor/widgets/class-itmms-elementor-prayer-times.php:79 public/trait-itmms-public-designs.php:34
+#: admin/assets/js/block-editor.js:297 admin/assets/js/modules/docs.js:705 admin/assets/js/modules/features.js:42 includes/elementor/widgets/class-itmms-elementor-prayer-times.php:79 public/trait-itmms-public-designs.php:34
 msgid "Prayer Tiles"
 msgstr ""
 
@@ -5594,7 +5690,7 @@ msgstr ""
 msgid "Prayer Time Source"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:286 admin/assets/js/modules/docs.js:569 includes/class-itmms-settings.php:239 includes/elementor/widgets/class-itmms-elementor-prayer-times.php:31 public/class-itmms-public.php:81 public/trait-itmms-public-blocks.php:63 public/trait-itmms-public-helpers.php:146
+#: admin/assets/js/block-editor.js:274 admin/assets/js/modules/docs.js:569 includes/class-itmms-settings.php:239 includes/elementor/widgets/class-itmms-elementor-prayer-times.php:31 public/class-itmms-public.php:81 public/trait-itmms-public-blocks.php:63 public/trait-itmms-public-helpers.php:146
 msgid "Prayer Times"
 msgstr ""
 
@@ -5639,7 +5735,7 @@ msgstr ""
 msgid "Pre-prayer Alert"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:312 admin/assets/js/modules/docs.js:469 public/trait-itmms-public-designs.php:44
+#: admin/assets/js/block-editor.js:300 admin/assets/js/modules/docs.js:469 public/trait-itmms-public-designs.php:44
 msgid "Premium Card"
 msgstr ""
 
@@ -5655,11 +5751,11 @@ msgstr ""
 msgid "Premium prayer & Jumuah designs unlocked"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:438 admin/assets/js/modules/docs.js:474 public/trait-itmms-public-designs.php:127
+#: admin/assets/js/block-editor.js:426 admin/assets/js/modules/docs.js:474 public/trait-itmms-public-designs.php:127
 msgid "Premium Print"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:510 admin/assets/js/modules/docs.js:472 public/trait-itmms-public-designs.php:88
+#: admin/assets/js/block-editor.js:498 admin/assets/js/modules/docs.js:472 public/trait-itmms-public-designs.php:88
 msgid "Premium Sermon"
 msgstr ""
 
@@ -5695,7 +5791,7 @@ msgstr ""
 msgid "Priority"
 msgstr ""
 
-#: admin/assets/js/block-data.js:521
+#: admin/assets/js/block-data.js:573
 msgid "Priority (0–10)"
 msgstr ""
 
@@ -5823,7 +5919,11 @@ msgstr ""
 msgid "Profile photo"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:714 admin/assets/js/modules/docs.js:758 admin/assets/js/modules/features.js:92 includes/class-itmms-duas-azkar.php:109 includes/elementor/widgets/class-itmms-elementor-education.php:215
+#: admin/assets/js/block-data.js:680
+msgid "Pronunciation"
+msgstr ""
+
+#: admin/assets/js/block-editor.js:703 admin/assets/js/modules/docs.js:758 admin/assets/js/modules/features.js:92 includes/class-itmms-duas-azkar.php:109 includes/elementor/widgets/class-itmms-elementor-education.php:215
 msgid "Protection"
 msgstr ""
 
@@ -5887,7 +5987,7 @@ msgstr ""
 msgid "Purple"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:1324
+#: admin/assets/js/block-editor.js:1319
 msgid "Q&A Category"
 msgstr ""
 
@@ -5991,7 +6091,7 @@ msgstr ""
 msgid "Quran Verse"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:997 admin/assets/js/modules/docs.js:1020 admin/assets/js/modules/features.js:237 includes/elementor/widgets/class-itmms-elementor-education.php:69 public/class-itmms-public.php:860 public/trait-itmms-public-blocks.php:234
+#: admin/assets/js/block-editor.js:991 admin/assets/js/modules/docs.js:1020 admin/assets/js/modules/features.js:237 includes/elementor/widgets/class-itmms-elementor-education.php:69 public/class-itmms-public.php:860 public/trait-itmms-public-blocks.php:234
 msgid "Quran Verse of the Day"
 msgstr ""
 
@@ -5999,7 +6099,7 @@ msgstr ""
 msgid "Quran Verse shortcode attributes"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:713 admin/assets/js/modules/docs.js:758 admin/assets/js/modules/features.js:92 includes/class-itmms-duas-azkar.php:108
+#: admin/assets/js/block-editor.js:702 admin/assets/js/modules/docs.js:758 admin/assets/js/modules/features.js:92 includes/class-itmms-duas-azkar.php:108
 msgid "Quranic"
 msgstr ""
 
@@ -6007,7 +6107,7 @@ msgstr ""
 msgid "Quranic Duas"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:711 admin/assets/js/modules/docs.js:758 admin/assets/js/modules/features.js:92 includes/class-itmms-duas-azkar.php:106
+#: admin/assets/js/block-editor.js:700 admin/assets/js/modules/docs.js:758 admin/assets/js/modules/features.js:92 includes/class-itmms-duas-azkar.php:106
 msgid "Rain"
 msgstr ""
 
@@ -6024,11 +6124,11 @@ msgstr ""
 msgid "Ramadan"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:571 admin/assets/js/modules/docs.js:478 public/trait-itmms-public-designs.php:191
+#: admin/assets/js/block-editor.js:559 admin/assets/js/modules/docs.js:478 public/trait-itmms-public-designs.php:191
 msgid "Ramadan Banner"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:440 admin/assets/js/modules/docs.js:476 public/trait-itmms-public-designs.php:137
+#: admin/assets/js/block-editor.js:428 admin/assets/js/modules/docs.js:476 public/trait-itmms-public-designs.php:137
 msgid "Ramadan Monthly"
 msgstr ""
 
@@ -6036,7 +6136,7 @@ msgstr ""
 msgid "Ramadan Mubarak"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:314 admin/assets/js/modules/docs.js:471 public/trait-itmms-public-designs.php:54
+#: admin/assets/js/block-editor.js:302 admin/assets/js/modules/docs.js:471 public/trait-itmms-public-designs.php:54
 msgid "Ramadan Special"
 msgstr ""
 
@@ -6126,11 +6226,11 @@ msgstr ""
 msgid "Remove all imported timetable days?"
 msgstr ""
 
-#: admin/assets/js/block-data.js:294
+#: admin/assets/js/block-data.js:300
 msgid "Remove image"
 msgstr ""
 
-#: admin/assets/js/block-data.js:462
+#: admin/assets/js/block-data.js:491
 msgid "Remove session"
 msgstr ""
 
@@ -6214,7 +6314,7 @@ msgstr ""
 msgid "Round Azan"
 msgstr ""
 
-#: admin/assets/js/block-data.js:380
+#: admin/assets/js/block-data.js:409
 msgid "Round Azan up to"
 msgstr ""
 
@@ -6226,7 +6326,7 @@ msgstr ""
 msgid "Royal Navy"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:310 admin/assets/js/modules/docs.js:468 public/trait-itmms-public-designs.php:39
+#: admin/assets/js/block-editor.js:298 admin/assets/js/modules/docs.js:468 public/trait-itmms-public-designs.php:39
 msgid "Sakinah"
 msgstr ""
 
@@ -6262,7 +6362,7 @@ msgstr ""
 msgid "Save & Next: Publish & TV →"
 msgstr ""
 
-#: admin/assets/js/block-data.js:682
+#: admin/assets/js/block-data.js:894
 msgid "Save for the whole site"
 msgstr ""
 
@@ -6306,7 +6406,7 @@ msgstr ""
 msgid "Saves dismissal status in session storage to avoid repeating"
 msgstr ""
 
-#: admin/assets/js/block-data.js:665
+#: admin/assets/js/block-data.js:877
 msgid "Saving failed. Please try again."
 msgstr ""
 
@@ -6330,11 +6430,15 @@ msgstr ""
 msgid "Schedule a Friday"
 msgstr ""
 
+#: admin/assets/js/block-data.js:626
+msgid "Schedule a khatib"
+msgstr ""
+
 #: includes/class-itmms-minbar.php:417 includes/rest/trait-itmms-rest-minbar.php:146
 msgid "Schedule entry not found."
 msgstr ""
 
-#: admin/assets/js/block-editor.js:874
+#: admin/assets/js/block-editor.js:866
 msgid "Schedule Khatib in Minbar"
 msgstr ""
 
@@ -6342,7 +6446,7 @@ msgstr ""
 msgid "Schedule special lectures, community gatherings, Eid prayers, or charity events."
 msgstr ""
 
-#: admin/assets/js/block-data.js:548 admin/assets/js/modules/announcements.js:102 admin/assets/js/modules/announcements.js:31 admin/assets/js/modules/announcements.js:58 public/templates/upcoming-khutbah.php:15
+#: admin/assets/js/block-data.js:749 admin/assets/js/modules/announcements.js:102 admin/assets/js/modules/announcements.js:31 admin/assets/js/modules/announcements.js:58 public/templates/upcoming-khutbah.php:15
 msgid "Scheduled"
 msgstr ""
 
@@ -6390,7 +6494,7 @@ msgstr ""
 msgid "Search for MasjidOS in Gutenberg to insert any of the 19 Free + 9 Pro blocks with live ServerSideRender preview and sidebar controls."
 msgstr ""
 
-#: admin/assets/js/block-editor.js:955 public/class-itmms-public.php:822 public/class-itmms-public.php:835 public/trait-itmms-public-blocks.php:222
+#: admin/assets/js/block-editor.js:949 public/class-itmms-public.php:822 public/class-itmms-public.php:835 public/trait-itmms-public-blocks.php:222
 msgid "Search Khutbah Archive"
 msgstr ""
 
@@ -6570,6 +6674,10 @@ msgstr ""
 msgid "Send salawat often"
 msgstr ""
 
+#: admin/assets/js/block-data.js:683
+msgid "Separate several categories with commas."
+msgstr ""
+
 #: admin/assets/js/block-editor.js:41 admin/assets/js/modules/docs.js:803 admin/assets/js/modules/settings.js:531 includes/elementor/widgets/class-itmms-elementor-islamic-calendar.php:110 includes/elementor/widgets/class-itmms-elementor-monthly-timetable.php:119
 msgid "September"
 msgstr ""
@@ -6582,7 +6690,7 @@ msgstr ""
 msgid "Services"
 msgstr ""
 
-#: admin/assets/js/block-data.js:452
+#: admin/assets/js/block-data.js:481
 msgid "Session name"
 msgstr ""
 
@@ -6658,6 +6766,10 @@ msgstr ""
 msgid "Share"
 msgstr ""
 
+#: admin/assets/js/block-data.js:702
+msgid "Short summary"
+msgstr ""
+
 #: includes/class-itmms-ask-imam.php:929
 msgid "Short title"
 msgstr ""
@@ -6676,6 +6788,11 @@ msgstr ""
 
 #: admin/assets/js/block-look.js:270
 msgid "Show"
+msgstr ""
+
+#. translators: %d: number of items that are not shown yet.
+#: admin/assets/js/block-data.js:854
+msgid "Show %d more"
 msgstr ""
 
 #: admin/assets/js/modules/docs.js:1005
@@ -6698,7 +6815,7 @@ msgstr ""
 msgid "Show a fixed month and year timetable."
 msgstr ""
 
-#: admin/assets/js/block-editor.js:400
+#: admin/assets/js/block-editor.js:388
 msgid "Show a full-month prayer timetable with navigation and print support."
 msgstr ""
 
@@ -6706,11 +6823,11 @@ msgstr ""
 msgid "Show a Hijri + Gregorian calendar with Islamic dates, holy days, and mosque events."
 msgstr ""
 
-#: admin/assets/js/block-editor.js:1044
+#: admin/assets/js/block-editor.js:1038
 msgid "Show a rotating Hadith of the day with translation."
 msgstr ""
 
-#: admin/assets/js/block-editor.js:994
+#: admin/assets/js/block-editor.js:988
 msgid "Show a rotating Quran verse of the day with translation."
 msgstr ""
 
@@ -6718,7 +6835,7 @@ msgstr ""
 msgid "Show a tighter card without the short summary."
 msgstr ""
 
-#: admin/assets/js/block-editor.js:530
+#: admin/assets/js/block-editor.js:518
 msgid "Show active mosque notices and announcements."
 msgstr ""
 
@@ -6735,7 +6852,7 @@ msgstr ""
 msgid "Show Article Excerpt"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:728 admin/assets/js/block-editor.js:803 includes/elementor/widgets/class-itmms-elementor-custom-duas.php:129
+#: admin/assets/js/block-editor.js:717 admin/assets/js/block-editor.js:793 includes/elementor/widgets/class-itmms-elementor-custom-duas.php:129
 msgid "Show Audio"
 msgstr ""
 
@@ -6747,7 +6864,7 @@ msgstr ""
 msgid "Show Audio Player"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:326
+#: admin/assets/js/block-editor.js:314
 msgid "Show Calculations Meta"
 msgstr ""
 
@@ -6759,7 +6876,7 @@ msgstr ""
 msgid "Show Checklist"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:726 admin/assets/js/block-editor.js:801 admin/assets/js/modules/docs.js:762 admin/assets/js/modules/features.js:93 includes/elementor/widgets/class-itmms-elementor-custom-duas.php:127
+#: admin/assets/js/block-editor.js:715 admin/assets/js/block-editor.js:791 admin/assets/js/modules/docs.js:762 admin/assets/js/modules/features.js:93 includes/elementor/widgets/class-itmms-elementor-custom-duas.php:127
 msgid "Show Counter"
 msgstr ""
 
@@ -6771,7 +6888,7 @@ msgstr ""
 msgid "Show Date Badge"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:594
+#: admin/assets/js/block-editor.js:582
 msgid "Show Dates"
 msgstr ""
 
@@ -6779,7 +6896,7 @@ msgstr ""
 msgid "Show excerpt"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:1243
+#: admin/assets/js/block-editor.js:1238
 msgid "Show Excerpt"
 msgstr ""
 
@@ -6787,19 +6904,19 @@ msgstr ""
 msgid "Show Friday khutbah and jamaat time on any public page."
 msgstr ""
 
-#: admin/assets/js/block-data.js:519
+#: admin/assets/js/block-data.js:571
 msgid "Show from"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:328 admin/assets/js/modules/docs.js:711 includes/elementor/widgets/class-itmms-elementor-prayer-times.php:135
+#: admin/assets/js/block-editor.js:316 admin/assets/js/modules/docs.js:711 includes/elementor/widgets/class-itmms-elementor-prayer-times.php:135
 msgid "Show Hijri Date"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:458 admin/assets/js/modules/docs.js:710 admin/assets/js/modules/docs.js:733 admin/assets/js/modules/features.js:43 admin/assets/js/modules/features.js:60
+#: admin/assets/js/block-editor.js:446 admin/assets/js/modules/docs.js:710 admin/assets/js/modules/docs.js:733 admin/assets/js/modules/features.js:43 admin/assets/js/modules/features.js:60
 msgid "Show Iqamah"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:327 includes/elementor/widgets/class-itmms-elementor-monthly-timetable.php:140 includes/elementor/widgets/class-itmms-elementor-prayer-times.php:111
+#: admin/assets/js/block-editor.js:315 includes/elementor/widgets/class-itmms-elementor-monthly-timetable.php:140 includes/elementor/widgets/class-itmms-elementor-prayer-times.php:111
 msgid "Show Iqamah Times"
 msgstr ""
 
@@ -6807,7 +6924,7 @@ msgstr ""
 msgid "Show Ishraq (sunrise + minutes)"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:460
+#: admin/assets/js/block-editor.js:448
 msgid "Show Ishraq / Zawal"
 msgstr ""
 
@@ -6827,11 +6944,11 @@ msgstr ""
 msgid "Show Less"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:515 admin/assets/js/modules/docs.js:709
+#: admin/assets/js/block-editor.js:503 admin/assets/js/modules/docs.js:709
 msgid "Show Meta"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:371 includes/elementor/widgets/class-itmms-elementor-islamic-calendar.php:85
+#: admin/assets/js/block-editor.js:359 includes/elementor/widgets/class-itmms-elementor-islamic-calendar.php:85
 msgid "Show Month/Year Navigation"
 msgstr ""
 
@@ -6839,7 +6956,7 @@ msgstr ""
 msgid "Show notices side by side as cards, coloured by type."
 msgstr ""
 
-#: admin/assets/js/block-data.js:522
+#: admin/assets/js/block-data.js:574 admin/assets/js/block-data.js:621 admin/assets/js/block-data.js:733
 msgid "Show on the website"
 msgstr ""
 
@@ -6851,7 +6968,7 @@ msgstr ""
 msgid "Show only one article category by slug."
 msgstr ""
 
-#: admin/assets/js/block-editor.js:743 admin/assets/js/modules/docs.js:275
+#: admin/assets/js/block-editor.js:733 admin/assets/js/modules/docs.js:275
 msgid "Show only the duas you added in MasjidOS > Duas Library."
 msgstr ""
 
@@ -6867,7 +6984,7 @@ msgstr ""
 msgid "Show prayer names and widget labels in Bangla."
 msgstr ""
 
-#: admin/assets/js/block-editor.js:239
+#: admin/assets/js/block-data.js:937
 msgid "Show preview"
 msgstr ""
 
@@ -6875,7 +6992,7 @@ msgstr ""
 msgid "Show published Islamic articles on a public page."
 msgstr ""
 
-#: admin/assets/js/block-editor.js:325 admin/assets/js/modules/docs.js:708 admin/assets/js/modules/features.js:44
+#: admin/assets/js/block-editor.js:313 admin/assets/js/modules/docs.js:708 admin/assets/js/modules/features.js:44
 msgid "Show Qibla"
 msgstr ""
 
@@ -6887,7 +7004,7 @@ msgstr ""
 msgid "Show Reference Source"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:1029 admin/assets/js/block-editor.js:1077 admin/assets/js/block-editor.js:727 admin/assets/js/block-editor.js:802 includes/elementor/widgets/class-itmms-elementor-custom-duas.php:128
+#: admin/assets/js/block-editor.js:1023 admin/assets/js/block-editor.js:1071 admin/assets/js/block-editor.js:716 admin/assets/js/block-editor.js:792 includes/elementor/widgets/class-itmms-elementor-custom-duas.php:128
 msgid "Show Share"
 msgstr ""
 
@@ -6895,7 +7012,7 @@ msgstr ""
 msgid "Show Share Button"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:725 admin/assets/js/block-editor.js:800 admin/assets/js/modules/docs.js:761 includes/elementor/widgets/class-itmms-elementor-custom-duas.php:126
+#: admin/assets/js/block-editor.js:714 admin/assets/js/block-editor.js:790 admin/assets/js/modules/docs.js:761 includes/elementor/widgets/class-itmms-elementor-custom-duas.php:126
 msgid "Show Source"
 msgstr ""
 
@@ -6903,7 +7020,7 @@ msgstr ""
 msgid "Show Sunrise / Next Prayer Info"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:1028 includes/elementor/widgets/class-itmms-elementor-education.php:241
+#: admin/assets/js/block-editor.js:1022 includes/elementor/widgets/class-itmms-elementor-education.php:241
 msgid "Show Tafsir Link"
 msgstr ""
 
@@ -6939,11 +7056,11 @@ msgstr ""
 msgid "Show this Friday's scheduled khatib and topic from Minbar Schedule."
 msgstr ""
 
-#: admin/assets/js/block-editor.js:871 admin/assets/js/modules/docs.js:921
+#: admin/assets/js/block-editor.js:863 admin/assets/js/modules/docs.js:921
 msgid "Show this Friday's scheduled khatib and topic."
 msgstr ""
 
-#: admin/assets/js/block-data.js:520
+#: admin/assets/js/block-data.js:572
 msgid "Show until"
 msgstr ""
 
@@ -7091,7 +7208,7 @@ msgstr ""
 msgid "Slate"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:707 admin/assets/js/modules/docs.js:758 admin/assets/js/modules/features.js:92 includes/class-itmms-duas-azkar.php:102
+#: admin/assets/js/block-editor.js:696 admin/assets/js/modules/docs.js:758 admin/assets/js/modules/features.js:92 includes/class-itmms-duas-azkar.php:102
 msgid "Sleep"
 msgstr ""
 
@@ -7127,7 +7244,7 @@ msgstr ""
 msgid "Sorted by priority and start date"
 msgstr ""
 
-#: admin/assets/js/modules/dashboard.js:513 admin/assets/js/modules/settings.js:915 includes/class-itmms-duas-azkar.php:26 includes/class-itmms-duas-library.php:260 includes/class-itmms-duas-library.php:330 includes/class-itmms-education.php:460 public/class-itmms-public.php:1094 public/trait-itmms-public-helpers.php:155 public/trait-itmms-public-helpers.php:326 public/trait-itmms-public-helpers.php:426
+#: admin/assets/js/block-data.js:684 admin/assets/js/modules/dashboard.js:513 admin/assets/js/modules/settings.js:915 includes/class-itmms-duas-azkar.php:26 includes/class-itmms-duas-library.php:260 includes/class-itmms-duas-library.php:330 includes/class-itmms-education.php:460 public/class-itmms-public.php:1094 public/trait-itmms-public-helpers.php:155 public/trait-itmms-public-helpers.php:326 public/trait-itmms-public-helpers.php:426
 msgid "Source"
 msgstr ""
 
@@ -7183,7 +7300,7 @@ msgstr ""
 msgid "Starter Page"
 msgstr ""
 
-#: admin/assets/js/block-data.js:535 admin/assets/js/modules/announcements.js:40 admin/assets/js/modules/events.js:37
+#: admin/assets/js/block-data.js:587 admin/assets/js/modules/announcements.js:40 admin/assets/js/modules/events.js:37
 msgid "Starts"
 msgstr ""
 
@@ -7191,7 +7308,7 @@ msgstr ""
 msgid "Starts %s"
 msgstr ""
 
-#: admin/assets/js/modules/minbar.js:498 includes/class-itmms-ask-imam.php:185 includes/class-itmms-ask-imam.php:257
+#: admin/assets/js/block-data.js:652 admin/assets/js/modules/minbar.js:498 includes/class-itmms-ask-imam.php:185 includes/class-itmms-ask-imam.php:257
 msgid "Status"
 msgstr ""
 
@@ -7256,7 +7373,7 @@ msgstr ""
 msgid "Summarize and call to action."
 msgstr ""
 
-#: admin/assets/js/modules/minbar.js:186
+#: admin/assets/js/block-data.js:615 admin/assets/js/modules/minbar.js:186
 msgid "Summary"
 msgstr ""
 
@@ -7280,11 +7397,11 @@ msgstr ""
 msgid "Supports language=\"bn\""
 msgstr ""
 
-#: admin/assets/js/block-editor.js:249
+#: admin/assets/js/block-editor.js:239
 msgid "Switch to Compact Card View"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:249
+#: admin/assets/js/block-editor.js:239
 msgid "Switch to Live Preview"
 msgstr ""
 
@@ -7292,7 +7409,7 @@ msgstr ""
 msgid "Syncs the primary color of Prayer Times, Jumuah, Notices, Events, Calendar, and Q&A widgets with your website theme."
 msgstr ""
 
-#: admin/assets/js/block-editor.js:435 admin/assets/js/modules/docs.js:728 public/trait-itmms-public-designs.php:117
+#: admin/assets/js/block-editor.js:423 admin/assets/js/modules/docs.js:728 public/trait-itmms-public-designs.php:117
 msgid "Table"
 msgstr ""
 
@@ -7380,7 +7497,7 @@ msgstr ""
 msgid "The free plugin only shows these as available in MasjidOS Pro. The actual Pro design code ships from the Pro plugin, not from this free plugin."
 msgstr ""
 
-#: admin/assets/js/block-data.js:659
+#: admin/assets/js/block-data.js:871
 msgid "The information could not be loaded. Reload the editor and try again."
 msgstr ""
 
@@ -7424,7 +7541,7 @@ msgstr ""
 msgid "The site header and footer with the page content across the full width, without the page title."
 msgstr ""
 
-#: includes/class-itmms-editor-data.php:326
+#: includes/class-itmms-editor-data.php:372
 msgid "The submitted data is not valid."
 msgstr ""
 
@@ -7438,6 +7555,10 @@ msgstr ""
 
 #: admin/assets/js/modules/docs.js:669
 msgid "The TV Display is a URL, not a shortcode. Open it in a browser on your mosque screen."
+msgstr ""
+
+#: admin/assets/js/block-data.js:665
+msgid "These are the duas you added. The built-in duas of MasjidOS cannot be changed here."
 msgstr ""
 
 #: admin/assets/js/modules/minbar.js:391
@@ -7454,6 +7575,10 @@ msgstr ""
 
 #: includes/class-itmms-templates.php:160
 msgid "This design was not found."
+msgstr ""
+
+#: includes/class-itmms-editor-lists.php:516
+msgid "This item no longer exists. Reload the editor and try again."
 msgstr ""
 
 #: public/trait-itmms-public-designs.php:227
@@ -7484,7 +7609,7 @@ msgstr ""
 msgid "This week"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:876 admin/assets/js/modules/docs.js:342 admin/assets/js/modules/docs.js:921 admin/assets/js/modules/features.js:167 includes/class-itmms-templates.php:461 public/class-itmms-public.php:734 public/class-itmms-public.php:746 public/trait-itmms-public-blocks.php:199
+#: admin/assets/js/block-editor.js:868 admin/assets/js/modules/docs.js:342 admin/assets/js/modules/docs.js:921 admin/assets/js/modules/features.js:167 includes/class-itmms-templates.php:461 public/class-itmms-public.php:734 public/class-itmms-public.php:746 public/trait-itmms-public-blocks.php:199
 msgid "This Week's Khatib"
 msgstr ""
 
@@ -7504,7 +7629,7 @@ msgstr ""
 msgid "This Week's Minbar"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:566 admin/assets/js/modules/docs.js:772 admin/assets/js/modules/features.js:126
+#: admin/assets/js/block-editor.js:554 admin/assets/js/modules/docs.js:772 admin/assets/js/modules/features.js:126
 msgid "Ticker"
 msgstr ""
 
@@ -7560,7 +7685,7 @@ msgstr ""
 msgid "Tirmidhi"
 msgstr ""
 
-#: admin/assets/js/block-data.js:506 admin/assets/js/block-data.js:534 admin/assets/js/block-editor.js:1007 admin/assets/js/block-editor.js:1056 admin/assets/js/block-editor.js:1104 admin/assets/js/block-editor.js:1157 admin/assets/js/block-editor.js:1208 admin/assets/js/block-editor.js:1272 admin/assets/js/block-editor.js:1311 admin/assets/js/block-editor.js:298 admin/assets/js/block-editor.js:360 admin/assets/js/block-editor.js:419 admin/assets/js/block-editor.js:491 admin/assets/js/block-editor.js:548 admin/assets/js/block-editor.js:625 admin/assets/js/block-editor.js:676 admin/assets/js/block-editor.js:764 admin/assets/js/block-editor.js:832 admin/assets/js/block-editor.js:883 admin/assets/js/block-editor.js:919 admin/assets/js/block-editor.js:963 admin/assets/js/block-look.js:239 admin/assets/js/modules/announcements.js:35 admin/assets/js/modules/docs.js:707 admin/assets/js/modules/docs.js:720 admin/assets/js/modules/docs.js:732 admin/assets/js/modules/docs.js:744 admin/assets/js/modules/docs.js:760 admin/assets/js/modules/docs.js:776 admin/assets/js/modules/docs.js:787 admin/assets/js/modules/features.js:213 admin/assets/js/modules/features.js:392
+#: admin/assets/js/block-data.js:558 admin/assets/js/block-data.js:586 admin/assets/js/block-data.js:674 admin/assets/js/block-data.js:701 admin/assets/js/block-editor.js:1001 admin/assets/js/block-editor.js:1050 admin/assets/js/block-editor.js:1098 admin/assets/js/block-editor.js:1151 admin/assets/js/block-editor.js:1203 admin/assets/js/block-editor.js:1267 admin/assets/js/block-editor.js:1306 admin/assets/js/block-editor.js:286 admin/assets/js/block-editor.js:348 admin/assets/js/block-editor.js:407 admin/assets/js/block-editor.js:479 admin/assets/js/block-editor.js:536 admin/assets/js/block-editor.js:613 admin/assets/js/block-editor.js:665 admin/assets/js/block-editor.js:754 admin/assets/js/block-editor.js:823 admin/assets/js/block-editor.js:875 admin/assets/js/block-editor.js:912 admin/assets/js/block-editor.js:957 admin/assets/js/block-look.js:239 admin/assets/js/modules/announcements.js:35 admin/assets/js/modules/docs.js:707 admin/assets/js/modules/docs.js:720 admin/assets/js/modules/docs.js:732 admin/assets/js/modules/docs.js:744 admin/assets/js/modules/docs.js:760 admin/assets/js/modules/docs.js:776 admin/assets/js/modules/docs.js:787 admin/assets/js/modules/features.js:213 admin/assets/js/modules/features.js:392
 msgid "Title"
 msgstr ""
 
@@ -7568,7 +7693,15 @@ msgstr ""
 msgid "Title / role"
 msgstr ""
 
-#: admin/assets/js/block-data.js:225
+#: admin/assets/js/block-data.js:682
+msgid "Title in Arabic"
+msgstr ""
+
+#: admin/assets/js/block-data.js:681
+msgid "Title in Bangla"
+msgstr ""
+
+#: admin/assets/js/block-data.js:229 includes/class-itmms-editor-lists.php:468
 msgid "Title is required."
 msgstr ""
 
@@ -7576,7 +7709,7 @@ msgstr ""
 msgid "Title size (px)"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:1034 admin/assets/js/block-editor.js:1082 admin/assets/js/block-editor.js:1136 admin/assets/js/block-editor.js:1182 admin/assets/js/block-editor.js:1248 admin/assets/js/block-editor.js:1287 admin/assets/js/block-editor.js:1340 admin/assets/js/block-editor.js:333 admin/assets/js/block-editor.js:390 admin/assets/js/block-editor.js:465 admin/assets/js/block-editor.js:520 admin/assets/js/block-editor.js:599 admin/assets/js/block-editor.js:647 admin/assets/js/block-editor.js:733 admin/assets/js/block-editor.js:808 admin/assets/js/block-editor.js:861 admin/assets/js/block-editor.js:898 admin/assets/js/block-editor.js:941 admin/assets/js/block-editor.js:985
+#: admin/assets/js/block-editor.js:1028 admin/assets/js/block-editor.js:1076 admin/assets/js/block-editor.js:1130 admin/assets/js/block-editor.js:1176 admin/assets/js/block-editor.js:1243 admin/assets/js/block-editor.js:1282 admin/assets/js/block-editor.js:1335 admin/assets/js/block-editor.js:321 admin/assets/js/block-editor.js:378 admin/assets/js/block-editor.js:453 admin/assets/js/block-editor.js:508 admin/assets/js/block-editor.js:587 admin/assets/js/block-editor.js:635 admin/assets/js/block-editor.js:722 admin/assets/js/block-editor.js:798 admin/assets/js/block-editor.js:852 admin/assets/js/block-editor.js:890 admin/assets/js/block-editor.js:934 admin/assets/js/block-editor.js:979
 msgid "Title: "
 msgstr ""
 
@@ -7593,7 +7726,7 @@ msgid "Today at these coordinates:"
 msgstr ""
 
 #. translators: %s: comma-separated prayer names.
-#: admin/assets/js/block-data.js:408
+#: admin/assets/js/block-data.js:437
 msgid "Today these prayers use the imported timetable, not the times below: %s. Change them in the MasjidOS timetable."
 msgstr ""
 
@@ -7677,7 +7810,7 @@ msgstr ""
 msgid "Transliteration"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:710 admin/assets/js/modules/docs.js:758 admin/assets/js/modules/features.js:92 includes/class-itmms-duas-azkar.php:105 includes/elementor/widgets/class-itmms-elementor-education.php:211
+#: admin/assets/js/block-editor.js:699 admin/assets/js/modules/docs.js:758 admin/assets/js/modules/features.js:92 includes/class-itmms-duas-azkar.php:105 includes/elementor/widgets/class-itmms-elementor-education.php:211
 msgid "Travel"
 msgstr ""
 
@@ -7761,15 +7894,15 @@ msgstr ""
 msgid "Two kinds of language (important)"
 msgstr ""
 
-#: admin/assets/js/block-data.js:509 admin/assets/js/modules/announcements.js:38 admin/assets/js/modules/docs.js:774 admin/assets/js/modules/minbar.js:503
+#: admin/assets/js/block-data.js:561 admin/assets/js/modules/announcements.js:38 admin/assets/js/modules/docs.js:774 admin/assets/js/modules/minbar.js:503
 msgid "Type"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:577
+#: admin/assets/js/block-editor.js:565
 msgid "Type filter"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:601
+#: admin/assets/js/block-editor.js:589
 msgid "Type: "
 msgstr ""
 
@@ -7801,7 +7934,7 @@ msgstr ""
 msgid "Undo"
 msgstr ""
 
-#: admin/assets/js/block-data.js:613
+#: admin/assets/js/block-data.js:821
 msgid "Undo delete"
 msgstr ""
 
@@ -7813,7 +7946,7 @@ msgstr ""
 msgid "Unsaved changes"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:264
+#: admin/assets/js/block-data.js:948
 msgid "Unsaved information is not in this preview yet. It appears after you save."
 msgstr ""
 
@@ -7825,11 +7958,11 @@ msgstr ""
 msgid "Untitled khatib"
 msgstr ""
 
-#: admin/assets/js/block-data.js:550 admin/assets/js/modules/events.js:30 admin/assets/js/modules/events.js:54 admin/assets/js/modules/events.js:87
+#: admin/assets/js/block-data.js:751 admin/assets/js/modules/events.js:30 admin/assets/js/modules/events.js:54 admin/assets/js/modules/events.js:87
 msgid "Upcoming"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:617 admin/assets/js/modules/docs.js:872 includes/class-itmms-templates.php:460 includes/elementor/widgets/class-itmms-elementor-events.php:28 includes/elementor/widgets/class-itmms-elementor-events.php:68 includes/elementor/widgets/class-itmms-elementor-events.php:69 public/class-itmms-public.php:539 public/class-itmms-public.php:565 public/trait-itmms-public-blocks.php:138
+#: admin/assets/js/block-editor.js:605 admin/assets/js/modules/docs.js:872 includes/class-itmms-templates.php:460 includes/elementor/widgets/class-itmms-elementor-events.php:28 includes/elementor/widgets/class-itmms-elementor-events.php:68 includes/elementor/widgets/class-itmms-elementor-events.php:69 public/class-itmms-public.php:539 public/class-itmms-public.php:565 public/trait-itmms-public-blocks.php:138
 msgid "Upcoming Events"
 msgstr ""
 
@@ -7837,7 +7970,7 @@ msgstr ""
 msgid "Upcoming Islamic days"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:911 admin/assets/js/modules/docs.js:346 admin/assets/js/modules/docs.js:925 admin/assets/js/modules/features.js:180 includes/elementor/widgets/class-itmms-elementor-minbar.php:74 public/class-itmms-public.php:768 public/class-itmms-public.php:781 public/trait-itmms-public-blocks.php:210
+#: admin/assets/js/block-editor.js:904 admin/assets/js/modules/docs.js:346 admin/assets/js/modules/docs.js:925 admin/assets/js/modules/features.js:180 includes/elementor/widgets/class-itmms-elementor-minbar.php:74 public/class-itmms-public.php:768 public/class-itmms-public.php:781 public/trait-itmms-public-blocks.php:210
 msgid "Upcoming Khutbahs"
 msgstr ""
 
@@ -7897,7 +8030,7 @@ msgstr ""
 msgid "Upload your official masjid year timetable with Azan and Iqamah columns. Imported dates override calculated times."
 msgstr ""
 
-#: admin/assets/js/block-data.js:513 admin/assets/js/block-editor.js:582 admin/assets/js/modules/announcements.js:90 admin/assets/js/modules/announcements.js:96 admin/assets/js/modules/docs.js:774 public/trait-itmms-public-helpers.php:486
+#: admin/assets/js/block-data.js:565 admin/assets/js/block-editor.js:570 admin/assets/js/modules/announcements.js:90 admin/assets/js/modules/announcements.js:96 admin/assets/js/modules/docs.js:774 public/trait-itmms-public-helpers.php:486
 msgid "Urgent"
 msgstr ""
 
@@ -8077,11 +8210,11 @@ msgstr ""
 msgid "Uses your saved location, method, offsets, and timezone"
 msgstr ""
 
-#: includes/class-itmms-minbar.php:473
+#: includes/class-itmms-editor-lists.php:201 includes/class-itmms-minbar.php:473
 msgid "Valid khatib is required."
 msgstr ""
 
-#: includes/class-itmms-minbar.php:476
+#: admin/assets/js/block-data.js:643 includes/class-itmms-editor-lists.php:207 includes/class-itmms-minbar.php:476
 msgid "Valid schedule date is required."
 msgstr ""
 
@@ -8229,7 +8362,7 @@ msgstr ""
 msgid "Widget Mode"
 msgstr ""
 
-#: admin/assets/js/block-editor.js:259
+#: admin/assets/js/block-editor.js:249
 msgid "Widget Settings"
 msgstr ""
 
@@ -8301,12 +8434,20 @@ msgstr ""
 msgid "Yes"
 msgstr ""
 
+#: includes/class-itmms-editor-lists.php:520
+msgid "You are not allowed to change this item."
+msgstr ""
+
 #: admin/assets/js/template-library.js:306
 msgid "You can change every text, picture and color later."
 msgstr ""
 
 #: admin/assets/js/modules/docs.js:89
 msgid "You do not need to read every tab. Follow these steps once, then open Features to preview widgets."
+msgstr ""
+
+#: admin/assets/js/block-data.js:664
+msgid "You have not added a dua yet."
 msgstr ""
 
 #: admin/assets/js/app.js:491
@@ -8319,6 +8460,10 @@ msgstr ""
 
 #: admin/assets/js/modules/docs.js:119
 msgid "Your own content"
+msgstr ""
+
+#: admin/assets/js/block-data.js:33
+msgid "Your own duas"
 msgstr ""
 
 #: admin/assets/js/modules/welcome.js:255

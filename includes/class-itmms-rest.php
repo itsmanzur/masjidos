@@ -113,7 +113,7 @@ final class ITMMS_REST {
 
 		register_rest_route(
 			self::NAMESPACE,
-			'/editor-data/(?P<id>iqamah|jumuah|announcements|events)',
+			'/editor-data/(?P<id>[a-z_]+)',
 			[
 				[
 					'methods'             => WP_REST_Server::READABLE,

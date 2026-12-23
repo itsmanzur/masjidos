@@ -292,6 +292,17 @@ final class ITMMS_Khutbah {
 		return self::find( $id );
 	}
 
+	/**
+	 * Check values without saving them.
+	 *
+	 * @param array<string,mixed> $input Raw values.
+	 * @return true|WP_Error
+	 */
+	public static function validate( array $input ) {
+		$data = self::sanitize( $input );
+		return is_wp_error( $data ) ? $data : true;
+	}
+
 	public static function delete( int $id ): bool {
 		global $wpdb;
 

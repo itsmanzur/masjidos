@@ -45,6 +45,7 @@ require_once ITMMS_PLUGIN_DIR . 'includes/class-itmms-khutbah.php';
 require_once ITMMS_PLUGIN_DIR . 'includes/class-itmms-minbar.php';
 require_once ITMMS_PLUGIN_DIR . 'includes/class-itmms-ask-imam.php';
 require_once ITMMS_PLUGIN_DIR . 'includes/class-itmms-education.php';
+require_once ITMMS_PLUGIN_DIR . 'includes/class-itmms-editor-lists.php';
 require_once ITMMS_PLUGIN_DIR . 'includes/rest/trait-itmms-rest-permissions.php';
 require_once ITMMS_PLUGIN_DIR . 'includes/rest/trait-itmms-rest-response.php';
 require_once ITMMS_PLUGIN_DIR . 'includes/rest/trait-itmms-rest-dashboard.php';
