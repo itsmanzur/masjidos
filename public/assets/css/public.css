@@ -6077,3 +6077,138 @@
 	margin: 0 auto !important;
 	max-width: 560px !important;
 }
+
+/* --- Prayer Tiles design --- */
+.itmms-public-prayer--tiles {
+	container-type: inline-size;
+	box-sizing: border-box;
+	max-width: 1160px;
+	overflow: visible;
+	padding: clamp(16px, 3vw, 28px);
+	border: 1px solid var(--itmms-look-line, #e2e9e6);
+	border-radius: 14px;
+	background: var(--itmms-look-bg, #ffffff);
+	box-shadow: 0 10px 36px rgba(16, 40, 32, 0.12);
+}
+
+.itmms-public-prayer__head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-end;
+	justify-content: space-between;
+	gap: 6px 24px;
+	margin-bottom: 18px;
+}
+
+.itmms-public-prayer--tiles .itmms-public-prayer__head h2 {
+	margin: 0 0 2px;
+	color: var(--itmms-look-muted, #55675f);
+	font-size: var(--itmms-look-title, 16px);
+	font-weight: 600;
+	line-height: 1.4;
+}
+
+.itmms-public-prayer--tiles.itmms-public-prayer--lang-ar {
+	direction: rtl;
+}
+
+.itmms-public-prayer--tiles p {
+	margin: 0;
+}
+
+.itmms-public-prayer__pick {
+	color: var(--itmms-look-heading, var(--itmms-look-text, #14251f));
+	font-size: clamp(22px, 3.4vw, 30px);
+	font-weight: 700;
+	line-height: 1.3;
+}
+
+.itmms-public-prayer__pick b {
+	color: var(--itmms-look-ink, var(--itmms-public-primary));
+	font-weight: 800;
+	white-space: nowrap;
+}
+
+.itmms-public-prayer__left {
+	color: var(--itmms-look-muted, #55675f);
+	font-size: 17px;
+	font-weight: 600;
+	line-height: 1.5;
+}
+
+.itmms-public-prayer__tiles {
+	display: grid;
+	grid-template-columns: repeat(5, minmax(0, 1fr));
+	gap: 12px;
+}
+
+.itmms-public-prayer__tile {
+	display: grid;
+	gap: 2px;
+	align-content: start;
+	min-width: 0;
+	margin: 0;
+	padding: 16px;
+	border: 1px solid transparent;
+	border-radius: 10px;
+	background: var(--itmms-look-line, rgba(var(--itmms-look-primary-rgb, 23, 102, 84), 0.07));
+	color: var(--itmms-look-text, #14251f);
+	font: inherit;
+	line-height: 1.4;
+	text-align: start;
+	cursor: pointer;
+	transition: background-color 0.18s ease, border-color 0.18s ease;
+}
+
+.itmms-public-prayer__tile:hover {
+	border-color: rgba(var(--itmms-look-primary-rgb, 23, 102, 84), 0.4);
+}
+
+.itmms-public-prayer__tile:focus-visible {
+	outline: 3px solid var(--itmms-public-accent);
+	outline-offset: 2px;
+}
+
+.itmms-public-prayer__tile span {
+	font-size: 17px;
+	font-weight: 600;
+}
+
+.itmms-public-prayer__tile strong {
+	font-size: 21px;
+	font-weight: 800;
+	line-height: 1.3;
+}
+
+.itmms-public-prayer__tile small {
+	color: var(--itmms-look-muted, #55675f);
+	font-size: 14px;
+	font-weight: 500;
+}
+
+.itmms-public-prayer__tile[aria-pressed="true"] {
+	background: var(--itmms-public-primary);
+	color: #ffffff;
+}
+
+.itmms-public-prayer__tile[aria-pressed="true"] small {
+	color: rgba(255, 255, 255, 0.86);
+}
+
+.itmms-public-prayer--tiles .itmms-public-prayer__foot {
+	margin-top: 16px;
+	color: var(--itmms-look-muted, #55675f);
+	font-size: 15px;
+	line-height: 1.5;
+}
+
+@container (max-width: 760px) {
+	.itmms-public-prayer__tiles {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 10px;
+	}
+
+	.itmms-public-prayer__tile:first-child {
+		grid-column: 1 / -1;
+	}
+}

@@ -39,7 +39,7 @@
 				shortcode: '[masjidos_prayer_times]',
 				params: [
 					{ key: 'language', label: __( 'Language', 'masjidos' ), type: 'select', options: langs },
-					{ key: 'design', label: __( 'Design', 'masjidos' ), type: 'select', options: [ { v: 'classic', l: __( 'Classic', 'masjidos' ) }, { v: 'compact', l: __( 'Compact', 'masjidos' ) } ] },
+					{ key: 'design', label: __( 'Design', 'masjidos' ), type: 'select', options: [ { v: 'classic', l: __( 'Classic', 'masjidos' ) }, { v: 'compact', l: __( 'Compact', 'masjidos' ) }, { v: 'tiles', l: __( 'Prayer Tiles', 'masjidos' ) } ] },
 					{ key: 'iqamah', label: __( 'Show Iqamah', 'masjidos' ), type: 'toggle', default: 'yes' },
 					{ key: 'qibla', label: __( 'Show Qibla', 'masjidos' ), type: 'toggle', default: 'yes' }
 				],

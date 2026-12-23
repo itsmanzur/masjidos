@@ -162,7 +162,7 @@ final class ITMMS_Block_Look {
 		}
 		// Coloured text on the surface has to stay readable whatever is picked.
 		if ( $color['primary'] || $color['bg'] ) {
-			$vars['ink'] = self::readable( self::mix( $color['primary'] ?: ( self::brand_color() ?: self::PRIMARY ), '#000000', 0.78 ), $surface );
+			$vars['ink'] = self::readable( self::mix( $color['primary'] ?: self::site_primary(), '#000000', 0.78 ), $surface );
 		}
 		if ( $color['accent'] || $color['bg'] ) {
 			$vars['accent-ink'] = self::readable( $color['accent'] ?: '#806318', $surface );
@@ -241,6 +241,13 @@ final class ITMMS_Block_Look {
 	}
 
 	/**
+	 * The colour widgets have when none is picked for the block.
+	 */
+	public static function site_primary(): string {
+		return self::brand_color() ?: self::PRIMARY;
+	}
+
+	/**
 	 * Colour every MasjidOS and MasjidOS Pro widget with the brand colour.
 	 *
 	 * `html` in the selectors wins over the widgets' own defaults whatever the
@@ -302,7 +309,7 @@ final class ITMMS_Block_Look {
 	 *
 	 * @param mixed $value Raw colour.
 	 */
-	private static function hex( $value ): string {
+	public static function hex( $value ): string {
 		$hex = is_string( $value ) ? strtolower( trim( $value ) ) : '';
 		if ( preg_match( '/^#([0-9a-f])([0-9a-f])([0-9a-f])$/', $hex, $m ) ) {
 			return '#' . $m[1] . $m[1] . $m[2] . $m[2] . $m[3] . $m[3];
@@ -320,7 +327,7 @@ final class ITMMS_Block_Look {
 	/**
 	 * Mix two colours; `$share` is how much of the first one stays.
 	 */
-	private static function mix( string $first, string $second, float $share ): string {
+	public static function mix( string $first, string $second, float $share ): string {
 		$a   = self::rgb( $first );
 		$b   = self::rgb( $second );
 		$out = '#';
@@ -350,7 +357,7 @@ final class ITMMS_Block_Look {
 	/**
 	 * Move a colour towards black or white until it reads on the surface.
 	 */
-	private static function readable( string $color, string $surface ): string {
+	public static function readable( string $color, string $surface ): string {
 		$target = self::contrast( '#000000', $surface ) >= self::contrast( '#ffffff', $surface ) ? '#000000' : '#ffffff';
 		$result = $color;
 		for ( $share = 0.9; $share > 0 && self::contrast( $result, $surface ) < 4.5; $share -= 0.1 ) {

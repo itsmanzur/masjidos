@@ -1,0 +1,315 @@
+/*
+ * MasjidOS ready-made designs. Colours, sizes and spacing live in the blocks;
+ * this file only holds what the editor has no setting for.
+ */
+.itmms-tpl {
+	--itmms-tpl-accent: #e3b23c;
+	position: relative;
+	box-sizing: border-box;
+	font-size: 18px;
+	line-height: 1.6;
+	scroll-margin-top: 90px;
+}
+
+.itmms-tpl--rtl {
+	direction: rtl;
+}
+
+.itmms-tpl--ltr {
+	direction: ltr;
+}
+
+.itmms-tpl :where(h1, h2, h3, p, li, summary, .wp-block-button__link) {
+	font-family: "Outfit", "Hind Siliguri", "Noto Sans Bengali", "Readex Pro", system-ui, sans-serif;
+	letter-spacing: 0;
+}
+
+.itmms-tpl :where(h1, h2, h3) {
+	text-wrap: balance;
+}
+
+.itmms-tpl a:focus-visible,
+.itmms-tpl summary:focus-visible,
+.itmms-tpl [role="checkbox"]:focus-visible {
+	outline: 3px solid var(--itmms-tpl-accent);
+	outline-offset: 2px;
+}
+
+/* Hero with a drawing behind the text */
+.itmms-tpl-hero,
+.itmms-tpl-arch,
+.itmms-tpl-street {
+	overflow: hidden;
+}
+
+.itmms-tpl-hero > :not(.itmms-tpl-hero__art),
+.itmms-tpl-arch > :not(.itmms-tpl-arch__art) {
+	position: relative;
+	z-index: 1;
+}
+
+.itmms-tpl-hero > :is(h1, p) {
+	box-sizing: border-box;
+	padding-inline-end: min(40%, 460px);
+}
+
+.itmms-tpl-hero > .itmms-tpl-hero__art {
+	position: absolute;
+	inset-block-end: 0;
+	inset-inline-end: 0;
+	width: 62%;
+	max-width: 760px !important;
+	margin: 0 !important;
+}
+
+.itmms-tpl-hero__art img,
+.itmms-tpl-arch__art img,
+.itmms-tpl-street__art img {
+	display: block;
+	width: 100%;
+	height: auto;
+}
+
+.itmms-tpl-arch {
+	text-align: center;
+}
+
+.itmms-tpl-arch > .itmms-tpl-arch__art {
+	position: absolute;
+	inset-block-end: 0;
+	left: 50%;
+	width: min(620px, 92%);
+	margin: 0 !important;
+	opacity: 0.22;
+	transform: translateX(-50%);
+}
+
+.itmms-tpl-street > .itmms-tpl-street__art {
+	margin-block: clamp(20px, 4vw, 40px) 0;
+}
+
+/* A band pulled up over the hero */
+.itmms-tpl.itmms-tpl-lift {
+	z-index: 2;
+	margin-top: clamp(-104px, -8vw, -84px) !important;
+}
+
+.itmms-tpl-frame img {
+	display: block;
+	width: 100%;
+	height: auto;
+}
+
+.itmms-tpl-frame figure {
+	margin: 0;
+}
+
+.itmms-tpl-frame {
+	overflow: hidden;
+}
+
+.itmms-tpl-row {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 14px 24px;
+}
+
+.itmms-tpl-row > * {
+	margin-block: 0 !important;
+}
+
+/* Page menu and filter buttons */
+.itmms-tpl-chips.wp-block-buttons {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.itmms-tpl-chips .wp-block-button__link {
+	display: inline-flex;
+	align-items: center;
+	min-height: 44px;
+	box-sizing: border-box;
+	padding: 6px 18px;
+	border: 1px solid rgba(20, 37, 31, 0.22);
+	border-radius: 8px;
+	background: #ffffff;
+	color: #14251f;
+	font-size: 16px;
+	font-weight: 600;
+	line-height: 1.3;
+	transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+}
+
+.itmms-tpl-chips .wp-block-button__link:hover {
+	border-color: #14251f;
+}
+
+.itmms-tpl-chips .wp-block-button__link.is-on {
+	border-color: #14251f;
+	background: #14251f;
+	color: #ffffff;
+}
+
+.itmms-tpl.itmms-tpl-menu {
+	position: sticky;
+	top: var(--wp-admin--admin-bar--position-offset, 0px);
+	z-index: 20;
+	border-bottom: 1px solid rgba(20, 37, 31, 0.14);
+}
+
+.itmms-tpl-panel[hidden],
+.itmms-tpl-chips[hidden],
+.itmms-tpl-chips [hidden] {
+	display: none !important;
+}
+
+.itmms-tpl-end.wp-block-buttons {
+	display: flex;
+	justify-content: flex-end;
+}
+
+/* Questions */
+.itmms-tpl-question {
+	margin-block: 0 !important;
+	padding: 14px 0;
+	border-top: 1px solid rgba(20, 37, 31, 0.18);
+}
+
+.itmms-tpl-question:last-child {
+	border-bottom: 1px solid rgba(20, 37, 31, 0.18);
+}
+
+.itmms-tpl-question summary {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	min-height: 32px;
+	font-size: 20px;
+	font-weight: 600;
+	line-height: 1.4;
+	cursor: pointer;
+	list-style: none;
+}
+
+.itmms-tpl-question summary::-webkit-details-marker {
+	display: none;
+}
+
+.itmms-tpl-question summary::after {
+	flex: none;
+	width: 10px;
+	height: 10px;
+	margin: 0 4px 6px;
+	border: solid currentcolor;
+	border-width: 0 2px 2px 0;
+	content: "";
+	transform: rotate(45deg);
+	transition: transform 0.18s ease;
+}
+
+.itmms-tpl-question[open] summary::after {
+	margin-bottom: -4px;
+	transform: rotate(225deg);
+}
+
+.itmms-tpl-question p {
+	margin: 8px 0 0;
+	color: #46584f;
+}
+
+.itmms-tpl-cards > .wp-block-column {
+	display: grid;
+}
+
+.itmms-tpl-card h3,
+.itmms-tpl-card p {
+	margin-block: 0;
+}
+
+.itmms-tpl-card h3 + p {
+	margin-top: 8px;
+}
+
+/* Friday checklist */
+.itmms-tpl-check.wp-block-list,
+ul.itmms-tpl-check {
+	display: grid;
+	gap: 10px;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.itmms-tpl-check li {
+	display: flex;
+	align-items: center;
+	gap: 14px;
+	min-height: 32px;
+	padding: 12px 16px;
+	border: 1px solid rgba(20, 37, 31, 0.18);
+	border-radius: 10px;
+	background: #ffffff;
+	color: #14251f;
+	font-weight: 600;
+	transition: background-color 0.18s ease, border-color 0.18s ease;
+}
+
+.itmms-tpl-check li[role="checkbox"] {
+	cursor: pointer;
+}
+
+.itmms-tpl-check li::before {
+	flex: none;
+	box-sizing: border-box;
+	width: 24px;
+	height: 24px;
+	border: 2px solid #6b7d75;
+	border-radius: 6px;
+	content: "";
+}
+
+.itmms-tpl-check li[aria-checked="true"] {
+	border-color: transparent;
+	background: #eef5f2;
+}
+
+.itmms-tpl-check li[aria-checked="true"]::before {
+	border-color: #176654;
+	background: #176654 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='m4 10.5 4 4 8-9' fill='none' stroke='%23fff' stroke-width='2.6'/%3E%3C/svg%3E") center / 100% no-repeat;
+}
+
+@media (max-width: 781px) {
+	.itmms-tpl-hero > :is(h1, p) {
+		padding-inline-end: 0;
+	}
+
+	.itmms-tpl-hero > .itmms-tpl-hero__art {
+		width: 118%;
+		opacity: 0.5;
+		inset-inline-end: -18%;
+	}
+
+	.itmms-tpl-end.wp-block-buttons {
+		justify-content: flex-start;
+	}
+
+	.itmms-tpl-menu .itmms-tpl-chips.wp-block-buttons {
+		flex-wrap: nowrap;
+		overflow-x: auto;
+		scrollbar-width: none;
+	}
+
+	.itmms-tpl-menu .wp-block-button {
+		flex: none;
+	}
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	html:has(.itmms-tpl) {
+		scroll-behavior: smooth;
+	}
+}

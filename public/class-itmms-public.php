@@ -156,7 +156,7 @@ final class ITMMS_Public {
 		}
 
 		ob_start();
-		$template_path = $this->get_template_path( 'prayer-times.php' );
+		$template_path = $this->get_template_path( 'tiles' === $design ? 'prayer-tiles.php' : 'prayer-times.php' );
 		if ( file_exists( $template_path ) ) {
 			include $template_path;
 		}

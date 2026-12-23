@@ -76,6 +76,7 @@ class ITMMS_Elementor_Prayer_Times extends ITMMS_Elementor_Widget_Base {
 		$design_options = [
 			'classic' => __( 'Classic (Cards Grid)', 'masjidos' ),
 			'compact' => __( 'Compact (List)', 'masjidos' ),
+			'tiles'   => __( 'Prayer Tiles', 'masjidos' ),
 			'minimal' => __( 'Pro: Sakinah', 'masjidos' ),
 		];
 		if ( function_exists( 'masjidos_pro_is_active' ) && masjidos_pro_is_active() ) {

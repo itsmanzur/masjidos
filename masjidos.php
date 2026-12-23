@@ -40,6 +40,7 @@ require_once ITMMS_PLUGIN_DIR . 'includes/class-itmms-announcements.php';
 require_once ITMMS_PLUGIN_DIR . 'includes/class-itmms-events.php';
 require_once ITMMS_PLUGIN_DIR . 'includes/class-itmms-editor-data.php';
 require_once ITMMS_PLUGIN_DIR . 'includes/class-itmms-block-look.php';
+require_once ITMMS_PLUGIN_DIR . 'includes/class-itmms-templates.php';
 require_once ITMMS_PLUGIN_DIR . 'includes/class-itmms-khutbah.php';
 require_once ITMMS_PLUGIN_DIR . 'includes/class-itmms-minbar.php';
 require_once ITMMS_PLUGIN_DIR . 'includes/class-itmms-ask-imam.php';

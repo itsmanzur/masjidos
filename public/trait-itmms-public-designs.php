@@ -30,6 +30,11 @@ trait ITMMS_Public_Designs {
 				'tier'        => 'free',
 				'description' => __( 'Narrow prayer table for sidebars and smaller sections.', 'masjidos' ),
 			],
+			'tiles' => [
+				'label'       => __( 'Prayer Tiles', 'masjidos' ),
+				'tier'        => 'free',
+				'description' => __( 'Five prayer cards visitors can tap, with a countdown to the next jamaat.', 'masjidos' ),
+			],
 			'minimal' => [
 				'label'       => __( 'Sakinah', 'masjidos' ),
 				'tier'        => 'pro',

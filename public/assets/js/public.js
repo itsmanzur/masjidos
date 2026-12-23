@@ -155,6 +155,61 @@
 		} );
 	}
 
+	/**
+	 * Prayer Tiles design: show the next prayer, or the one the visitor tapped.
+	 */
+	function initPrayerTiles( root ) {
+		( root || document ).querySelectorAll( '[data-itmms-tiles]:not([data-itmms-tiles-ready])' ).forEach( function ( widget ) {
+			var data;
+			try {
+				data = JSON.parse( widget.getAttribute( 'data-itmms-tiles' ) );
+			} catch ( error ) {
+				return;
+			}
+			var tiles = widget.querySelectorAll( '.itmms-public-prayer__tile' );
+			var title = widget.querySelector( '.itmms-public-prayer__pick span' );
+			var time = widget.querySelector( '.itmms-public-prayer__pick b' );
+			var left = widget.querySelector( '.itmms-public-prayer__left' );
+			var picked = null;
+			if ( ! data || ! title || ! time || ! left ) {
+				return;
+			}
+			widget.setAttribute( 'data-itmms-tiles-ready', '1' );
+
+			// Minutes until a time of day; tomorrow's when today's has passed.
+			function minutesLeft( tile ) {
+				var seconds = tile.at - Date.now() / 1000;
+				return Math.ceil( ( ( ( seconds % 86400 ) + 86400 ) % 86400 ) / 60 );
+			}
+
+			function update() {
+				var next = data.tiles.reduce( function ( best, tile, index ) {
+					return minutesLeft( tile ) < minutesLeft( data.tiles[ best ] ) ? index : best;
+				}, 0 );
+				var current = null === picked ? next : picked;
+				var minutes = minutesLeft( data.tiles[ current ] );
+				var text = minutes >= 60 ?
+					data.hours.replace( '%1$s', Math.floor( minutes / 60 ) ).replace( '%2$s', minutes % 60 ) :
+					data.minutes.replace( '%s', minutes );
+				title.textContent = data.tiles[ current ].title;
+				time.textContent = data.tiles[ current ].time;
+				left.textContent = localizeDigits( text, data.language );
+				tiles.forEach( function ( tile, index ) {
+					tile.setAttribute( 'aria-pressed', index === current ? 'true' : 'false' );
+				} );
+			}
+
+			tiles.forEach( function ( tile, index ) {
+				tile.addEventListener( 'click', function () {
+					picked = index;
+					update();
+				} );
+			} );
+			update();
+			window.setInterval( update, 15000 );
+		} );
+	}
+
 	function loadMonthlyWidget( widget, month, year, focusSelector ) {
 		var endpoint = widget.getAttribute( 'data-endpoint' );
 		var error = widget.querySelector( '[data-itmms-monthly-error]' );
@@ -1193,6 +1248,7 @@
 	window.itmmsPublicRefresh = function ( root ) {
 		var scope = ( root && root.querySelectorAll ) ? root : document;
 		initPrayerCountdowns( scope );
+		initPrayerTiles( scope );
 		initQiblaCompass( scope );
 		initDuasAzkar( scope );
 		initAnnouncementPopups( scope );

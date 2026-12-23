@@ -306,6 +306,7 @@
 					options: [
 						{ label: __( 'Classic', 'masjidos' ), value: 'classic' },
 						{ label: __( 'Compact', 'masjidos' ), value: 'compact' },
+						{ label: __( 'Prayer Tiles', 'masjidos' ), value: 'tiles' },
 						{ label: __( 'Sakinah', 'masjidos' ), value: 'minimal', pro: true }
 					].concat( blockData.proActive ? [
 						{ label: __( 'Premium Card', 'masjidos' ), value: 'premium-card', pro: true },

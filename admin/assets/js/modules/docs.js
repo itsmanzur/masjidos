@@ -567,7 +567,7 @@
 			'<h3>' + esc( __( 'Prayer shortcode attributes', 'masjidos' ) ) + '</h3>' +
 			'<div class="itmms-docs-table">' +
 				docRow( 'title', __( 'Text', 'masjidos' ), __( 'Prayer Times', 'masjidos' ), __( 'Changes the widget heading.', 'masjidos' ) ) +
-				docRow( 'design', 'classic/compact', 'classic', __( 'Selects the free design preset. Pro adds more designs from the Pro plugin.', 'masjidos' ) ) +
+				docRow( 'design', 'classic/compact/tiles', 'classic', __( 'Selects the free design preset. Pro adds more designs from the Pro plugin.', 'masjidos' ) ) +
 				docRow( 'language', 'en/bn/ar', 'en', __( 'Changes public widget labels and prayer names.', 'masjidos' ) ) +
 				docRow( 'qibla', 'yes/no', 'yes', __( 'Shows or hides the Qibla card.', 'masjidos' ) ) +
 				docRow( 'meta', 'yes/no', 'yes', __( 'Shows or hides method, Asr, and timezone details.', 'masjidos' ) ) +
@@ -702,7 +702,7 @@
 		return '<section class="itmms-docs-section itmms-shortcode-builder">' +
 			'<div class="itmms-builder-head"><div><h3>' + esc( __( 'Prayer Times Generator', 'masjidos' ) ) + '</h3><p>' + esc( __( 'Create a copy-ready prayer widget shortcode without memorizing attributes.', 'masjidos' ) ) + '</p></div><button type="button" class="itmms-btn itmms-btn-primary" data-copy-generated-shortcode>' + esc( __( 'Copy Shortcode', 'masjidos' ) ) + '</button></div>' +
 			'<div class="itmms-builder-grid">' +
-				'<label><span>' + esc( __( 'Design', 'masjidos' ) ) + '</span><select data-builder-design><option value="classic">' + esc( __( 'Classic', 'masjidos' ) ) + '</option><option value="compact">' + esc( __( 'Compact', 'masjidos' ) ) + '</option></select></label>' +
+				'<label><span>' + esc( __( 'Design', 'masjidos' ) ) + '</span><select data-builder-design><option value="classic">' + esc( __( 'Classic', 'masjidos' ) ) + '</option><option value="compact">' + esc( __( 'Compact', 'masjidos' ) ) + '</option><option value="tiles">' + esc( __( 'Prayer Tiles', 'masjidos' ) ) + '</option></select></label>' +
 				'<label><span>' + esc( __( 'Language', 'masjidos' ) ) + '</span><select data-builder-language><option value="en">' + esc( __( 'English', 'masjidos' ) ) + '</option><option value="bn">' + esc( __( 'Bangla', 'masjidos' ) ) + '</option><option value="ar">' + esc( __( 'Arabic', 'masjidos' ) ) + '</option></select></label>' +
 				'<label><span>' + esc( __( 'Title', 'masjidos' ) ) + '</span><input type="text" data-builder-title placeholder="' + esc( __( 'Optional custom title', 'masjidos' ) ) + '"></label>' +
 				'<label class="itmms-builder-check"><input type="checkbox" data-builder-qibla checked><span>' + esc( __( 'Show Qibla', 'masjidos' ) ) + '</span></label>' +
