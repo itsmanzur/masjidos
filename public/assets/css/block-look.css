@@ -1,0 +1,201 @@
+/* Per-block look chosen in the block editor. Values come from --itmms-look-* on the root element. */
+.itmms-look.itmms-look--primary {
+	--itmms-public-primary: var(--itmms-look-primary);
+	--itmms-public-primary-dark: var(--itmms-look-primary-dark);
+	--itmms-public-primary-deep: var(--itmms-look-primary-deep);
+	--itmms-qa-primary: var(--itmms-look-primary);
+	--itmms-qa-primary-dark: var(--itmms-look-primary-dark);
+	--itmms-notice-primary: var(--itmms-look-primary);
+	--itmms-events-primary: var(--itmms-look-primary);
+	--itmms-events-primary-dark: var(--itmms-look-primary-dark);
+	--itmms-events-primary-deep: var(--itmms-look-primary-deep);
+	--itmms-duas-primary: var(--itmms-look-primary);
+	--itmms-duas-primary-dark: var(--itmms-look-primary-dark);
+	--itmms-duas-primary-deep: var(--itmms-look-primary-deep);
+	--itmms-cal-primary: var(--itmms-look-primary);
+	--itmms-cal-primary-dark: var(--itmms-look-primary-dark);
+	--itmms-cal-primary-deep: var(--itmms-look-primary-deep);
+	--itmms-cal-today-bg: rgba(var(--itmms-look-primary-rgb), 0.07);
+	--itmms-cal-today-border: rgba(var(--itmms-look-primary-rgb), 0.4);
+	--itmms-cal-friday-bg: rgba(var(--itmms-look-primary-rgb), 0.035);
+	--itmms-archive-primary: var(--itmms-look-primary);
+	--itmms-archive-primary-dark: var(--itmms-look-primary-dark);
+	--itmms-archive-primary-deep: var(--itmms-look-primary-deep);
+	--itmms-edu-primary: var(--itmms-look-primary);
+	--itmms-edu-primary-dark: var(--itmms-look-primary-dark);
+	--itmms-edu-primary-deep: var(--itmms-look-primary-deep);
+	--itmms-minbar-primary: var(--itmms-look-primary);
+	--itmms-minbar-primary-dark: var(--itmms-look-primary-dark);
+	--itmms-minbar-primary-deep: var(--itmms-look-primary-deep);
+	--mpro-teal: var(--itmms-look-primary);
+	--mpro-teal-dark: var(--itmms-look-primary-dark);
+	--mos-report-accent: var(--itmms-look-primary);
+}
+
+.itmms-look.itmms-look--accent {
+	--itmms-public-accent: var(--itmms-look-accent);
+	--itmms-public-ring: rgba(var(--itmms-look-accent-rgb), 0.35);
+	--itmms-qa-accent: var(--itmms-look-accent);
+	--itmms-events-accent: var(--itmms-look-accent);
+	--itmms-duas-accent: var(--itmms-look-accent);
+	--itmms-cal-accent: var(--itmms-look-accent);
+	--itmms-cal-holiday-bg: rgba(var(--itmms-look-accent-rgb), 0.1);
+	--itmms-cal-holiday-border: rgba(var(--itmms-look-accent-rgb), 0.42);
+	--itmms-archive-accent: var(--itmms-look-accent);
+	--itmms-edu-accent: var(--itmms-look-accent);
+	--itmms-minbar-accent: var(--itmms-look-accent);
+	--mpro-gold: var(--itmms-look-accent);
+}
+
+.itmms-look.itmms-look--text {
+	--itmms-public-text: var(--itmms-look-text);
+	--itmms-public-muted: var(--itmms-look-muted);
+	--itmms-qa-text: var(--itmms-look-text);
+	--itmms-qa-muted: var(--itmms-look-muted);
+	--itmms-notice-text: var(--itmms-look-text);
+	--itmms-notice-muted: var(--itmms-look-muted);
+	--itmms-events-text: var(--itmms-look-text);
+	--itmms-events-muted: var(--itmms-look-muted);
+	--itmms-duas-text: var(--itmms-look-text);
+	--itmms-duas-muted: var(--itmms-look-muted);
+	--itmms-cal-text: var(--itmms-look-text);
+	--itmms-cal-muted: var(--itmms-look-muted);
+	--itmms-archive-text: var(--itmms-look-text);
+	--itmms-archive-muted: var(--itmms-look-muted);
+	--itmms-edu-text: var(--itmms-look-text);
+	--itmms-edu-muted: var(--itmms-look-muted);
+	--itmms-minbar-text: var(--itmms-look-text);
+	--itmms-minbar-muted: var(--itmms-look-muted);
+	--mpro-ink: var(--itmms-look-text);
+	--mpro-muted: var(--itmms-look-muted);
+	--mos-report-ink: var(--itmms-look-text);
+	--mos-report-muted: var(--itmms-look-muted);
+	color: var(--itmms-look-text);
+}
+
+.itmms-look.itmms-look--bg {
+	--itmms-public-bg: var(--itmms-look-soft);
+	--itmms-public-surface: var(--itmms-look-bg);
+	--itmms-public-border: var(--itmms-look-line);
+	--itmms-qa-bg: var(--itmms-look-soft);
+	--itmms-qa-surface: var(--itmms-look-bg);
+	--itmms-qa-border: var(--itmms-look-line);
+	--itmms-notice-border: var(--itmms-look-line);
+	--itmms-events-border: var(--itmms-look-line);
+	--itmms-duas-border: var(--itmms-look-line);
+	--itmms-cal-bg: var(--itmms-look-soft);
+	--itmms-cal-surface: var(--itmms-look-bg);
+	--itmms-cal-border: var(--itmms-look-line);
+	--itmms-archive-border: var(--itmms-look-line);
+	--itmms-edu-border: var(--itmms-look-line);
+	--itmms-minbar-border: var(--itmms-look-line);
+	--mpro-bg: var(--itmms-look-soft);
+	--mpro-line: var(--itmms-look-line);
+	--mos-report-line: var(--itmms-look-line);
+	--mos-report-soft: var(--itmms-look-soft);
+	background: var(--itmms-look-bg);
+}
+
+.itmms-look--bg .itmms-public-announcements__ticker-label,
+.itmms-look--accent .itmms-public-announcements__ticker-label,
+.itmms-look--bg .itmms-public-announcements__ticker-label button,
+.itmms-look--accent .itmms-public-announcements__ticker-label button {
+	color: var(--itmms-look-on-accent);
+}
+
+/* The ticker and banner write light text on green; on a chosen background it follows that background. */
+.itmms-look--bg .itmms-public-announcements__ticker-group > span em,
+.itmms-look--bg .itmms-public-announcements__ticker-group b,
+.itmms-look--bg .itmms-public-announcements__banner-type {
+	color: var(--itmms-look-accent-ink) !important;
+}
+
+.itmms-look--bg .itmms-public-announcements__ticker-group > span em,
+.itmms-look--bg .itmms-public-announcements__banner-type {
+	background: var(--itmms-look-soft);
+}
+
+.itmms-look--bg .itmms-public-announcements__banner-body,
+.itmms-look--bg .itmms-public-announcements__banner-item time {
+	color: var(--itmms-look-muted);
+}
+
+.itmms-look.itmms-look--heading h2 {
+	color: var(--itmms-look-heading) !important;
+}
+
+.itmms-look.itmms-look--title h2 {
+	font-size: var(--itmms-look-title) !important;
+	line-height: 1.3;
+}
+
+.itmms-look.itmms-look--site-font {
+	font-family: inherit;
+}
+
+.itmms-look.itmms-look--zoom {
+	zoom: var(--itmms-look-zoom);
+}
+
+.itmms-look.itmms-look--padding {
+	box-sizing: border-box;
+	padding: var(--itmms-look-padding);
+}
+
+.itmms-look--padding > [class*="__header"],
+.itmms-look--padding > [class*="__hero"] {
+	position: relative;
+	overflow: hidden;
+}
+
+.itmms-look.itmms-look--margin-top {
+	margin-top: var(--itmms-look-margin-top) !important;
+}
+
+.itmms-look.itmms-look--margin-bottom {
+	margin-bottom: var(--itmms-look-margin-bottom) !important;
+}
+
+.itmms-look.alignwide {
+	max-width: var(--wp--style--global--wide-size, 1200px) !important;
+}
+
+.itmms-look.alignfull {
+	max-width: none !important;
+}
+
+.itmms-look.itmms-look--width {
+	max-width: var(--itmms-look-width) !important;
+}
+
+.itmms-look.itmms-look--border-width {
+	box-sizing: border-box;
+	border: var(--itmms-look-border-width) solid var(--itmms-look-border-color);
+}
+
+.itmms-look.itmms-look--radius {
+	border-radius: var(--itmms-look-radius);
+}
+
+.itmms-look.itmms-look--shadow {
+	box-shadow: var(--itmms-look-shadow);
+}
+
+.itmms-look--no-title h2,
+.itmms-look--no-header > [class*="__header"],
+.itmms-look--no-header > [class*="__hero"],
+.itmms-look--no-header > [class*="__head"] {
+	display: none !important;
+}
+
+@media (max-width: 599px) {
+	.itmms-look--hide-phone:not(.itmms-look--preview) {
+		display: none !important;
+	}
+}
+
+@media (min-width: 600px) {
+	.itmms-look--hide-computer:not(.itmms-look--preview) {
+		display: none !important;
+	}
+}

@@ -451,16 +451,22 @@ trait ITMMS_Public_Blocks {
 	}
 
 	/**
+	 * Load the public styles inside the editor canvas, which is an iframe in current WordPress.
+	 */
+	public function enqueue_block_canvas_styles(): void {
+		if ( ! is_admin() ) {
+			return;
+		}
+		wp_enqueue_style( 'itmms-fonts', ITMMS_PLUGIN_URL . 'public/assets/css/tv-fonts.css', [], ITMMS_VERSION );
+		wp_enqueue_style( 'itmms-public', ITMMS_PLUGIN_URL . 'public/assets/css/public.css', [ 'itmms-fonts' ], ITMMS_VERSION );
+		ITMMS_Block_Look::enqueue_style();
+		ITMMS_Block_Look::enqueue_brand_color();
+	}
+
+	/**
 	 * Enqueue Gutenberg block editor assets.
 	 */
 	public function enqueue_block_editor_assets(): void {
-		wp_enqueue_style(
-			'itmms-public-styles',
-			ITMMS_PLUGIN_URL . 'public/assets/css/public.css',
-			[],
-			ITMMS_VERSION
-		);
-
 		wp_enqueue_style(
 			'itmms-block-data',
 			ITMMS_PLUGIN_URL . 'admin/assets/css/block-data.css',
@@ -497,6 +503,7 @@ trait ITMMS_Public_Blocks {
 			'itmmsBlockData',
 			[
 				'defaultLanguage'     => ITMMS_Settings::ui_language(),
+				'brandColor'          => strtolower( (string) ( $settings['brand_color'] ?? '' ) ),
 				'proActive'           => function_exists( 'masjidos_pro_is_active' ) && masjidos_pro_is_active(),
 				'customDuaCategories' => class_exists( 'ITMMS_Duas_Library' ) ? ITMMS_Duas_Library::category_options() : [],
 				'khutbahCategories'   => class_exists( 'ITMMS_Khutbah' ) ? ITMMS_Khutbah::categories() : [],

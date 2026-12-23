@@ -58,6 +58,7 @@ final class ITMMS_Public {
 		// Register Gutenberg blocks.
 		add_action( 'init', [ $this, 'register_blocks' ] );
 		add_action( 'enqueue_block_editor_assets', [ $this, 'enqueue_block_editor_assets' ] );
+		add_action( 'enqueue_block_assets', [ $this, 'enqueue_block_canvas_styles' ] );
 
 		// Register TV Display rewrites and redirects.
 		add_action( 'init', [ $this, 'register_display_rewrites' ] );
@@ -416,7 +417,7 @@ final class ITMMS_Public {
 			$design = 'cards';
 		}
 
-		$category = sanitize_key( (string) $atts['category'] ) ?: 'all';
+		$category = sanitize_key( sanitize_title( (string) $atts['category'] ) ) ?: 'all';
 		$custom_only = 'yes' === strtolower( (string) $atts['custom'] );
 		$limit = max( 1, min( $custom_only ? 50 : 12, absint( $atts['limit'] ) ?: 4 ) );
 		$show_source = 'no' !== strtolower( (string) $atts['source'] );
@@ -424,7 +425,8 @@ final class ITMMS_Public {
 		$show_share = 'no' !== strtolower( (string) $atts['share'] );
 		$show_audio = 'no' !== strtolower( (string) $atts['audio'] );
 		$items = ITMMS_Duas_Azkar::items( $language, $category, $limit, $custom_only );
-		$category_labels = ITMMS_Duas_Azkar::category_labels( $language );
+		// The names of the masjid's own categories; the built-in ones are already translated.
+		$category_labels = ITMMS_Duas_Azkar::category_labels( $language ) + ITMMS_Duas_Library::category_options();
 		$category_label = $category_labels[ $category ] ?? ucwords( str_replace( '-', ' ', $category ) );
 
 		if ( empty( $items ) ) {

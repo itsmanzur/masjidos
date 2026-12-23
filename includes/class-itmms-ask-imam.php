@@ -370,7 +370,7 @@ final class ITMMS_Ask_Imam {
 		$title    = isset( $_POST['itmms_qa_title'] ) ? sanitize_text_field( wp_unslash( $_POST['itmms_qa_title'] ) ) : '';
 		$name     = isset( $_POST['itmms_qa_name'] ) ? sanitize_text_field( wp_unslash( $_POST['itmms_qa_name'] ) ) : '';
 		$email    = isset( $_POST['itmms_qa_email'] ) ? sanitize_email( wp_unslash( $_POST['itmms_qa_email'] ) ) : '';
-		$category = isset( $_POST['itmms_qa_category'] ) ? sanitize_key( wp_unslash( $_POST['itmms_qa_category'] ) ) : '';
+		$category = isset( $_POST['itmms_qa_category'] ) ? sanitize_title( wp_unslash( $_POST['itmms_qa_category'] ) ) : '';
 		$is_public = empty( $_POST['itmms_qa_private'] );
 
 		if ( '' === $question || strlen( $question ) < 12 ) {
@@ -516,7 +516,7 @@ final class ITMMS_Ask_Imam {
 		$labels   = $this->public_labels( $language );
 		$limit    = max( 1, min( 50, absint( $atts['limit'] ) ?: 10 ) );
 		$search   = isset( $_GET['itmms_qa_search'] ) ? sanitize_text_field( wp_unslash( $_GET['itmms_qa_search'] ) ) : '';
-		$category = isset( $_GET['itmms_qa_category'] ) ? sanitize_key( wp_unslash( $_GET['itmms_qa_category'] ) ) : sanitize_key( (string) $atts['category'] );
+		$category = isset( $_GET['itmms_qa_category'] ) ? sanitize_title( wp_unslash( $_GET['itmms_qa_category'] ) ) : sanitize_title( (string) $atts['category'] );
 		$terms    = get_terms( [ 'taxonomy' => self::TAXONOMY, 'hide_empty' => false ] );
 		$query    = $this->answered_public_query( $limit, $search, $category );
 
