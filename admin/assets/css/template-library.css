@@ -40,6 +40,10 @@
 	border-inline-end: 1px solid #e4e7e6;
 }
 
+.itmms-library__body > .components-button.is-secondary {
+	justify-content: center;
+}
+
 .itmms-library__side > .components-button {
 	align-self: flex-start;
 }

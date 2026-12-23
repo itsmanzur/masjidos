@@ -33,6 +33,7 @@ final class ITMMS_Templates {
 		add_action( 'enqueue_block_assets', [ __CLASS__, 'enqueue_canvas_style' ] );
 		add_action( 'wp_enqueue_scripts', [ __CLASS__, 'enqueue_for_post' ] );
 		add_filter( 'render_block_core/group', [ __CLASS__, 'enqueue_for_block' ], 10, 2 );
+		add_filter( 'render_block_core/cover', [ __CLASS__, 'enqueue_for_block' ], 10, 2 );
 	}
 
 	/**
@@ -80,36 +81,40 @@ final class ITMMS_Templates {
 				'thumb'       => 'prayer',
 				'build'       => [ __CLASS__, 'build_prayer_section' ],
 			],
-			'pro-masjid-home'     => [
-				'title'       => __( 'Masjid Complete Homepage', 'masjidos' ),
-				'description' => $pro,
+			'pro-minar'           => [
+				'title'       => __( 'Minar', 'masjidos' ),
+				'description' => __( 'A large website for an Islamic center: hall booking, maktab, zakat and donations.', 'masjidos' ),
 				'kind'        => 'website',
 				'tier'        => 'pro',
-				'thumb'       => 'page',
+				'thumb'       => 'minar',
 			],
-			'pro-ramadan-eid-hub' => [
-				'title'       => __( 'Ramadan & Eid Hub', 'masjidos' ),
-				'description' => $pro,
+			'pro-ramadan'         => [
+				'title'       => __( 'Ramadan', 'masjidos' ),
+				'description' => __( 'Suhoor and iftar for all 30 days, iftar sponsoring and the program of the month.', 'masjidos' ),
 				'kind'        => 'page',
 				'tier'        => 'pro',
 				'thumb'       => 'ramadan',
 			],
-			'pro-donations-hub'   => [
-				'title'       => __( 'Donations Center', 'masjidos' ),
-				'description' => $pro,
+			'pro-donation-center' => [
+				'title'       => __( 'Donation Center', 'masjidos' ),
+				'description' => __( 'Causes to choose from, the donation form and an open account of the money.', 'masjidos' ),
 				'kind'        => 'page',
 				'tier'        => 'pro',
 				'thumb'       => 'donate',
 			],
+			'pro-maktab'          => [
+				'title'       => __( 'Maktab Admission', 'masjidos' ),
+				'description' => __( 'Help parents find the right class for their child and apply online.', 'masjidos' ),
+				'kind'        => 'page',
+				'tier'        => 'pro',
+				'thumb'       => 'maktab',
+			],
 		];
-
-		// Pro has its own library page until its designs move here.
-		if ( masjidos_pro_is_active() ) {
-			unset( $templates['pro-masjid-home'], $templates['pro-ramadan-eid-hub'], $templates['pro-donations-hub'] );
-		}
 
 		/**
 		 * Filter the designs in the template library.
+		 *
+		 * MasjidOS Pro replaces its locked entries and adds the rest here.
 		 *
 		 * @param array<string,array<string,mixed>> $templates Designs by id.
 		 */
@@ -170,26 +175,89 @@ final class ITMMS_Templates {
 	 * @return array<int,mixed>|string
 	 */
 	public static function build( callable $build, string $color, string $language ) {
+		return self::in_language(
+			$language,
+			static function () use ( $build, $color ) {
+				return call_user_func( $build, self::colors( $color ) );
+			}
+		);
+	}
+
+	/**
+	 * Run a callback with the plugin's texts in one language.
+	 *
+	 * @param string   $language Language code.
+	 * @param callable $callback What to run.
+	 * @return mixed What the callback returns.
+	 */
+	public static function in_language( string $language, callable $callback ) {
+		/**
+		 * Filter the language packs a design may use.
+		 *
+		 * @param array<string,string> $packs Path of the pack without locale and extension, by text domain.
+		 */
+		$packs    = (array) apply_filters( 'masjidos_template_packs', [ 'masjidos' => ITMMS_PLUGIN_DIR . 'languages/masjidos' ] );
+		$filters  = [];
+		$previous = self::$language;
+
 		self::$language = $language;
+		foreach ( $packs as $domain => $path ) {
+			$pack = self::pack( (string) $domain, (string) $path, $language );
+
+			$filters[ 'gettext_' . $domain ]              = static function ( $translation, $text ) use ( $pack ) {
+				return $pack ? $pack->translate( $text ) : $text;
+			};
+			$filters[ 'gettext_with_context_' . $domain ] = static function ( $translation, $text, $context ) use ( $pack ) {
+				return $pack ? $pack->translate( $text, $context ) : $text;
+			};
+			$filters[ 'ngettext_' . $domain ]             = static function ( $translation, $single, $plural, $number ) use ( $pack ) {
+				return $pack ? $pack->translate_plural( $single, $plural, $number ) : ( 1 === (int) $number ? $single : $plural );
+			};
+		}
+		foreach ( $filters as $hook => $filter ) {
+			add_filter( $hook, $filter, 10, 4 );
+		}
+		try {
+			return call_user_func( $callback );
+		} finally {
+			self::$language = $previous;
+			foreach ( $filters as $hook => $filter ) {
+				remove_filter( $hook, $filter, 10 );
+			}
+		}
+	}
+
+	/**
+	 * A language pack, read once per request. English has none.
+	 */
+	private static function pack( string $domain, string $path, string $language ): ?MO {
+		static $loaded = [];
 
 		$locale = ITMMS_Settings::ui_locale_map()[ $language ] ?? 'en_US';
-		$pack   = null;
-		if ( 'en_US' !== $locale ) {
-			require_once ABSPATH . WPINC . '/pomo/mo.php';
-			$file = WP_LANG_DIR . '/plugins/masjidos-' . $locale . '.mo';
-			$pack = new MO();
-			$pack->import_from_file( is_readable( $file ) ? $file : ITMMS_PLUGIN_DIR . 'languages/masjidos-' . $locale . '.mo' );
+		if ( 'en_US' === $locale ) {
+			return null;
 		}
+		require_once ABSPATH . WPINC . '/pomo/mo.php';
+		if ( ! isset( $loaded[ $domain . $locale ] ) ) {
+			$site_file = WP_LANG_DIR . '/plugins/' . $domain . '-' . $locale . '.mo';
+			$pack      = new MO();
+			$pack->import_from_file( is_readable( $site_file ) ? $site_file : $path . '-' . $locale . '.mo' );
+			$loaded[ $domain . $locale ] = $pack;
+		}
+		return $loaded[ $domain . $locale ];
+	}
 
-		$translate = static function ( $translation, $text ) use ( $pack ) {
-			return $pack ? $pack->translate( $text ) : $text;
-		};
-		add_filter( 'gettext_masjidos', $translate, 10, 2 );
-		try {
-			return call_user_func( $build, self::colors( $color ) );
-		} finally {
-			remove_filter( 'gettext_masjidos', $translate, 10 );
-		}
+	/** Language of the design being built. */
+	public static function language(): string {
+		return self::$language;
+	}
+
+	/**
+	 * Class for a band that reads the other way than the site, with a leading space.
+	 */
+	public static function direction_class(): string {
+		$is_rtl = 'ar' === self::$language;
+		return is_rtl() === $is_rtl ? '' : ( $is_rtl ? ' itmms-tpl--rtl' : ' itmms-tpl--ltr' );
 	}
 
 	/**
@@ -225,7 +293,7 @@ final class ITMMS_Templates {
 	 * @param array<int,mixed>    $inner   Inner blocks.
 	 * @return array<int,mixed>
 	 */
-	private static function band( array $options, array $inner ): array {
+	public static function band( array $options, array $inner ): array {
 		$style = [
 			'spacing' => [
 				'margin'  => [ 'top' => '0', 'bottom' => '0' ],
@@ -244,13 +312,9 @@ final class ITMMS_Templates {
 			$style['color']['text'] = $options['color'];
 		}
 
-		// Only when the design reads the other way than the site.
-		$is_rtl    = 'ar' === self::$language;
-		$direction = is_rtl() === $is_rtl ? '' : ( $is_rtl ? ' itmms-tpl--rtl' : ' itmms-tpl--ltr' );
-
 		$attributes = [
 			'align'     => 'full',
-			'className' => 'itmms-tpl' . $direction . ( isset( $options['class'] ) ? ' ' . $options['class'] : '' ),
+			'className' => 'itmms-tpl' . self::direction_class() . ( isset( $options['class'] ) ? ' ' . $options['class'] : '' ),
 			'style'     => $style,
 			'layout'    => [ 'type' => 'constrained', 'contentSize' => $options['width'] ?? '1120px' ],
 		];
@@ -264,7 +328,7 @@ final class ITMMS_Templates {
 	 * @param array<int,mixed> $inner Inner blocks.
 	 * @return array<int,mixed>
 	 */
-	private static function group( string $class, array $inner, string $anchor = '' ): array {
+	public static function group( string $class, array $inner, string $anchor = '' ): array {
 		$attributes = [ 'className' => $class, 'layout' => [ 'type' => 'default' ] ];
 		if ( '' !== $anchor ) {
 			$attributes['anchor'] = $anchor;
@@ -275,7 +339,7 @@ final class ITMMS_Templates {
 	/**
 	 * @return array<int,mixed>
 	 */
-	private static function heading( string $text, int $level, string $size, string $color = '' ): array {
+	public static function heading( string $text, int $level, string $size, string $color = '' ): array {
 		$style = [ 'typography' => [ 'fontSize' => $size, 'fontWeight' => '800', 'lineHeight' => '1.2' ] ];
 		if ( '' !== $color ) {
 			$style['color'] = [ 'text' => $color ];
@@ -286,14 +350,14 @@ final class ITMMS_Templates {
 	/**
 	 * @return array<int,mixed>
 	 */
-	private static function title( string $text ): array {
+	public static function title( string $text ): array {
 		return self::heading( $text, 2, 'clamp(28px, 4vw, 40px)' );
 	}
 
 	/**
 	 * @return array<int,mixed>
 	 */
-	private static function text( string $text, string $size = '18px', string $color = '', string $class = '' ): array {
+	public static function text( string $text, string $size = '18px', string $color = '', string $class = '' ): array {
 		$style = [ 'typography' => [ 'fontSize' => $size, 'lineHeight' => '1.6' ] ];
 		if ( '' !== $color ) {
 			$style['color'] = [ 'text' => $color ];
@@ -309,7 +373,7 @@ final class ITMMS_Templates {
 	 * @param array<int,array<int,string>> $buttons Text, link, background, text colour.
 	 * @return array<int,mixed>
 	 */
-	private static function buttons( array $buttons, string $class = '' ): array {
+	public static function buttons( array $buttons, string $class = '' ): array {
 		$inner = [];
 		foreach ( $buttons as $button ) {
 			$inner[] = [
@@ -336,7 +400,7 @@ final class ITMMS_Templates {
 	 * @param array<int,array<int,string>> $links Text and link.
 	 * @return array<int,mixed>
 	 */
-	private static function chips( string $class, array $links ): array {
+	public static function chips( string $class, array $links ): array {
 		$inner = [];
 		foreach ( $links as $link ) {
 			$inner[] = [ 'core/button', [ 'text' => $link[0], 'url' => $link[1] ], [] ];
@@ -347,11 +411,11 @@ final class ITMMS_Templates {
 	/**
 	 * @return array<int,mixed>
 	 */
-	private static function image( string $file, string $class, string $alt = '' ): array {
+	public static function image( string $file, string $class, string $alt = '' ): array {
 		return [
 			'core/image',
 			[
-				'url'       => ITMMS_PLUGIN_URL . 'public/assets/img/' . $file,
+				'url'       => false === strpos( $file, '://' ) ? ITMMS_PLUGIN_URL . 'public/assets/img/' . $file : $file,
 				'alt'       => $alt,
 				'className' => $class,
 			],
@@ -364,7 +428,7 @@ final class ITMMS_Templates {
 	 * @param array<int,string>           $widths  Column widths.
 	 * @return array<int,mixed>
 	 */
-	private static function columns( array $columns, array $widths = [], string $align = 'center', string $class = '' ): array {
+	public static function columns( array $columns, array $widths = [], string $align = 'center', string $class = '' ): array {
 		$inner = [];
 		foreach ( $columns as $index => $blocks ) {
 			$inner[] = [ 'core/column', isset( $widths[ $index ] ) ? [ 'width' => $widths[ $index ] ] : (object) [], $blocks ];
@@ -388,7 +452,7 @@ final class ITMMS_Templates {
 	 * @param array<string,mixed> $look       Extra style options.
 	 * @return array<int,mixed>
 	 */
-	private static function widget( string $name, array $c, array $attributes = [], array $look = [] ): array {
+	public static function widget( string $name, array $c, array $attributes = [], array $look = [] ): array {
 		// A block without a title falls back to one in the plugin's language, not the design's.
 		$titles = [
 			'jumuah'           => __( 'Jumuah Prayer', 'masjidos' ),
@@ -403,7 +467,7 @@ final class ITMMS_Templates {
 		}
 		$attributes['language'] = self::$language;
 		$attributes['look']     = (object) array_merge( $c['look'], [ 'marginTop' => 0, 'marginBottom' => 0, 'width' => 1120 ], $look );
-		return [ 'masjidos/' . $name, $attributes, [] ];
+		return [ false === strpos( $name, '/' ) ? 'masjidos/' . $name : $name, $attributes, [] ];
 	}
 
 	/**
@@ -411,7 +475,7 @@ final class ITMMS_Templates {
 	 *
 	 * @return array<int,mixed>
 	 */
-	private static function question( string $question, string $answer, bool $open = false ): array {
+	public static function question( string $question, string $answer, bool $open = false ): array {
 		// The Details block needs WordPress 6.3.
 		if ( ! WP_Block_Type_Registry::get_instance()->is_registered( 'core/details' ) ) {
 			return self::group( 'itmms-tpl-question', [ self::heading( $question, 3, '20px' ), self::text( $answer ) ] );
@@ -423,7 +487,7 @@ final class ITMMS_Templates {
 		];
 	}
 
-	private static function masjid_name(): string {
+	public static function masjid_name(): string {
 		return trim( (string) ( ITMMS_Settings::get_all()['masjid_name'] ?? '' ) ) ?: __( 'Your Masjid', 'masjidos' );
 	}
 
@@ -433,7 +497,7 @@ final class ITMMS_Templates {
 	 * @param array<string,mixed> $c Colours.
 	 * @return array<int,mixed>
 	 */
-	private static function contact( array $c, string $anchor ): array {
+	public static function contact( array $c, string $anchor ): array {
 		$settings = ITMMS_Settings::get_all();
 		$map      = 'https://www.google.com/maps/search/?api=1&query=' . rawurlencode( $settings['latitude'] . ',' . $settings['longitude'] );
 
@@ -534,7 +598,7 @@ final class ITMMS_Templates {
 	 * @param array<string,mixed> $c Colours.
 	 * @return array<int,mixed>
 	 */
-	private static function news( array $c ): array {
+	public static function news( array $c ): array {
 		return self::band(
 			[ 'class' => 'itmms-tpl-filter', 'bg' => $c['tint'], 'anchor' => 'news' ],
 			[
@@ -861,7 +925,12 @@ final class ITMMS_Templates {
 				'language'     => ITMMS_Settings::ui_language(),
 				'siteColor'    => ITMMS_Block_Look::site_primary(),
 				'pageTemplate' => self::has_page_template() && 'page' === $screen->post_type ? self::PAGE_TEMPLATE : '',
-				'proUrl'       => masjidos_pro_url(),
+				/**
+				 * Filter the button on a locked design.
+				 *
+				 * @param array{url:string,label:string} $unlock Link and text.
+				 */
+				'unlock'       => apply_filters( 'masjidos_templates_unlock', [ 'url' => masjidos_pro_url(), 'label' => __( 'See MasjidOS Pro', 'masjidos' ) ] ),
 			]
 		);
 	}

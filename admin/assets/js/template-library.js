@@ -60,8 +60,14 @@
 		prayer: function ( c ) {
 			return '<rect x="84" y="30" width="152" height="12" rx="2" fill="#24352f"/><rect x="18" y="60" width="284" height="96" rx="8" fill="#fff" stroke="#d6dedb"/><rect x="34" y="74" width="92" height="10" rx="2" fill="' + c + '"/><rect x="226" y="76" width="60" height="7" rx="2" fill="#c3cdc9"/>' + tiles( 102, c );
 		},
-		ramadan: function () {
-			return '<rect width="320" height="200" fill="#1a1c44"/><path d="M262 14a30 30 0 1 0 22 50 25 25 0 1 1-22-50Z" fill="#f2c66d"/><rect x="20" y="32" width="130" height="14" rx="2" fill="#f2c66d"/><rect x="20" y="56" width="96" height="7" rx="2" fill="#c9cbe8"/><g fill="#2d3068"><rect x="20" y="86" width="136" height="44" rx="4"/><rect x="164" y="86" width="136" height="44" rx="4"/><rect x="20" y="144" width="280" height="10" rx="2"/><rect x="20" y="162" width="280" height="10" rx="2"/></g>';
+		minar: function ( c ) {
+			return '<rect width="320" height="200" fill="#eef0f2"/><rect x="176" width="144" height="122" fill="' + c + '"/><path d="M188 122V84c0-20 16-28 32-40 16 12 32 20 32 40v38Z" fill="#fff" fill-opacity=".25"/><path d="M270 122V36l10-18 10 18v86Z" fill="#fff"/><path d="M266 50h28v5h-28zM266 82h28v5h-28z" fill="#17212b"/><path d="M212 122v-20c0-7 4-10 8-14 4 4 8 7 8 14v20Z" fill="#e3b23c"/><g fill="#17212b"><rect x="18" y="34" width="132" height="13" rx="1"/><rect x="18" y="54" width="96" height="13" rx="1"/></g><rect x="18" y="82" width="56" height="16" fill="' + c + '"/><rect x="80" y="82" width="56" height="16" fill="none" stroke="#17212b"/><rect y="122" width="320" height="46" fill="#17212b"/><g fill="#fff" fill-opacity=".3"><rect x="18" y="142" width="50" height="4"/><rect x="136" y="142" width="50" height="4"/><rect x="194" y="142" width="50" height="4"/><rect x="252" y="142" width="50" height="4"/></g><rect x="76" y="142" width="52" height="4" fill="#e3b23c"/><rect x="18" y="180" width="140" height="8" fill="#cfd5db"/><rect x="18" y="180" width="86" height="8" fill="' + c + '"/>';
+		},
+		maktab: function ( c ) {
+			return '<rect width="320" height="92" fill="' + c + '"/><rect x="20" y="26" width="126" height="13" rx="2" fill="#fff"/><rect x="20" y="48" width="92" height="6" rx="2" fill="#fff" fill-opacity=".7"/><path d="M190 78c22-10 40-8 56 4 16-12 34-14 56-4V34c-22-10-40-8-56 4-16-12-34-14-56-4Z" fill="#fff"/><path d="M246 38v44" stroke="' + c + '" stroke-width="2"/><path d="M200 46c14-4 26-3 36 3M200 58c14-4 26-3 36 3M292 46c-14-4-26-3-36 3M292 58c-14-4-26-3-36 3" fill="none" stroke="#e3b23c" stroke-width="3"/><g fill="#fff" stroke="#cfd6d3"><rect x="20" y="106" width="88" height="16" rx="3"/><rect x="116" y="106" width="88" height="16" rx="3"/><rect x="212" y="106" width="88" height="16" rx="3"/><rect x="20" y="132" width="280" height="54" rx="5"/></g><rect x="20" y="106" width="88" height="16" rx="3" fill="#14251f"/><rect x="36" y="146" width="110" height="9" rx="2" fill="' + c + '"/><rect x="36" y="164" width="170" height="6" rx="2" fill="#c3cdc9"/>';
+		},
+		ramadan: function ( c ) {
+			return '<rect width="320" height="200" fill="' + c + '"/><rect width="320" height="200" fill="#0b0d2a" fill-opacity=".6"/><path d="M262 14a30 30 0 1 0 22 50 25 25 0 1 1-22-50Z" fill="#f2c66d"/><rect x="20" y="32" width="130" height="14" rx="2" fill="#f2c66d"/><rect x="20" y="56" width="96" height="7" rx="2" fill="#c9cbe8"/><g fill="#fff" fill-opacity=".14"><rect x="20" y="86" width="136" height="44" rx="4"/><rect x="164" y="86" width="136" height="44" rx="4"/><rect x="20" y="144" width="280" height="10" rx="2"/><rect x="20" y="162" width="280" height="10" rx="2"/></g>';
 		},
 		donate: function ( c ) {
 			return '<rect x="20" y="22" width="150" height="14" rx="2" fill="' + c + '"/><rect x="20" y="46" width="180" height="7" rx="2" fill="#9aa5a0"/><g fill="#fff" stroke="#cfd6d3"><rect x="20" y="70" width="136" height="108" rx="4"/><rect x="164" y="70" width="136" height="50" rx="4"/><rect x="164" y="128" width="136" height="50" rx="4"/></g><rect x="34" y="90" width="108" height="10" rx="5" fill="#dfe6e3"/><rect x="34" y="90" width="66" height="10" rx="5" fill="' + c + '"/><rect x="34" y="148" width="108" height="18" rx="3" fill="#e3b23c"/>';
@@ -305,7 +311,7 @@
 								el( 'h3', null, template.title, el( Badge, { tier: template.tier } ) ),
 								el( 'p', null, template.description ),
 								template.locked ?
-									el( components.Button, { variant: 'secondary', icon: 'lock', href: config.proUrl, target: '_blank', rel: 'noopener noreferrer' }, __( 'See MasjidOS Pro', 'masjidos' ) ) :
+									el( components.Button, { variant: 'secondary', icon: 'lock', href: config.unlock.url, target: '_blank', rel: 'noopener noreferrer' }, config.unlock.label ) :
 									el( components.Button, {
 										variant: 'primary',
 										onClick: function () {

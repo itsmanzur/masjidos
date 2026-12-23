@@ -264,7 +264,7 @@ final class ITMMS_Block_Look {
 		foreach ( [ 'qa', 'prayer', 'monthly', 'jumuah', 'announcements', 'events', 'duas', 'calendar', 'archive', 'verse', 'hadith', 'names', 'audio-quran', 'articles', 'minbar' ] as $name ) {
 			$roots[] = 'html .itmms-public-' . $name;
 		}
-		foreach ( [ 'prayer', 'jumuah', 'monthly', 'announce', 'donate', 'campaign', 'financials', 'collections', 'members', 'module', 'report' ] as $name ) {
+		foreach ( [ 'prayer', 'jumuah', 'monthly', 'announce', 'donate', 'campaign', 'ramadan', 'iftar', 'financials', 'collections', 'members', 'module', 'report' ] as $name ) {
 			$roots[] = 'html .mos-pro-' . $name;
 		}
 		$roots[] = 'html .itmms-article-entry';

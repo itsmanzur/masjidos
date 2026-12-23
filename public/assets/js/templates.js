@@ -14,14 +14,14 @@
 		return document.getElementById( decodeURIComponent( link.getAttribute( 'href' ).slice( 1 ) ) );
 	}
 
-	/* All / Notices / Events */
-	document.querySelectorAll( '.itmms-tpl-filter' ).forEach( function ( section ) {
+	/* All / Notices / Events, and tabs: there every button has its own pane */
+	document.querySelectorAll( '.itmms-tpl-filter, .itmms-tpl-tabs' ).forEach( function ( section ) {
 		var links = linksOf( section );
-		var panels = section.querySelectorAll( '.itmms-tpl-panel' );
+		var panels = section.querySelectorAll( '.itmms-tpl-panel, .itmms-tpl-pane' );
 
 		function show( link ) {
 			var target = targetOf( link );
-			var isPanel = target && target.classList.contains( 'itmms-tpl-panel' );
+			var isPanel = target && ( target.classList.contains( 'itmms-tpl-panel' ) || target.classList.contains( 'itmms-tpl-pane' ) );
 			panels.forEach( function ( panel ) {
 				panel.hidden = !! isPanel && panel !== target;
 			} );
@@ -47,7 +47,12 @@
 		if ( panels.length < 2 && links.length ) {
 			links[ 0 ].closest( '.itmms-tpl-chips' ).hidden = true;
 		} else if ( links.length ) {
-			show( links[ 0 ] );
+			// After a form was sent the page loads again; open the pane that has the answer.
+			var answer = section.querySelector( '.itmms-tpl-pane .is-ok, .itmms-tpl-pane .is-err' );
+			var pane = answer && answer.closest( '.itmms-tpl-pane' );
+			show( links.filter( function ( link ) {
+				return pane && targetOf( link ) === pane;
+			} )[ 0 ] || links[ 0 ] );
 		}
 	} );
 

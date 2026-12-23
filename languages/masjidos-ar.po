@@ -12,7 +12,7 @@ msgstr ""
 "\n"
 
 #. translators: %s: Design name.
-#: admin/assets/js/template-library.js:211
+#: admin/assets/js/template-library.js:217
 msgid "\"%s\" added. Click any text, picture or color to change it."
 msgstr "تمت إضافة \"%s\". انقر على أي نص أو صورة أو لون لتغييره."
 
@@ -28,23 +28,23 @@ msgstr "(بدون عنوان)"
 msgid "[Compact summary view — click the eye icon in the block toolbar for live preview]"
 msgstr "[عرض مختصر — انقر على أيقونة العين في شريط أدوات المكوّن للمعاينة المباشرة]"
 
-#: includes/class-itmms-templates.php:570
+#: includes/class-itmms-templates.php:634
 msgid "[Write how people can give or ask for help]"
 msgstr "[اكتب كيف يمكن تقديم المساعدة أو طلبها]"
 
-#: includes/class-itmms-templates.php:447
+#: includes/class-itmms-templates.php:511
 msgid "[Write the address here] · [Phone number]"
 msgstr "[اكتب العنوان هنا] · [رقم الهاتف]"
 
-#: includes/class-itmms-templates.php:568
+#: includes/class-itmms-templates.php:632
 msgid "[Write the days, time and teacher]"
 msgstr "[اكتب الأيام والوقت واسم المعلم]"
 
-#: includes/class-itmms-templates.php:569
+#: includes/class-itmms-templates.php:633
 msgid "[Write whom to call and what to bring]"
 msgstr "[اكتب بمن يتصلون وما الذي يحضرونه]"
 
-#: includes/class-itmms-templates.php:464
+#: includes/class-itmms-templates.php:528
 msgid "[Write your masjid's answer here]"
 msgstr "[اكتب إجابة مسجدك هنا]"
 
@@ -265,7 +265,7 @@ msgstr "أسماء الله الحسنى 99"
 msgid "99 Names of Allah (Asma ul Husna)"
 msgstr "أسماء الله الحسنى"
 
-#: includes/class-itmms-templates.php:53
+#: includes/class-itmms-templates.php:54
 msgid "A complete homepage for any masjid: prayer times, Jumuah and news."
 msgstr "صفحة رئيسية كاملة لأي مسجد: الصلاة والجمعة والأخبار."
 
@@ -277,11 +277,15 @@ msgstr "حديث نبوي يومي من كتب الصحاح مع الشرح وأ
 msgid "A daily verse from the Holy Quran in Arabic with English or Bangla meanings."
 msgstr "آية يومية من القرآن الكريم بالرسم العثماني مع معانيها."
 
+#: includes/class-itmms-templates.php:86
+msgid "A large website for an Islamic center: hall booking, maktab, zakat and donations."
+msgstr "موقع كبير لمركز إسلامي: حجز القاعة والكتّاب والزكاة والتبرعات."
+
 #: admin/assets/js/modules/docs.js:328
 msgid "A narrow Jumuah card for sidebars, footers, or mobile-first layouts."
 msgstr "بطاقة جمعة ضيقة للأشرطة الجانبية والتذييلات والتخطيطات المخصصة للجوال."
 
-#: includes/class-itmms-templates.php:61
+#: includes/class-itmms-templates.php:62
 msgid "A simple one-page website for a small masjid, with a menu that follows the visitor."
 msgstr "موقع بسيط من صفحة واحدة لمسجد صغير، مع قائمة ترافق الزائر."
 
@@ -501,7 +505,7 @@ msgstr "الأخلاق"
 msgid "Aligned with site timezone"
 msgstr "متوافق مع المنطقة الزمنية للموقع"
 
-#: admin/assets/js/block-editor.js:1250 admin/assets/js/block-editor.js:1341 admin/assets/js/block-editor.js:57 admin/assets/js/block-editor.js:702 admin/assets/js/block-editor.js:863 admin/assets/js/modules/announcements.js:56 admin/assets/js/modules/docs.js:758 admin/assets/js/modules/events.js:53 admin/assets/js/modules/features.js:496 admin/assets/js/modules/features.js:92 admin/assets/js/modules/minbar.js:321 includes/class-itmms-duas-azkar.php:97 includes/class-itmms-templates.php:548 includes/elementor/widgets/class-itmms-elementor-custom-duas.php:73 public/templates/duas-azkar.php:44
+#: admin/assets/js/block-editor.js:1250 admin/assets/js/block-editor.js:1341 admin/assets/js/block-editor.js:57 admin/assets/js/block-editor.js:702 admin/assets/js/block-editor.js:863 admin/assets/js/modules/announcements.js:56 admin/assets/js/modules/docs.js:758 admin/assets/js/modules/events.js:53 admin/assets/js/modules/features.js:496 admin/assets/js/modules/features.js:92 admin/assets/js/modules/minbar.js:321 includes/class-itmms-duas-azkar.php:97 includes/class-itmms-templates.php:612 includes/elementor/widgets/class-itmms-elementor-custom-duas.php:73 public/templates/duas-azkar.php:44
 msgid "All"
 msgstr "الكل"
 
@@ -525,7 +529,7 @@ msgstr "جميع التصنيفات"
 msgid "All Categories"
 msgstr "جميع التصنيفات"
 
-#: admin/assets/js/template-library.js:227
+#: admin/assets/js/template-library.js:233
 msgid "All designs"
 msgstr "كل التصاميم"
 
@@ -633,7 +637,7 @@ msgstr "الأسئلة المجاب عنها"
 msgid "Answered Questions Library"
 msgstr "مكتبة الأسئلة المجاب عنها"
 
-#: includes/class-itmms-templates.php:514
+#: includes/class-itmms-templates.php:578
 msgid "Answers visitors look for before they come to the masjid."
 msgstr "إجابات يبحث عنها الزوار قبل المجيء إلى المسجد."
 
@@ -741,11 +745,11 @@ msgstr "اطرح سؤالًا آخر"
 msgid "Ask for pardon"
 msgstr "طلب المغفرة"
 
-#: includes/class-itmms-templates.php:617
+#: includes/class-itmms-templates.php:681
 msgid "Ask the imam"
 msgstr "اسأل الإمام"
 
-#: admin/assets/js/app.js:136 admin/assets/js/block-editor.js:1265 admin/assets/js/modules/docs.js:915 admin/assets/js/modules/features.js:213 admin/class-itmms-admin.php:195 admin/class-itmms-admin.php:205 includes/class-itmms-ask-imam.php:421 includes/class-itmms-ask-imam.php:87 includes/class-itmms-ask-imam.php:96 includes/class-itmms-templates.php:399 public/trait-itmms-public-blocks.php:301
+#: admin/assets/js/app.js:136 admin/assets/js/block-editor.js:1265 admin/assets/js/modules/docs.js:915 admin/assets/js/modules/features.js:213 admin/class-itmms-admin.php:195 admin/class-itmms-admin.php:205 includes/class-itmms-ask-imam.php:421 includes/class-itmms-ask-imam.php:87 includes/class-itmms-ask-imam.php:96 includes/class-itmms-templates.php:463 public/trait-itmms-public-blocks.php:301
 msgid "Ask the Imam"
 msgstr "اسأل الإمام"
 
@@ -881,7 +885,7 @@ msgstr "الموقع التلقائي، العد التنازلي للأذان،
 msgid "Automatically hides past events based on their end time"
 msgstr "يخفي الفعاليات المنتهية تلقائيًا بحسب وقت انتهائها"
 
-#: includes/class-itmms-templates.php:48 public/trait-itmms-public-designs.php:129 public/trait-itmms-public-designs.php:134 public/trait-itmms-public-designs.php:139 public/trait-itmms-public-designs.php:188 public/trait-itmms-public-designs.php:193 public/trait-itmms-public-designs.php:41 public/trait-itmms-public-designs.php:46 public/trait-itmms-public-designs.php:51 public/trait-itmms-public-designs.php:56 public/trait-itmms-public-designs.php:90 public/trait-itmms-public-designs.php:95
+#: includes/class-itmms-templates.php:49 public/trait-itmms-public-designs.php:129 public/trait-itmms-public-designs.php:134 public/trait-itmms-public-designs.php:139 public/trait-itmms-public-designs.php:188 public/trait-itmms-public-designs.php:193 public/trait-itmms-public-designs.php:41 public/trait-itmms-public-designs.php:46 public/trait-itmms-public-designs.php:51 public/trait-itmms-public-designs.php:56 public/trait-itmms-public-designs.php:90 public/trait-itmms-public-designs.php:95
 msgid "Available in MasjidOS Pro."
 msgstr "متاح في MasjidOS Pro."
 
@@ -1195,6 +1199,10 @@ msgstr "مُعرّف التصنيف"
 msgid "Category: "
 msgstr "التصنيف: "
 
+#: includes/class-itmms-templates.php:100
+msgid "Causes to choose from, the donation form and an open account of the money."
+msgstr "أوجه للتبرع ونموذج التبرع وكشف مفتوح للأموال."
+
 #: admin/assets/js/block-data.js:289
 msgid "Change image"
 msgstr "تغيير الصورة"
@@ -1335,7 +1343,7 @@ msgstr "جارٍ التحقق من أوقات اليوم لهذه الإحداث
 msgid "Choose a CSV file first."
 msgstr "اختر ملف CSV أولًا."
 
-#: admin/assets/js/template-library.js:299
+#: admin/assets/js/template-library.js:305
 msgid "Choose a design for your masjid"
 msgstr "اختر تصميمًا لمسجدك"
 
@@ -1479,11 +1487,11 @@ msgstr "الأعمدة: date وfajr وsunrise وdhuhr وasr وmaghrib وisha و�
 msgid "Combines schedule roster and planner topics"
 msgstr "يجمع جدول الخطباء وموضوعات المخطط"
 
-#: includes/class-itmms-templates.php:498
+#: includes/class-itmms-templates.php:562
 msgid "Come early and listen to the khutbah from the beginning."
 msgstr "احضر مبكرًا واستمع إلى الخطبة من أولها."
 
-#: includes/class-itmms-templates.php:471
+#: includes/class-itmms-templates.php:535
 msgid "Come, pray in jamaat"
 msgstr "هلمّوا إلى صلاة الجماعة"
 
@@ -1499,7 +1507,7 @@ msgstr "مفصولة بفواصل"
 msgid "Committee operations"
 msgstr "عمليات اللجنة"
 
-#: includes/class-itmms-templates.php:513
+#: includes/class-itmms-templates.php:577
 msgid "Common questions"
 msgstr "أسئلة شائعة"
 
@@ -1607,11 +1615,11 @@ msgstr "إعداد أوقات الصلاة"
 msgid "Confirmed"
 msgstr "مؤكد"
 
-#: includes/class-itmms-templates.php:618
+#: includes/class-itmms-templates.php:682
 msgid "Contact"
 msgstr "التواصل"
 
-#: includes/class-itmms-templates.php:599
+#: includes/class-itmms-templates.php:663
 msgid "Contact us"
 msgstr "تواصل معنا"
 
@@ -2019,7 +2027,7 @@ msgstr "الوصف"
 msgid "Design"
 msgstr "التصميم"
 
-#: admin/assets/js/template-library.js:134
+#: admin/assets/js/template-library.js:140
 msgid "Design language"
 msgstr "لغة التصميم"
 
@@ -2179,6 +2187,10 @@ msgstr "لا يترجم عنوان المقال أو نصه"
 msgid "Donate to Our Masjid"
 msgstr "تبرّع لمسجدنا"
 
+#: includes/class-itmms-templates.php:99
+msgid "Donation Center"
+msgstr "مركز التبرعات"
+
 #: admin/assets/js/modules/dashboard.js:138 admin/class-itmms-admin.php:908
 msgid "Donations"
 msgstr "التبرعات"
@@ -2186,10 +2198,6 @@ msgstr "التبرعات"
 #: admin/assets/js/modules/features.js:361
 msgid "Donations & campaigns"
 msgstr "التبرعات والحملات"
-
-#: includes/class-itmms-templates.php:98
-msgid "Donations Center"
-msgstr "مركز التبرعات"
 
 #: admin/assets/js/modules/docs.js:379
 msgid "Donations, Accounts ledger, and Special day collections docs appear here after MasjidOS Pro is active. Shortcode details are maintained by the Pro plugin."
@@ -2219,7 +2227,7 @@ msgstr "اكتب مسودة ملاحظات خطبة. اختياري — تخطَ
 msgid "Draft your khutbah outline and notes in one workspace."
 msgstr "اكتب مخطط خطبتك وملاحظاتك في مساحة عمل واحدة."
 
-#: includes/class-itmms-templates.php:493
+#: includes/class-itmms-templates.php:557
 msgid "Drawing of a mihrab and minbar"
 msgstr "رسم لمحراب ومنبر"
 
@@ -2531,7 +2539,7 @@ msgstr "عنوان الفعالية مطلوب."
 msgid "Event updated."
 msgstr "تم تحديث الفعالية."
 
-#: admin/assets/js/app.js:143 admin/assets/js/app.js:1737 admin/assets/js/block-data.js:30 admin/assets/js/modules/dashboard.js:392 admin/assets/js/modules/docs.js:37 includes/class-itmms-settings.php:241 includes/class-itmms-templates.php:550
+#: admin/assets/js/app.js:143 admin/assets/js/app.js:1737 admin/assets/js/block-data.js:30 admin/assets/js/modules/dashboard.js:392 admin/assets/js/modules/docs.js:37 includes/class-itmms-settings.php:241 includes/class-itmms-templates.php:614
 msgid "Events"
 msgstr "الفعاليات"
 
@@ -2563,7 +2571,7 @@ msgstr "ودجت الفعاليات"
 msgid "Everything"
 msgstr "الكل"
 
-#: admin/assets/js/template-library.js:242
+#: admin/assets/js/template-library.js:248
 msgid "Everything on this page is removed first. You can undo it."
 msgstr "سيُحذف كل ما في هذه الصفحة أولًا. يمكنك التراجع."
 
@@ -2767,7 +2775,7 @@ msgstr "الحجة الداعمة الأولى مع الدليل."
 msgid "Five prayer cards visitors can tap, with a countdown to the next jamaat."
 msgstr "خمس بطاقات للصلوات يمكن النقر عليها، مع عد تنازلي للإقامة القادمة."
 
-#: includes/class-itmms-templates.php:77
+#: includes/class-itmms-templates.php:78
 msgid "Five prayer cards with a countdown, ready for any page."
 msgstr "خمس بطاقات للصلوات مع عد تنازلي، جاهزة لأي صفحة."
 
@@ -2819,7 +2827,7 @@ msgstr "المغفرة"
 msgid "Form-based shortcode builders if you prefer typed options over the Features cards."
 msgstr "منشئات رموز قصيرة قائمة على النماذج إن كنت تفضل كتابة الخيارات بدل بطاقات الميزات."
 
-#: admin/assets/js/template-library.js:88
+#: admin/assets/js/template-library.js:94
 msgid "Free"
 msgstr "مجاني"
 
@@ -2860,7 +2868,7 @@ msgstr "جدول صلاة الجمعة مع أوقات الخطبة والجما
 msgid "Full month prayer timetable with Hijri dates, print support, and month navigation."
 msgstr "جدول مواقيت الصلاة لشهر كامل مع التواريخ الهجرية ودعم الطباعة والتنقل بين الأشهر."
 
-#: admin/assets/js/template-library.js:234
+#: admin/assets/js/template-library.js:240
 msgid "Full width without the page title"
 msgstr "عرض كامل دون عنوان الصفحة"
 
@@ -2933,7 +2941,7 @@ msgstr "انتقل إلى الإعدادات > الملف الشخصي > لون 
 msgid "Go to Settings > TV Display to choose theme, logo, font size, quiet Salah mode, and announcement rotation speed."
 msgstr "انتقل إلى الإعدادات > شاشة التلفاز لاختيار المظهر والشعار وحجم الخط ووضع الصلاة الصامت وسرعة الإعلانات."
 
-#: includes/class-itmms-templates.php:651
+#: includes/class-itmms-templates.php:715
 msgid "Go to the masjid early"
 msgstr "التبكير إلى المسجد"
 
@@ -3037,9 +3045,13 @@ msgstr "لون العنوان"
 msgid "Heading Title"
 msgstr "عنوان الترويسة"
 
-#: includes/class-itmms-templates.php:570
+#: includes/class-itmms-templates.php:634
 msgid "Help for neighbours"
 msgstr "مساعدة الجيران"
+
+#: includes/class-itmms-templates.php:107
+msgid "Help parents find the right class for their child and apply online."
+msgstr "يساعد أولياء الأمور على اختيار الصف المناسب لطفلهم والتسجيل عبر الإنترنت."
 
 #: includes/class-itmms-ask-imam.php:198
 msgid "Helpful Votes"
@@ -3169,7 +3181,7 @@ msgstr "الساعة"
 msgid "How CSV timetable works"
 msgstr "كيف يعمل جدول CSV"
 
-#: includes/class-itmms-templates.php:518
+#: includes/class-itmms-templates.php:582
 msgid "How do children join the maktab?"
 msgstr "كيف يلتحق الأطفال بالكتّاب؟"
 
@@ -3414,11 +3426,11 @@ msgstr "أوقات الإقامة"
 msgid "Iqamah:"
 msgstr "الإقامة:"
 
-#: includes/class-itmms-templates.php:517
+#: includes/class-itmms-templates.php:581
 msgid "Is there a prayer space for women?"
 msgstr "هل يوجد مصلى للنساء؟"
 
-#: includes/class-itmms-templates.php:519
+#: includes/class-itmms-templates.php:583
 msgid "Is there parking and wheelchair access?"
 msgstr "هل يوجد موقف سيارات ومدخل للكراسي المتحركة؟"
 
@@ -3522,7 +3534,7 @@ msgstr "يوليو"
 msgid "Jump to"
 msgstr "انتقل إلى"
 
-#: admin/assets/js/block-data.js:514 admin/assets/js/block-editor.js:583 admin/assets/js/modules/announcements.js:90 admin/assets/js/modules/announcements.js:96 admin/assets/js/modules/dashboard.js:435 admin/assets/js/modules/docs.js:32 admin/assets/js/modules/docs.js:774 admin/assets/js/modules/minbar.js:504 admin/assets/js/modules/settings.js:173 includes/class-itmms-salahapi.php:284 includes/class-itmms-templates.php:614 includes/elementor/widgets/class-itmms-elementor-announcements.php:115 public/trait-itmms-public-helpers.php:487
+#: admin/assets/js/block-data.js:514 admin/assets/js/block-editor.js:583 admin/assets/js/modules/announcements.js:90 admin/assets/js/modules/announcements.js:96 admin/assets/js/modules/dashboard.js:435 admin/assets/js/modules/docs.js:32 admin/assets/js/modules/docs.js:774 admin/assets/js/modules/minbar.js:504 admin/assets/js/modules/settings.js:173 includes/class-itmms-salahapi.php:284 includes/class-itmms-templates.php:678 includes/elementor/widgets/class-itmms-elementor-announcements.php:115 public/trait-itmms-public-helpers.php:487
 msgid "Jumuah"
 msgstr "الجمعة"
 
@@ -3530,7 +3542,7 @@ msgstr "الجمعة"
 msgid "Jumuah & Khatib"
 msgstr "الجمعة والخطيب"
 
-#: includes/class-itmms-templates.php:665 includes/class-itmms-templates.php:68
+#: includes/class-itmms-templates.php:69 includes/class-itmms-templates.php:729
 msgid "Jumuah & Khutbah"
 msgstr "الجمعة والخطبة"
 
@@ -3565,7 +3577,7 @@ msgstr "وسم لغة الجمعة"
 msgid "Jumuah Notice"
 msgstr "إعلان الجمعة"
 
-#: admin/assets/js/block-editor.js:482 admin/assets/js/modules/docs.js:588 includes/class-itmms-templates.php:394 public/class-itmms-public.php:598 public/trait-itmms-public-blocks.php:110 public/trait-itmms-public-helpers.php:253
+#: admin/assets/js/block-editor.js:482 admin/assets/js/modules/docs.js:588 includes/class-itmms-templates.php:458 public/class-itmms-public.php:598 public/trait-itmms-public-blocks.php:110 public/trait-itmms-public-helpers.php:253
 msgid "Jumuah Prayer"
 msgstr "صلاة الجمعة"
 
@@ -3581,7 +3593,7 @@ msgstr "إعدادات الجمعة"
 msgid "Jumuah shortcode attributes"
 msgstr "سمات رمز الجمعة"
 
-#: includes/class-itmms-templates.php:497 includes/class-itmms-templates.php:625
+#: includes/class-itmms-templates.php:561 includes/class-itmms-templates.php:689
 msgid "Jumuah this Friday"
 msgstr "جمعة هذا الأسبوع"
 
@@ -3717,7 +3729,7 @@ msgstr "الخطبة"
 msgid "Khutbah archive"
 msgstr "أرشيف الخطب"
 
-#: admin/assets/js/modules/dashboard.js:403 admin/assets/js/modules/docs.js:337 admin/assets/js/modules/docs.js:929 admin/assets/js/modules/features.js:152 includes/class-itmms-templates.php:398
+#: admin/assets/js/modules/dashboard.js:403 admin/assets/js/modules/docs.js:337 admin/assets/js/modules/docs.js:929 admin/assets/js/modules/features.js:152 includes/class-itmms-templates.php:462
 msgid "Khutbah Archive"
 msgstr "أرشيف الخطب"
 
@@ -3976,7 +3988,7 @@ msgstr "استمع إلى الخطبة"
 msgid "Listen to pronunciation"
 msgstr "استمع إلى النطق"
 
-#: includes/class-itmms-templates.php:654
+#: includes/class-itmms-templates.php:718
 msgid "Listen to the khutbah in silence"
 msgstr "الإنصات للخطبة"
 
@@ -4008,7 +4020,7 @@ msgstr "جارٍ تحميل جدول الصلاة..."
 msgid "Loading preview…"
 msgstr "جارٍ تحميل المعاينة…"
 
-#: admin/assets/js/template-library.js:258
+#: admin/assets/js/template-library.js:264
 msgid "Loading the preview…"
 msgstr "جارٍ تحميل المعاينة…"
 
@@ -4052,7 +4064,7 @@ msgstr "الأقل = تمرير أسرع للشريط المتواصل (من 3 �
 msgid "Maghrib"
 msgstr "المغرب"
 
-#: includes/class-itmms-templates.php:60
+#: includes/class-itmms-templates.php:61
 msgid "Mahalla"
 msgstr "محلّة"
 
@@ -4076,7 +4088,7 @@ msgstr "النقطة الرئيسية 2"
 msgid "Main point 3"
 msgstr "النقطة الرئيسية 3"
 
-#: includes/class-itmms-templates.php:655
+#: includes/class-itmms-templates.php:719
 msgid "Make dua, especially late in the afternoon"
 msgstr "الدعاء، وخاصة آخر النهار"
 
@@ -4087,6 +4099,10 @@ msgstr "يكبّر كل ما في هذا المكوّن أو يصغّره."
 #: admin/assets/js/modules/docs.js:224
 msgid "Makes the widget visually shorter"
 msgstr "يجعل الأداة أقصر بصريًا"
+
+#: includes/class-itmms-templates.php:106
+msgid "Maktab Admission"
+msgstr "التسجيل في الكتّاب"
 
 #: admin/assets/js/modules/dashboard.js:379 admin/assets/js/modules/minbar.js:96
 msgid "Manage"
@@ -4184,13 +4200,9 @@ msgstr "المسجد والصلاة"
 msgid "Masjid Admin"
 msgstr "إدارة المسجد"
 
-#: admin/assets/js/template-library.js:110
+#: admin/assets/js/template-library.js:116
 msgid "Masjid color"
 msgstr "لون المسجد"
-
-#: includes/class-itmms-templates.php:84
-msgid "Masjid Complete Homepage"
-msgstr "صفحة رئيسية متكاملة للمسجد"
 
 #: includes/class-itmms-prayer-times.php:760 public/trait-itmms-public-helpers.php:158 public/trait-itmms-public-helpers.php:329 public/trait-itmms-public-helpers.php:450
 msgid "Masjid CSV Timetable"
@@ -4204,11 +4216,11 @@ msgstr "معلومات المسجد (الموقع بأكمله)"
 msgid "Masjid Name"
 msgstr "اسم المسجد"
 
-#: includes/class-itmms-templates.php:544
+#: includes/class-itmms-templates.php:608
 msgid "Masjid news"
 msgstr "أخبار المسجد"
 
-#: admin/assets/js/block-editor.js:537 admin/assets/js/modules/docs.js:647 includes/class-itmms-templates.php:395 includes/elementor/widgets/class-itmms-elementor-announcements.php:68 includes/elementor/widgets/class-itmms-elementor-announcements.php:69 public/class-itmms-public.php:472 public/trait-itmms-public-blocks.php:123 public/trait-itmms-public-helpers.php:478
+#: admin/assets/js/block-editor.js:537 admin/assets/js/modules/docs.js:647 includes/class-itmms-templates.php:459 includes/elementor/widgets/class-itmms-elementor-announcements.php:68 includes/elementor/widgets/class-itmms-elementor-announcements.php:69 public/class-itmms-public.php:472 public/trait-itmms-public-blocks.php:123 public/trait-itmms-public-helpers.php:478
 msgid "Masjid Notices"
 msgstr "إعلانات المسجد"
 
@@ -4284,7 +4296,7 @@ msgstr "MasjidOS الفعاليات"
 msgid "MasjidOS font"
 msgstr "خط MasjidOS"
 
-#: includes/class-itmms-templates.php:741 includes/class-itmms-templates.php:761
+#: includes/class-itmms-templates.php:805 includes/class-itmms-templates.php:825
 msgid "MasjidOS Full Width"
 msgstr "MasjidOS بعرض كامل"
 
@@ -4348,7 +4360,7 @@ msgstr "يتطلب MasjidOS الإصدار 7.4 من PHP أو أحدث."
 msgid "MasjidOS requires WordPress 6.2 or higher."
 msgstr "يتطلب MasjidOS الإصدار 6.2 من ووردبريس أو أحدث."
 
-#: admin/assets/js/template-library.js:342 admin/assets/js/template-library.js:360
+#: admin/assets/js/template-library.js:348 admin/assets/js/template-library.js:366
 msgid "MasjidOS templates"
 msgstr "قوالب MasjidOS"
 
@@ -4415,6 +4427,10 @@ msgstr "نصيحة حول الطريقة:"
 #: admin/assets/js/modules/minbar.js:1456 admin/assets/js/modules/minbar.js:374
 msgid "min"
 msgstr "د"
+
+#: includes/class-itmms-templates.php:85
+msgid "Minar"
+msgstr "المنارة"
 
 #: admin/assets/js/app.js:133 admin/assets/js/app.js:1699 admin/assets/js/modules/dashboard.js:393 admin/assets/js/modules/docs.js:33 admin/assets/js/modules/features.js:437 admin/assets/js/modules/features.js:498 public/templates/upcoming-khutbah.php:11
 msgid "Minbar"
@@ -4725,7 +4741,7 @@ msgstr "معاينة الأيام الـ 7 القادمة"
 msgid "Next month"
 msgstr "الشهر التالي"
 
-#: admin/assets/js/modules/welcome.js:73 includes/class-itmms-templates.php:478 includes/class-itmms-templates.php:601 includes/class-itmms-templates.php:718
+#: admin/assets/js/modules/welcome.js:73 includes/class-itmms-templates.php:542 includes/class-itmms-templates.php:665 includes/class-itmms-templates.php:782
 msgid "Next prayer"
 msgstr "الصلاة القادمة"
 
@@ -4733,7 +4749,7 @@ msgstr "الصلاة القادمة"
 msgid "Next Prayer"
 msgstr "الصلاة التالية"
 
-#: includes/class-itmms-templates.php:569
+#: includes/class-itmms-templates.php:633
 msgid "Nikah and janazah"
 msgstr "النكاح والجنازة"
 
@@ -4765,7 +4781,7 @@ msgstr "لم يُعثر على مقالات."
 msgid "No articles published yet."
 msgstr "لم تُنشر مقالات بعد."
 
-#: admin/assets/js/template-library.js:317
+#: admin/assets/js/template-library.js:323
 msgid "No design matches these choices."
 msgstr "لا يوجد تصميم يطابق هذه الاختيارات."
 
@@ -4905,7 +4921,7 @@ msgstr "لا توجد آية"
 msgid "None"
 msgstr "لا يوجد"
 
-#: includes/class-itmms-templates.php:52
+#: includes/class-itmms-templates.php:53
 msgid "Noor"
 msgstr "نور"
 
@@ -4981,7 +4997,7 @@ msgstr "تم تحديث الإعلان."
 msgid "Notice Widget Generator"
 msgstr "منشئ أداة الإعلانات"
 
-#: admin/assets/js/block-data.js:29 admin/assets/js/modules/docs.js:36 includes/class-itmms-templates.php:549 includes/class-itmms-templates.php:615 includes/class-itmms-templates.php:629
+#: admin/assets/js/block-data.js:29 admin/assets/js/modules/docs.js:36 includes/class-itmms-templates.php:613 includes/class-itmms-templates.php:679 includes/class-itmms-templates.php:693
 msgid "Notices"
 msgstr "الإعلانات"
 
@@ -5197,7 +5213,7 @@ msgstr "فتح الرابط الأصلي"
 msgid "Open the fullscreen digital clock & jamaat board designed for lobby or prayer hall screens."
 msgstr "افتح الساعة الرقمية بملء الشاشة ولوحة الجماعة المصممة لشاشات الردهة أو قاعة الصلاة."
 
-#: includes/class-itmms-templates.php:449
+#: includes/class-itmms-templates.php:513
 msgid "Open the map"
 msgstr "افتح الخريطة"
 
@@ -5209,7 +5225,7 @@ msgstr "افتح تصنيف MasjidOS في Elementor لسحب وإفلات أي �
 msgid "Open this URL on your mosque TV, monitor, or display screen to show a beautiful fullscreen board with real-time clock, prayer table, countdown, and announcements."
 msgstr "افتح هذا الرابط على شاشة المسجد أو الشاشة المخصصة لعرض لوحة جميلة بملء الشاشة مع ساعة فورية وجدول الصلاة والعد التنازلي والإعلانات."
 
-#: includes/class-itmms-templates.php:472
+#: includes/class-itmms-templates.php:536
 msgid "Open to everyone for the five daily prayers, Quran learning and the whole neighbourhood."
 msgstr "مفتوح للجميع للصلوات الخمس وتعلم القرآن ولأهل الحي كلهم."
 
@@ -5389,7 +5405,7 @@ msgstr "احتفظ بأفكار موضوعات مستقبلية قبل إسنا�
 msgid "Past"
 msgstr "سابق"
 
-#: includes/class-itmms-templates.php:701
+#: includes/class-itmms-templates.php:765
 msgid "Past khutbahs"
 msgstr "الخطب السابقة"
 
@@ -5457,7 +5473,7 @@ msgstr "اختر الطريقة التي تعتمدها الجهة الإسلا�
 msgid "Place beside the archive on a dedicated page"
 msgstr "ضعه بجانب الأرشيف في صفحة مخصصة"
 
-#: admin/assets/js/template-library.js:294
+#: admin/assets/js/template-library.js:300
 msgid "Plan"
 msgstr "الخطة"
 
@@ -5622,7 +5638,7 @@ msgstr "أوقات الصلاة معطلة"
 msgid "Prayer times page published"
 msgstr "تم نشر صفحة مواقيت الصلاة"
 
-#: includes/class-itmms-templates.php:76
+#: includes/class-itmms-templates.php:77
 msgid "Prayer Times Section"
 msgstr "قسم مواقيت الصلاة"
 
@@ -5630,7 +5646,7 @@ msgstr "قسم مواقيت الصلاة"
 msgid "Prayer Times Widget"
 msgstr "ودجت مواقيت الصلاة"
 
-#: includes/class-itmms-templates.php:598
+#: includes/class-itmms-templates.php:662
 msgid "Prayer, learning and standing by each other, close to home."
 msgstr "صلاة وتعلم وتكافل، قريبًا من البيت."
 
@@ -5662,7 +5678,7 @@ msgstr "طباعة مميزة"
 msgid "Premium Sermon"
 msgstr "خطبة مميزة"
 
-#: includes/class-itmms-templates.php:688
+#: includes/class-itmms-templates.php:752
 msgid "Preparing for Jumuah"
 msgstr "الاستعداد للجمعة"
 
@@ -5710,7 +5726,7 @@ msgstr "خاص"
 msgid "Private questions stay hidden from public widgets and search."
 msgstr "تبقى الأسئلة الخاصة مخفية عن الأدوات العامة والبحث."
 
-#: admin/assets/js/app.js:455 admin/assets/js/app.js:460 admin/assets/js/modules/dashboard.js:212 admin/assets/js/modules/docs.js:42 admin/assets/js/modules/features.js:438 admin/assets/js/modules/features.js:500 admin/assets/js/modules/settings.js:175 admin/assets/js/template-library.js:88
+#: admin/assets/js/app.js:455 admin/assets/js/app.js:460 admin/assets/js/modules/dashboard.js:212 admin/assets/js/modules/docs.js:42 admin/assets/js/modules/features.js:438 admin/assets/js/modules/features.js:500 admin/assets/js/modules/settings.js:175 admin/assets/js/template-library.js:94
 msgid "Pro"
 msgstr "احترافي"
 
@@ -5978,7 +5994,7 @@ msgstr "القرآن 43:13"
 msgid "Quran 7:23"
 msgstr "القرآن 7:23"
 
-#: includes/class-itmms-templates.php:568
+#: includes/class-itmms-templates.php:632
 msgid "Quran for children"
 msgstr "تعليم القرآن للأطفال"
 
@@ -6019,13 +6035,9 @@ msgstr "المطر والطقس"
 msgid "Raised %1$s %2$s · %3$d pending"
 msgstr "تم جمع %1$s %2$s · %3$d قيد الانتظار"
 
-#: includes/class-itmms-khutbah.php:27
+#: includes/class-itmms-khutbah.php:27 includes/class-itmms-templates.php:92
 msgid "Ramadan"
 msgstr "رمضان"
-
-#: includes/class-itmms-templates.php:91
-msgid "Ramadan & Eid Hub"
-msgstr "رمضان والعيد"
 
 #: admin/assets/js/block-editor.js:571 admin/assets/js/modules/docs.js:478 public/trait-itmms-public-designs.php:191
 msgid "Ramadan Banner"
@@ -6081,7 +6093,7 @@ msgstr "أحدث الإعلانات"
 msgid "Recent khutbahs"
 msgstr "أحدث الخطب"
 
-#: includes/class-itmms-templates.php:652
+#: includes/class-itmms-templates.php:716
 msgid "Recite Surah al-Kahf"
 msgstr "قراءة سورة الكهف"
 
@@ -6149,7 +6161,7 @@ msgstr "عدد التكرار"
 msgid "Replace all imported days"
 msgstr "استبدال جميع الأيام المستوردة"
 
-#: admin/assets/js/template-library.js:241
+#: admin/assets/js/template-library.js:247
 msgid "Replace what is on this page"
 msgstr "استبدال محتوى هذه الصفحة"
 
@@ -6473,11 +6485,11 @@ msgstr "ثوانٍ بين الشرائح (من 6 إلى 60)."
 msgid "Security check failed. Please refresh the page and try again."
 msgstr "فشل التحقق الأمني. يرجى تحديث الصفحة والمحاولة مرة أخرى."
 
-#: admin/assets/js/template-library.js:308
+#: includes/class-itmms-templates.php:933
 msgid "See MasjidOS Pro"
 msgstr "اطّلع على MasjidOS Pro"
 
-#: includes/class-itmms-templates.php:473
+#: includes/class-itmms-templates.php:537
 msgid "See today's times"
 msgstr "مواقيت اليوم"
 
@@ -6569,7 +6581,7 @@ msgstr "يختار نمط التخطيط."
 msgid "Selects the monthly timetable design. Pro designs are rendered by the Pro plugin."
 msgstr "يختار تصميم الجدول الشهري. تصاميم Pro يعرضها المكوّن الإضافي Pro."
 
-#: includes/class-itmms-templates.php:653
+#: includes/class-itmms-templates.php:717
 msgid "Send salawat often"
 msgstr "الإكثار من الصلاة على النبي ﷺ"
 
@@ -6581,7 +6593,7 @@ msgstr "سبتمبر"
 msgid "Sermon Builder"
 msgstr "منشئ الخطبة"
 
-#: includes/class-itmms-templates.php:616
+#: includes/class-itmms-templates.php:680
 msgid "Services"
 msgstr "الخدمات"
 
@@ -7251,6 +7263,10 @@ msgstr "جارٍ الإرسال..."
 msgid "Suggested number of times to recite."
 msgstr "عدد مرات التلاوة المقترح."
 
+#: includes/class-itmms-templates.php:93
+msgid "Suhoor and iftar for all 30 days, iftar sponsoring and the program of the month."
+msgstr "السحور والإفطار لثلاثين يومًا وإفطار الصائمين وبرنامج الشهر."
+
 #: admin/assets/js/modules/minbar.js:392
 msgid "Summarize and call to action."
 msgstr "لخّص وادعُ إلى العمل."
@@ -7303,7 +7319,7 @@ msgstr "شبكة الجدول"
 msgid "Tags"
 msgstr "الوسوم"
 
-#: includes/class-itmms-templates.php:650
+#: includes/class-itmms-templates.php:714
 msgid "Take a bath and wear clean clothes"
 msgstr "الاغتسال ولبس الثياب النظيفة"
 
@@ -7311,7 +7327,7 @@ msgstr "الاغتسال ولبس الثياب النظيفة"
 msgid "Tap to point live"
 msgstr "انقر للتوجيه المباشر"
 
-#: includes/class-itmms-templates.php:689
+#: includes/class-itmms-templates.php:753
 msgid "Tap what you have done. The list starts again next Friday."
 msgstr "انقر على ما أنجزته. تبدأ القائمة من جديد في الجمعة القادمة."
 
@@ -7331,11 +7347,11 @@ msgstr "أزرق مخضر"
 msgid "Tehran"
 msgstr "طهران"
 
-#: admin/assets/js/template-library.js:276
+#: admin/assets/js/template-library.js:282
 msgid "Template library"
 msgstr "مكتبة القوالب"
 
-#: admin/assets/js/template-library.js:362
+#: admin/assets/js/template-library.js:368
 msgid "Templates"
 msgstr "القوالب"
 
@@ -7351,11 +7367,11 @@ msgstr "تعذّر تحميل قائمة أسماء الله الحسنى."
 msgid "The Audio Quran list could not be loaded."
 msgstr "تعذّر تحميل قائمة القرآن الصوتي."
 
-#: admin/assets/js/template-library.js:196
+#: admin/assets/js/template-library.js:202
 msgid "The design could not be loaded."
 msgstr "تعذر تحميل التصميم."
 
-#: admin/assets/js/template-library.js:242
+#: admin/assets/js/template-library.js:248
 msgid "The design is added to what you already have."
 msgstr "يُضاف التصميم إلى المحتوى الموجود."
 
@@ -7395,7 +7411,7 @@ msgstr "تعذر حذف الخطبة."
 msgid "The khutbah could not be updated."
 msgstr "تعذر تحديث الخطبة."
 
-#: includes/class-itmms-templates.php:597
+#: includes/class-itmms-templates.php:661
 msgid "The masjid of our mahalla"
 msgstr "مسجد حيّنا"
 
@@ -7419,7 +7435,7 @@ msgstr "يجب أن يكون تاريخ انتهاء الإعلان بعد تا�
 msgid "The shortcode controls presentation only. Actual Friday data comes from Settings > Jumuah Settings."
 msgstr "يتحكم الرمز القصير في العرض فقط. بيانات الجمعة الفعلية تأتي من الإعدادات > إعدادات الجمعة."
 
-#: includes/class-itmms-templates.php:742
+#: includes/class-itmms-templates.php:806
 msgid "The site header and footer with the page content across the full width, without the page title."
 msgstr "ترويسة الموقع وتذييله مع محتوى الصفحة بعرض كامل ودون عنوانها."
 
@@ -7447,11 +7463,11 @@ msgstr "الحجة الثالثة أو التطبيق العملي."
 msgid "This announcement widget design is available in MasjidOS Pro."
 msgstr "تصميم أداة الإعلانات هذا متاح في MasjidOS Pro."
 
-#: includes/class-itmms-templates.php:158
+#: includes/class-itmms-templates.php:163
 msgid "This design is available in MasjidOS Pro."
 msgstr "هذا التصميم متاح في MasjidOS Pro."
 
-#: includes/class-itmms-templates.php:155
+#: includes/class-itmms-templates.php:160
 msgid "This design was not found."
 msgstr "لم يُعثر على هذا التصميم."
 
@@ -7483,7 +7499,7 @@ msgstr "تصميم أداة الصلاة هذا متاح في MasjidOS Pro."
 msgid "This week"
 msgstr "هذا الأسبوع"
 
-#: admin/assets/js/block-editor.js:876 admin/assets/js/modules/docs.js:342 admin/assets/js/modules/docs.js:921 admin/assets/js/modules/features.js:167 includes/class-itmms-templates.php:397 public/class-itmms-public.php:734 public/class-itmms-public.php:746 public/trait-itmms-public-blocks.php:199
+#: admin/assets/js/block-editor.js:876 admin/assets/js/modules/docs.js:342 admin/assets/js/modules/docs.js:921 admin/assets/js/modules/features.js:167 includes/class-itmms-templates.php:461 public/class-itmms-public.php:734 public/class-itmms-public.php:746 public/trait-itmms-public-blocks.php:199
 msgid "This Week's Khatib"
 msgstr "خطيب هذا الأسبوع"
 
@@ -7491,7 +7507,7 @@ msgstr "خطيب هذا الأسبوع"
 msgid "This Week’s Khatib"
 msgstr "خطيب هذا الأسبوع"
 
-#: includes/class-itmms-templates.php:69
+#: includes/class-itmms-templates.php:70
 msgid "This week's khatib and topic, a Friday checklist and past khutbahs."
 msgstr "خطيب هذا الأسبوع وموضوعه، وقائمة أعمال الجمعة، والخطب السابقة."
 
@@ -7515,7 +7531,7 @@ msgstr "تيك توك"
 msgid "Time"
 msgstr "الوقت"
 
-#: includes/class-itmms-templates.php:666
+#: includes/class-itmms-templates.php:730
 msgid "Time, khatib and topic for this Friday, and the khutbahs of past weeks."
 msgstr "وقت هذه الجمعة وخطيبها وموضوعها، وخطب الأسابيع الماضية."
 
@@ -7596,7 +7612,7 @@ msgstr "اليوم عند هذه الإحداثيات:"
 msgid "Today these prayers use the imported timetable, not the times below: %s. Change them in the MasjidOS timetable."
 msgstr "تستخدم هذه الصلوات اليوم الجدول المستورد وليس الأوقات أدناه: %s. غيّرها من جدول MasjidOS."
 
-#: includes/class-itmms-templates.php:717
+#: includes/class-itmms-templates.php:781
 msgid "Today's prayer times"
 msgstr "مواقيت الصلاة اليوم"
 
@@ -7688,7 +7704,7 @@ msgstr "دعاء السفر"
 msgid "Trust in Allah"
 msgstr "التوكل على الله"
 
-#: admin/assets/js/template-library.js:256
+#: admin/assets/js/template-library.js:262
 msgid "Try again"
 msgstr "أعد المحاولة"
 
@@ -7796,7 +7812,7 @@ msgstr "غير مصنّف"
 msgid "Uncheck to keep this notice private."
 msgstr "ألغِ التحديد لإبقاء هذا الإعلان خاصًا."
 
-#: admin/assets/js/template-library.js:215
+#: admin/assets/js/template-library.js:221
 msgid "Undo"
 msgstr "تراجع"
 
@@ -7828,7 +7844,7 @@ msgstr "خطيب بلا اسم"
 msgid "Upcoming"
 msgstr "القادمة"
 
-#: admin/assets/js/block-editor.js:617 admin/assets/js/modules/docs.js:872 includes/class-itmms-templates.php:396 includes/elementor/widgets/class-itmms-elementor-events.php:28 includes/elementor/widgets/class-itmms-elementor-events.php:68 includes/elementor/widgets/class-itmms-elementor-events.php:69 public/class-itmms-public.php:539 public/class-itmms-public.php:565 public/trait-itmms-public-blocks.php:138
+#: admin/assets/js/block-editor.js:617 admin/assets/js/modules/docs.js:872 includes/class-itmms-templates.php:460 includes/elementor/widgets/class-itmms-elementor-events.php:28 includes/elementor/widgets/class-itmms-elementor-events.php:68 includes/elementor/widgets/class-itmms-elementor-events.php:69 public/class-itmms-public.php:539 public/class-itmms-public.php:565 public/trait-itmms-public-blocks.php:138
 msgid "Upcoming Events"
 msgstr "الفعاليات القادمة"
 
@@ -7980,7 +7996,7 @@ msgstr "استخدم الطريقة التي يتبعها مسجدك المحل�
 msgid "Use this audio"
 msgstr "استخدم هذا الصوت"
 
-#: admin/assets/js/template-library.js:246
+#: admin/assets/js/template-library.js:252
 msgid "Use this design"
 msgstr "استخدم هذا التصميم"
 
@@ -8120,7 +8136,7 @@ msgstr "عرض المقال"
 msgid "View calculated prayer times and apply manual day overrides when your local committee sets custom times."
 msgstr "اعرض مواقيت الصلاة المحسوبة وطبّق تجاوزات يدوية لليوم عندما تحدد لجنتك المحلية أوقاتًا مخصصة."
 
-#: admin/assets/js/template-library.js:314
+#: admin/assets/js/template-library.js:320
 msgid "View design"
 msgstr "عرض التصميم"
 
@@ -8188,11 +8204,11 @@ msgstr "مرحبًا"
 msgid "Welcome to %s"
 msgstr "مرحبًا بك في %s"
 
-#: admin/assets/js/template-library.js:293
+#: admin/assets/js/template-library.js:299
 msgid "What are you making?"
 msgstr "ماذا تريد أن تنشئ؟"
 
-#: includes/class-itmms-templates.php:633
+#: includes/class-itmms-templates.php:697
 msgid "What we do together"
 msgstr "ما نقوم به معًا"
 
@@ -8300,7 +8316,7 @@ msgstr "السنة"
 msgid "Yes"
 msgstr "نعم"
 
-#: admin/assets/js/template-library.js:300
+#: admin/assets/js/template-library.js:306
 msgid "You can change every text, picture and color later."
 msgstr "يمكنك تغيير كل نص وصورة ولون لاحقًا."
 
@@ -8312,7 +8328,7 @@ msgstr "لا تحتاج إلى قراءة كل تبويب. اتبع هذه ال�
 msgid "You have unsaved settings. Click again to leave without saving."
 msgstr "لديك إعدادات غير محفوظة. انقر مرة أخرى للمغادرة دون حفظ."
 
-#: includes/class-itmms-templates.php:427
+#: includes/class-itmms-templates.php:491
 msgid "Your Masjid"
 msgstr "مسجدك"
 
@@ -8328,7 +8344,7 @@ msgstr "حساب الصلاة جاهز! انشر صفحة مواقيت الصل�
 msgid "Your question"
 msgstr "سؤالك"
 
-#: admin/assets/js/template-library.js:235
+#: admin/assets/js/template-library.js:241
 msgid "Your site's own menu and footer stay."
 msgstr "تبقى قائمة موقعك وتذييله."
 

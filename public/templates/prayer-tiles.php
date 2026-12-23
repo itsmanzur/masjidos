@@ -84,6 +84,7 @@ $itmms_left = $itmms_left >= 60
 $itmms_foot = array_filter( [ $date_label, $hijri_label, $itmms_sun ] );
 $itmms_data = [
 	'language' => $language,
+	'zone'     => $itmms_zone->getOffset( new DateTimeImmutable( 'now' ) ),
 	'hours'    => $itmms_text['hours'],
 	'minutes'  => $itmms_text['minutes'],
 	'tiles'    => array_map(

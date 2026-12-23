@@ -161,6 +161,7 @@
 }
 
 .itmms-tpl-panel[hidden],
+.itmms-tpl-pane[hidden],
 .itmms-tpl-chips[hidden],
 .itmms-tpl-chips [hidden] {
 	display: none !important;

@@ -165,6 +165,7 @@
 }
 
 .itmms-look.itmms-look--width {
+	box-sizing: border-box;
 	max-width: var(--itmms-look-width) !important;
 }
 
