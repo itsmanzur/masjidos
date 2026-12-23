@@ -2148,5 +2148,15 @@
 	"Title in Bangla": "العنوان بالبنغالية",
 	"You are not allowed to change this item.": "ليس لديك إذن بتغيير هذا العنصر.",
 	"You have not added a dua yet.": "لم تضف أي دعاء بعد.",
-	"Your own duas": "أدعيتك الخاصة"
+	"Your own duas": "أدعيتك الخاصة",
+	"Close without saving? Your changes will be lost.": "هل تريد الإغلاق دون حفظ؟ ستفقد تغييراتك.",
+	"Design preview": "معاينة التصميم",
+	"Information of this widget": "معلومات هذه الأداة",
+	"Open Elementor features": "فتح ميزات Elementor",
+	"Saved for the whole site.": "تم الحفظ للموقع بأكمله.",
+	"Size and spacing": "الحجم والمسافات",
+	"These designs need the Container feature of Elementor, which is off on this site.": "تحتاج هذه التصاميم إلى ميزة Container في Elementor، وهي معطلة في هذا الموقع.",
+	"This design cannot be used in Elementor on this site.": "لا يمكن استخدام هذا التصميم في Elementor على هذا الموقع.",
+	"This preview is no longer valid. Open the template library again.": "لم تعد هذه المعاينة صالحة. افتح مكتبة القوالب من جديد.",
+	"Without a set the widget has the brand color from the MasjidOS settings.": "من دون اختيار مجموعة، تستخدم الأداة لون العلامة من إعدادات MasjidOS."
 }

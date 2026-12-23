@@ -2275,5 +2275,15 @@
 	"Title in Bangla": "বাংলায় শিরোনাম",
 	"You are not allowed to change this item.": "এটি বদলানোর অনুমতি আপনার নেই।",
 	"You have not added a dua yet.": "আপনি এখনো কোনো দোয়া যোগ করেননি।",
-	"Your own duas": "আপনার নিজের দোয়া"
+	"Your own duas": "আপনার নিজের দোয়া",
+	"Close without saving? Your changes will be lost.": "সংরক্ষণ না করে বন্ধ করবেন? আপনার পরিবর্তন হারিয়ে যাবে।",
+	"Design preview": "ডিজাইনের প্রিভিউ",
+	"Information of this widget": "এই উইজেটের তথ্য",
+	"Open Elementor features": "Elementor ফিচার খুলুন",
+	"Saved for the whole site.": "পুরো সাইটের জন্য সংরক্ষিত হয়েছে।",
+	"Size and spacing": "আকার ও ফাঁকা জায়গা",
+	"These designs need the Container feature of Elementor, which is off on this site.": "এই ডিজাইনগুলোর জন্য Elementor-এর Container ফিচার লাগে, যা এই সাইটে বন্ধ আছে।",
+	"This design cannot be used in Elementor on this site.": "এই সাইটে এই ডিজাইন Elementor-এ ব্যবহার করা যাবে না।",
+	"This preview is no longer valid. Open the template library again.": "এই প্রিভিউর মেয়াদ শেষ। টেমপ্লেট লাইব্রেরি আবার খুলুন।",
+	"Without a set the widget has the brand color from the MasjidOS settings.": "কোনো সেট না বাছলে MasjidOS সেটিংসের ব্র্যান্ড রং থাকবে।"
 }

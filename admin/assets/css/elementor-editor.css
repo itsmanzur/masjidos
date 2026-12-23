@@ -1,0 +1,157 @@
+/* MasjidOS inside Elementor: the editor and its preview. */
+.elementor-add-section .itmms-add-design {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	margin-inline-start: 5px;
+	background-color: #0f5a48;
+	color: #ffffff;
+}
+
+.elementor-add-section .itmms-add-design:hover,
+.elementor-add-section .itmms-add-design:focus {
+	background-color: #0b4638;
+	color: #ffffff;
+}
+
+.itmms-top-bar-icon {
+	display: inline-flex;
+}
+
+/* Colour sets */
+.itmms-look-sets .elementor-choices {
+	gap: 8px;
+	height: auto;
+	border: 0;
+	background: none;
+}
+
+.itmms-look-sets .elementor-choices .elementor-choices-label.elementor-choices-label {
+	display: grid;
+	place-items: center;
+	width: 32px;
+	height: 32px;
+	flex: none;
+	border: 1px solid rgba(125, 140, 135, 0.5);
+	border-radius: 50%;
+	background: none;
+}
+
+.itmms-look-sets .elementor-choices input:checked + .elementor-choices-label {
+	border-color: #2fa98a;
+	background: none;
+	box-shadow: 0 0 0 2px rgba(47, 169, 138, 0.35);
+}
+
+.itmms-swatch {
+	display: block;
+	width: 24px;
+	height: 24px;
+	border-radius: 50%;
+	background: linear-gradient(135deg, var(--itmms-set, #176654) 62%, var(--itmms-set-accent, #c59a2e) 62%);
+}
+
+.itmms-swatch--teal {
+	--itmms-set: #0e6377;
+	--itmms-set-accent: #d9a441;
+}
+
+.itmms-swatch--navy {
+	--itmms-set: #1f3f77;
+	--itmms-set-accent: #d4a72c;
+}
+
+.itmms-swatch--maroon {
+	--itmms-set: #7a2436;
+	--itmms-set-accent: #c9983a;
+}
+
+.itmms-swatch--purple {
+	--itmms-set: #553a80;
+	--itmms-set-accent: #cfa23a;
+}
+
+.itmms-swatch--charcoal {
+	--itmms-set: #374151;
+}
+
+/* Edit information */
+.itmms-edit-data .elementor-control-input-wrapper,
+.itmms-edit-data .elementor-button {
+	width: 100%;
+}
+
+.itmms-edit-data .elementor-button {
+	height: 36px;
+	border-radius: 6px;
+	background: #0f5a48;
+	color: #ffffff;
+	font-size: 13px;
+}
+
+.itmms-edit-data .elementor-button:hover {
+	background: #0b4638;
+}
+
+.itmms-elementor-data {
+	width: min(560px, calc(100vw - 32px));
+	color: #1e1e1e;
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans Bengali", "Nirmala UI", Tahoma, sans-serif;
+	font-size: 13px;
+	line-height: 1.5;
+}
+
+.itmms-elementor-data .itmms-data-panel > * + * {
+	margin-top: 14px;
+}
+
+.itmms-elementor-data .itmms-data-panel > :first-child {
+	margin-top: 0;
+}
+
+/* Template library. Elementor resets the line height and its own colours apply here. */
+.itmms-library {
+	--wp-components-color-accent: #0f5a48;
+	--wp-components-color-accent-darker-10: #0b4638;
+	--wp-components-color-accent-darker-20: #08362b;
+	line-height: 1.5;
+}
+
+.itmms-library :is(p, label, legend, button) {
+	line-height: 1.5;
+}
+
+.itmms-elementor-preview {
+	position: relative;
+	height: calc(100vh - 246px);
+	overflow: hidden;
+}
+
+.itmms-elementor-preview iframe {
+	display: block;
+	width: 1200px;
+	border: 0;
+	transform-origin: 0 0;
+}
+
+.itmms-elementor-preview__wait {
+	position: absolute;
+	inset: 0;
+	display: grid;
+	place-items: center;
+	background: #ffffff;
+}
+
+/* The save bar sits on the bottom edge of the window. */
+.itmms-elementor-data .components-modal__content {
+	padding-bottom: 0;
+}
+
+.itmms-elementor-data .itmms-data-panel {
+	padding-bottom: 24px;
+}
+
+.itmms-elementor-data .itmms-data-panel .itmms-data-save {
+	margin: 16px -24px -24px;
+	padding: 12px 24px;
+}

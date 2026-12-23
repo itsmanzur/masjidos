@@ -34,6 +34,7 @@ final class ITMMS_Templates {
 		add_action( 'wp_enqueue_scripts', [ __CLASS__, 'enqueue_for_post' ] );
 		add_filter( 'render_block_core/group', [ __CLASS__, 'enqueue_for_block' ], 10, 2 );
 		add_filter( 'render_block_core/cover', [ __CLASS__, 'enqueue_for_block' ], 10, 2 );
+		add_action( 'elementor/frontend/container/before_render', [ __CLASS__, 'enqueue_for_container' ] );
 	}
 
 	/**
@@ -144,6 +145,11 @@ final class ITMMS_Templates {
 						'enum'    => ITMMS_Settings::ui_language_codes(),
 						'default' => ITMMS_Settings::ui_language(),
 					],
+					'builder'  => [
+						'type'    => 'string',
+						'enum'    => [ 'blocks', 'elementor' ],
+						'default' => 'blocks',
+					],
 				],
 			]
 		);
@@ -163,7 +169,14 @@ final class ITMMS_Templates {
 			return new WP_Error( 'itmms_template_locked', __( 'This design is available in MasjidOS Pro.', 'masjidos' ), [ 'status' => 403 ] );
 		}
 
-		return rest_ensure_response( [ 'blocks' => self::build( $template['build'], (string) $request['color'], (string) $request['language'] ) ] );
+		$blocks = self::build( $template['build'], (string) $request['color'], (string) $request['language'] );
+		if ( 'elementor' !== $request['builder'] ) {
+			return rest_ensure_response( [ 'blocks' => $blocks ] );
+		}
+		if ( ! class_exists( 'ITMMS_Elementor_Templates' ) || ! ITMMS_Elementor_Templates::is_supported() || ! is_array( $blocks ) ) {
+			return new WP_Error( 'itmms_template_elementor', __( 'This design cannot be used in Elementor on this site.', 'masjidos' ), [ 'status' => 400 ] );
+		}
+		return rest_ensure_response( [ 'elements' => ITMMS_Elementor_Templates::convert( $blocks ) ] );
 	}
 
 	/**
@@ -840,12 +853,15 @@ final class ITMMS_Templates {
 
 	/* ---------------------------------------------------------------- Assets */
 
-	private static function enqueue_style(): void {
+	public static function enqueue_style(): void {
 		wp_enqueue_style( 'itmms-fonts', ITMMS_PLUGIN_URL . 'public/assets/css/tv-fonts.css', [], ITMMS_VERSION );
 		wp_enqueue_style( 'itmms-templates', ITMMS_PLUGIN_URL . 'public/assets/css/templates.css', [ 'itmms-fonts' ], ITMMS_VERSION );
+		if ( did_action( 'elementor/loaded' ) ) {
+			wp_enqueue_style( 'itmms-templates-elementor', ITMMS_PLUGIN_URL . 'public/assets/css/templates-elementor.css', [ 'itmms-templates' ], ITMMS_VERSION );
+		}
 	}
 
-	private static function enqueue_front(): void {
+	public static function enqueue_front(): void {
 		self::enqueue_style();
 		wp_enqueue_script( 'itmms-templates', ITMMS_PLUGIN_URL . 'public/assets/js/templates.js', [], ITMMS_VERSION, true );
 	}
@@ -855,7 +871,22 @@ final class ITMMS_Templates {
 	 */
 	public static function enqueue_for_post(): void {
 		$post = is_singular() ? get_queried_object() : null;
-		if ( $post instanceof WP_Post && false !== strpos( $post->post_content, 'itmms-tpl' ) ) {
+		if ( ! $post instanceof WP_Post ) {
+			return;
+		}
+		$elements = did_action( 'elementor/loaded' ) ? get_post_meta( $post->ID, '_elementor_data', true ) : '';
+		if ( false !== strpos( $post->post_content . ( is_string( $elements ) ? $elements : '' ), 'itmms-tpl' ) ) {
+			self::enqueue_front();
+		}
+	}
+
+	/**
+	 * Load the style for a design in an Elementor template, such as a header or a loop.
+	 *
+	 * @param \Elementor\Element_Base $element Container about to be printed.
+	 */
+	public static function enqueue_for_container( $element ): void {
+		if ( false !== strpos( (string) $element->get_settings( 'css_classes' ), 'itmms-tpl' ) ) {
 			self::enqueue_front();
 		}
 	}
@@ -895,12 +926,24 @@ final class ITMMS_Templates {
 		if ( ! $screen || 'post' !== $screen->base ) {
 			return;
 		}
+		self::enqueue_library_assets(
+			[ 'itmms-block-editor', 'wp-block-editor', 'wp-blocks', 'wp-editor', 'wp-notices', 'wp-plugins' ],
+			self::has_page_template() && 'page' === $screen->post_type ? self::PAGE_TEMPLATE : ''
+		);
+	}
 
+	/**
+	 * The library window, for any editor.
+	 *
+	 * @param array<int,string> $dependencies  Scripts of the editor it opens in.
+	 * @param string            $page_template Page template for designs that need the full width.
+	 */
+	public static function enqueue_library_assets( array $dependencies, string $page_template ): void {
 		wp_enqueue_style( 'itmms-template-library', ITMMS_PLUGIN_URL . 'admin/assets/css/template-library.css', [ 'wp-components' ], ITMMS_VERSION );
 		wp_enqueue_script(
 			'itmms-template-library',
 			ITMMS_PLUGIN_URL . 'admin/assets/js/template-library.js',
-			[ 'itmms-block-editor', 'wp-api-fetch', 'wp-block-editor', 'wp-blocks', 'wp-components', 'wp-data', 'wp-editor', 'wp-element', 'wp-i18n', 'wp-notices', 'wp-plugins', 'wp-url' ],
+			array_merge( $dependencies, [ 'wp-api-fetch', 'wp-components', 'wp-data', 'wp-element', 'wp-i18n', 'wp-url' ] ),
 			ITMMS_VERSION,
 			true
 		);
@@ -924,7 +967,7 @@ final class ITMMS_Templates {
 				'list'         => $list,
 				'language'     => ITMMS_Settings::ui_language(),
 				'siteColor'    => ITMMS_Block_Look::site_primary(),
-				'pageTemplate' => self::has_page_template() && 'page' === $screen->post_type ? self::PAGE_TEMPLATE : '',
+				'pageTemplate' => $page_template,
 				/**
 				 * Filter the button on a locked design.
 				 *

@@ -1,5 +1,8 @@
 /**
- * Template library: a button in the post editor that opens the ready-made designs.
+ * Template library: a button in the editor that opens the ready-made designs.
+ *
+ * It works in the block editor; another editor sets `window.itmmsLibraryHost`
+ * before this file runs, with the same functions as `blockEditorHost` below.
  */
 ( function ( wp ) {
 	'use strict';
@@ -178,24 +181,56 @@
 		actions.insertBlocks( blocks, top ? order.indexOf( top ) + 1 : order.length, root );
 	}
 
+	var blockEditorHost = {
+		request: {},
+		contentOf: function ( response ) {
+			return toBlocks( response.blocks );
+		},
+		preview: function ( blocks ) {
+			return el( wp.blockEditor.BlockPreview, { blocks: blocks, viewportWidth: 1200 } );
+		},
+		hasContent: function () {
+			return pageBlocks().length > 0;
+		},
+		use: function ( blocks, options, template ) {
+			insert( blocks, options.replaceAll );
+			if ( options.fullWidth ) {
+				wp.data.dispatch( 'core/editor' ).editPost( { template: config.pageTemplate } );
+			}
+			wp.data.dispatch( 'core/notices' ).createSuccessNotice( addedText( template ), {
+				type: 'snackbar',
+				actions: [ {
+					label: __( 'Undo', 'masjidos' ),
+					onClick: function () {
+						wp.data.dispatch( 'core/editor' ).undo();
+					}
+				} ]
+			} );
+		}
+	};
+	var host = window.itmmsLibraryHost || blockEditorHost;
+
+	function addedText( template ) {
+		/* translators: %s: Design name. */
+		return sprintf( __( '"%s" added. Click any text, picture or color to change it.', 'masjidos' ), template.title );
+	}
+
 	function Detail( props ) {
 		var template = props.template;
 		var isSection = 'section' === template.kind;
-		var hasContent = useMemo( function () {
-			return pageBlocks().length > 0;
-		}, [] );
+		var hasContent = useMemo( host.hasContent, [] );
 		var result = useState( {} );
 		var fullWidth = useState( ! isSection && !! config.pageTemplate );
 		var replaceAll = useState( false );
 		var attempt = useState( 0 );
-		var blocks = result[ 0 ].blocks;
+		var content = result[ 0 ].content;
 
 		useEffect( function () {
 			var isCurrent = true;
 			result[ 1 ]( {} );
-			wp.apiFetch( { path: wp.url.addQueryArgs( '/masjidos/v1/templates/' + template.id, { color: props.color, language: props.language } ) } ).then( function ( response ) {
+			wp.apiFetch( { path: wp.url.addQueryArgs( '/masjidos/v1/templates/' + template.id, Object.assign( { color: props.color, language: props.language }, host.request ) ) } ).then( function ( response ) {
 				if ( isCurrent ) {
-					result[ 1 ]( { blocks: toBlocks( response.blocks ) } );
+					result[ 1 ]( { content: host.contentOf( response ) } );
 				}
 			} ).catch( function ( error ) {
 				if ( isCurrent ) {
@@ -208,24 +243,8 @@
 		}, [ template.id, props.color, props.language, attempt[ 0 ] ] );
 
 		function use() {
-			insert( blocks, replaceAll[ 0 ] );
-			if ( fullWidth[ 0 ] ) {
-				wp.data.dispatch( 'core/editor' ).editPost( { template: config.pageTemplate } );
-			}
-			wp.data.dispatch( 'core/notices' ).createSuccessNotice(
-				/* translators: %s: Design name. */
-				sprintf( __( '"%s" added. Click any text, picture or color to change it.', 'masjidos' ), template.title ),
-				{
-					type: 'snackbar',
-					actions: [ {
-						label: __( 'Undo', 'masjidos' ),
-						onClick: function () {
-							wp.data.dispatch( 'core/editor' ).undo();
-						}
-					} ]
-				}
-			);
 			props.onDone();
+			host.use( content, { replaceAll: replaceAll[ 0 ], fullWidth: fullWidth[ 0 ] }, template, addedText( template ) );
 		}
 
 		return el( 'div', { className: 'itmms-library__detail' },
@@ -249,7 +268,7 @@
 					checked: replaceAll[ 0 ],
 					onChange: replaceAll[ 1 ]
 				} ) : null,
-				el( components.Button, { variant: 'primary', className: 'itmms-library__use', disabled: ! blocks, accessibleWhenDisabled: true, onClick: use }, __( 'Use this design', 'masjidos' ) )
+				el( components.Button, { variant: 'primary', className: 'itmms-library__use', disabled: ! content, accessibleWhenDisabled: true, onClick: use }, __( 'Use this design', 'masjidos' ) )
 			),
 			el( 'div', { className: 'itmms-library__preview' },
 				result[ 0 ].error ? el( 'div', { className: 'itmms-library__message', role: 'alert' },
@@ -261,8 +280,8 @@
 						}
 					}, __( 'Try again', 'masjidos' ) )
 				) : null,
-				! blocks && ! result[ 0 ].error ? el( 'div', { className: 'itmms-library__message' }, el( components.Spinner ), el( 'p', null, __( 'Loading the preview…', 'masjidos' ) ) ) : null,
-				blocks ? el( 'div', { className: 'itmms-library__canvas' }, el( wp.blockEditor.BlockPreview, { blocks: blocks, viewportWidth: 1200 } ) ) : null
+				! content && ! result[ 0 ].error ? el( 'div', { className: 'itmms-library__message' }, el( components.Spinner ), el( 'p', null, __( 'Loading the preview…', 'masjidos' ) ) ) : null,
+				content ? el( 'div', { className: 'itmms-library__canvas' }, host.preview( content, { design: template.id, color: props.color, language: props.language } ) ) : null
 			)
 		);
 	}
@@ -304,6 +323,7 @@
 				el( 'div', { className: 'itmms-library__main' },
 					el( 'h2', null, __( 'Choose a design for your masjid', 'masjidos' ) ),
 					el( 'p', { className: 'itmms-library__intro' }, __( 'You can change every text, picture and color later.', 'masjidos' ) ),
+					host.notice || null,
 					list.length ? el( 'ul', { className: 'itmms-library__grid' }, list.map( function ( template ) {
 						return el( 'li', { key: template.id, className: 'itmms-library__card' },
 							el( Thumb, { name: template.thumb, color: color[ 0 ] } ),
@@ -352,6 +372,11 @@
 				}
 			} ) : null
 		);
+	}
+
+	if ( host.mount ) {
+		host.mount( el( Plugin ), openLibrary );
+		return;
 	}
 
 	/* WordPress has no slot for a button in the top bar, so add it whenever the bar is drawn. */

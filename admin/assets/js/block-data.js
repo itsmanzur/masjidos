@@ -14,8 +14,10 @@
 	var useSelect = wp.data.useSelect;
 	var useDispatch = wp.data.useDispatch;
 	var components = wp.components;
+	// Only the block editor has these two filled in; elsewhere the media window is opened directly.
 	var MediaUpload = wp.blockEditor.MediaUpload;
 	var MediaUploadCheck = wp.blockEditor.MediaUploadCheck;
+	var isBlockEditor = ! window.itmmsElementor;
 	var __ = wp.i18n.__;
 	var sprintf = wp.i18n.sprintf;
 
@@ -78,6 +80,10 @@
 			},
 			save: function () {
 				core.saveEditedEntityRecord( KIND, NAME, id );
+			},
+			// Saved values as edits leave no edits.
+			reset: function () {
+				core.editEntityRecord( KIND, NAME, id, wp.data.select( 'core' ).getEntityRecord( KIND, NAME, id ) );
 			}
 		} );
 	}
@@ -276,27 +282,41 @@
 		);
 	}
 
+	function openMedia( onSelect ) {
+		var frame = wp.media( { title: __( 'Choose image', 'masjidos' ), library: { type: 'image' }, multiple: false } );
+		frame.on( 'select', function () {
+			onSelect( frame.state().get( 'selection' ).first().toJSON() );
+		} );
+		frame.open();
+	}
+
 	function imageField( label, url, onChange ) {
-		if ( ! MediaUpload || ! MediaUploadCheck ) {
+		if ( isBlockEditor ? ! MediaUpload || ! MediaUploadCheck : ! wp.media ) {
 			return null;
+		}
+		function select( media ) {
+			onChange( media.url, media.id );
+		}
+		function button( open ) {
+			return el( components.Button, { variant: 'secondary', onClick: open },
+				url ? __( 'Change image', 'masjidos' ) : __( 'Choose image', 'masjidos' )
+			);
 		}
 		return el( 'div', { key: label, className: 'itmms-data-image' },
 			el( 'span', { className: 'itmms-data-image__label' }, label ),
 			url ? el( 'img', { src: url, alt: '' } ) : null,
 			el( 'div', { className: 'itmms-data-actions' },
-				el( MediaUploadCheck, null,
+				isBlockEditor ? el( MediaUploadCheck, null,
 					el( MediaUpload, {
 						allowedTypes: [ 'image' ],
-						onSelect: function ( media ) {
-							onChange( media.url, media.id );
-						},
+						onSelect: select,
 						render: function ( upload ) {
-							return el( components.Button, { variant: 'secondary', onClick: upload.open },
-								url ? __( 'Change image', 'masjidos' ) : __( 'Choose image', 'masjidos' )
-							);
+							return button( upload.open );
 						}
 					} )
-				),
+				) : button( function () {
+					openMedia( select );
+				} ),
 				url ? el( components.Button, { variant: 'tertiary', onClick: function () { onChange( '', 0 ); } }, __( 'Remove image', 'masjidos' ) ) : null
 			)
 		);
@@ -882,7 +902,11 @@
 	 * Sidebar panel with every field.
 	 */
 	function sidebar( id, data ) {
-		return el( components.PanelBody, { key: 'site-data', title: titles[ id ], initialOpen: true, className: 'itmms-data-panel' },
+		return el( components.PanelBody, { key: 'site-data', title: titles[ id ], initialOpen: true, className: 'itmms-data-panel' }, sidebarFields( id, data ) );
+	}
+
+	function sidebarFields( id, data ) {
+		return el( wp.element.Fragment, null,
 			el( 'p', { className: 'itmms-data-note' }, __( 'Changes here apply to the whole site, including other pages and the TV display.', 'masjidos' ) ),
 			errorNotice( data ),
 			data.record ? form( 'sidebar', id, data ) : loading( data ),
@@ -961,6 +985,10 @@
 		use: useSiteData,
 		useEditing: useEditing,
 		sidebar: sidebar,
+		fields: sidebarFields,
+		title: function ( id ) {
+			return titles[ id ];
+		},
 		canvas: canvas
 	};
 } )( window.wp );

@@ -1,0 +1,148 @@
+/*
+ * The ready-made designs in Elementor. It prints other tags than the block
+ * editor; this file does for them what templates.css does for blocks.
+ */
+/* Over Elementor's site-wide fonts, under a font chosen for one widget. */
+.e-con.itmms-tpl :is(.elementor-heading-title, .elementor-widget-text-editor, .elementor-button, .elementor-accordion-title, .elementor-tab-content) {
+	font-family: "Outfit", "Hind Siliguri", "Noto Sans Bengali", "Readex Pro", system-ui, sans-serif;
+	letter-spacing: 0;
+}
+
+.itmms-tpl .elementor-heading-title {
+	text-wrap: balance;
+}
+
+.itmms-tpl .elementor-widget-text-editor p {
+	margin-block: 0;
+}
+
+.itmms-tpl .elementor-widget-text-editor p + p {
+	margin-top: 10px;
+}
+
+.itmms-tpl-on-dark {
+	color: #ffffff;
+}
+
+.itmms-tpl-on-light {
+	color: #14251f;
+}
+
+/* The gap of the container is the space between texts and between cards */
+.e-con.itmms-tpl-cards > .e-con.itmms-tpl-card {
+	margin-top: 0;
+}
+
+.itmms-tpl-card > .elementor-widget :is(h3, p) {
+	margin-block: 0;
+}
+
+/* Hero with a drawing behind the text */
+.e-con.itmms-tpl-hero > .e-con-inner > :not(.itmms-tpl-hero__art),
+.e-con.itmms-tpl-arch > .e-con-inner > :not(.itmms-tpl-arch__art) {
+	position: relative;
+	z-index: 1;
+}
+
+.e-con.itmms-tpl-hero > .e-con-inner > :is(.elementor-widget-heading, .elementor-widget-text-editor) {
+	box-sizing: border-box;
+	padding-inline-end: min(40%, 460px);
+}
+
+.e-con.itmms-tpl-hero > .e-con-inner > .itmms-tpl-hero__art {
+	position: absolute;
+	inset-block-end: 0;
+	inset-inline-end: 0;
+	width: 62%;
+	max-width: 760px;
+}
+
+.e-con.itmms-tpl-arch > .e-con-inner {
+	text-align: center;
+}
+
+.e-con.itmms-tpl-arch > .e-con-inner > .itmms-tpl-arch__art {
+	position: absolute;
+	inset-block-end: 0;
+	left: 50%;
+	width: min(620px, 92%);
+	opacity: 0.22;
+	transform: translateX(-50%);
+}
+
+/* A band pulled up over the hero */
+.e-con.itmms-tpl.itmms-tpl-lift {
+	margin-top: clamp(-104px, -8vw, -84px);
+}
+
+.e-con.itmms-tpl-row {
+	flex-direction: row;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+}
+
+.e-con.itmms-tpl-row > .e-con {
+	width: auto;
+}
+
+/* Page menu and filter buttons */
+.e-con.itmms-tpl-chips .elementor-button:hover {
+	border-color: #14251f;
+}
+
+.e-con.itmms-tpl-chips .elementor-button.is-on.is-on {
+	border-color: #14251f;
+	background-color: #14251f;
+	color: #ffffff;
+}
+
+/* Areas without a notice or event */
+body:not(.elementor-editor-active) .e-con:is(.itmms-tpl-auto, .itmms-tpl-panel, .itmms-tpl-filter):not(:has([class*="itmms-public-"])) {
+	display: none;
+}
+
+/* Questions */
+.itmms-tpl-faq .elementor-accordion .elementor-accordion-item {
+	border-inline: 0;
+}
+
+.itmms-tpl-faq .elementor-accordion .elementor-tab-title {
+	padding: 16px 0;
+}
+
+.itmms-tpl-faq .elementor-accordion .elementor-tab-content {
+	padding: 0 0 16px;
+	border: 0;
+}
+
+.itmms-tpl-faq .elementor-tab-content p {
+	margin: 0;
+}
+
+.itmms-tpl-check {
+	width: 100%;
+	box-sizing: border-box;
+}
+
+@media (max-width: 767px) {
+	.e-con.itmms-tpl-hero > .e-con-inner > :is(.elementor-widget-heading, .elementor-widget-text-editor) {
+		padding-inline-end: 0;
+	}
+
+	.e-con.itmms-tpl-hero > .e-con-inner > .itmms-tpl-hero__art {
+		width: 118%;
+		opacity: 0.5;
+		inset-inline-end: -18%;
+	}
+
+	.itmms-tpl-menu .e-con.itmms-tpl-chips {
+		flex-wrap: nowrap;
+		overflow-x: auto;
+		scrollbar-width: none;
+	}
+
+	.itmms-tpl-menu .itmms-tpl-chips .elementor-widget-button {
+		flex: none;
+	}
+}

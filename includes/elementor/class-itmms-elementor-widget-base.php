@@ -21,6 +21,30 @@ use Elementor\Widget_Base;
  */
 abstract class ITMMS_Elementor_Widget_Base extends Widget_Base {
 
+	/** Module data that can be edited next to a widget: condition of the button by module id. */
+	private const MODULES = [
+		'masjidos_prayer_times'  => [ 'iqamah' => [] ],
+		'masjidos_jumuah'        => [ 'jumuah' => [] ],
+		'masjidos_announcements' => [ 'announcements' => [] ],
+		'masjidos_events'        => [ 'events' => [] ],
+		'masjidos_custom_duas'   => [ 'duas' => [] ],
+		'masjidos_education'     => [ 'articles' => [ 'content_type' => 'articles' ] ],
+		'masjidos_minbar'        => [
+			'khutbahs'         => [ 'mode' => [ 'archive', 'search' ] ],
+			'khutbah_schedule' => [ 'mode' => [ 'khatib_this_week', 'upcoming' ] ],
+		],
+	];
+
+	/**
+	 * Add the shared look options around the widget's own controls.
+	 */
+	protected function init_controls() {
+		add_action( 'elementor/element/' . $this->get_name() . '/section_content/after_section_end', [ 'ITMMS_Elementor_Look', 'register' ] );
+		parent::init_controls();
+		remove_action( 'elementor/element/' . $this->get_name() . '/section_content/after_section_end', [ 'ITMMS_Elementor_Look', 'register' ] );
+		ITMMS_Elementor_Look::hide_replaced( $this );
+	}
+
 	/**
 	 * Get widget categories.
 	 *
@@ -72,6 +96,8 @@ abstract class ITMMS_Elementor_Widget_Base extends Widget_Base {
 	 * @param string|null $module_key   Optional module key ('prayer_times', 'announcements', 'events', 'duas_azkar', 'jumuah').
 	 */
 	protected function register_quick_manage_notice( string $manage_label, string $admin_path, ?string $module_key = null ): void {
+		ITMMS_Elementor::add_data_buttons( $this, self::MODULES[ $this->get_name() ] ?? [] );
+
 		$admin_url = admin_url( $admin_path );
 		$enabled   = null === $module_key ? true : $this->is_module_enabled( $module_key );
 

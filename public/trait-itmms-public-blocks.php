@@ -467,7 +467,27 @@ trait ITMMS_Public_Blocks {
 	 * Enqueue Gutenberg block editor assets.
 	 */
 	public function enqueue_block_editor_assets(): void {
-		wp_enqueue_style(
+		$this->register_data_editor();
+		wp_enqueue_style( 'itmms-block-data' );
+
+		wp_enqueue_script(
+			'itmms-block-editor',
+			ITMMS_PLUGIN_URL . 'admin/assets/js/block-editor.js',
+			[ 'itmms-block-data', 'wp-blocks', 'wp-components', 'wp-block-editor', 'wp-element', 'wp-i18n', 'wp-server-side-render' ],
+			ITMMS_VERSION,
+			true
+		);
+
+		if ( function_exists( 'wp_set_script_translations' ) ) {
+			wp_set_script_translations( 'itmms-block-editor', 'masjidos', ITMMS_PLUGIN_DIR . 'languages' );
+		}
+	}
+
+	/**
+	 * Register the script that edits module data, with its texts and permissions, for any editor.
+	 */
+	public function register_data_editor(): void {
+		wp_register_style(
 			'itmms-block-data',
 			ITMMS_PLUGIN_URL . 'admin/assets/css/block-data.css',
 			[ 'wp-components' ],
@@ -482,24 +502,13 @@ trait ITMMS_Public_Blocks {
 			true
 		);
 
-		wp_enqueue_script(
-			'itmms-block-editor',
-			ITMMS_PLUGIN_URL . 'admin/assets/js/block-editor.js',
-			[ 'itmms-block-data', 'wp-blocks', 'wp-components', 'wp-block-editor', 'wp-element', 'wp-i18n', 'wp-server-side-render' ],
-			ITMMS_VERSION,
-			true
-		);
-
-		if ( function_exists( 'wp_set_script_translations' ) ) {
-			wp_set_script_translations( 'itmms-block-editor', 'masjidos', ITMMS_PLUGIN_DIR . 'languages' );
-		}
 		$this->add_block_editor_translations();
 
 		$settings = class_exists( 'ITMMS_Settings' ) ? ITMMS_Settings::get_all() : [];
 		$modules  = isset( $settings['modules'] ) && is_array( $settings['modules'] ) ? $settings['modules'] : [];
 
 		wp_localize_script(
-			'itmms-block-editor',
+			'itmms-block-data',
 			'itmmsBlockData',
 			[
 				'defaultLanguage'     => ITMMS_Settings::ui_language(),

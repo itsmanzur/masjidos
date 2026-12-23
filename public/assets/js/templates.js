@@ -14,6 +14,13 @@
 		return document.getElementById( decodeURIComponent( link.getAttribute( 'href' ).slice( 1 ) ) );
 	}
 
+	/* Elementor prints a notice or event area also while the masjid has none */
+	document.querySelectorAll( '.e-con:is(.itmms-tpl-auto, .itmms-tpl-panel, .itmms-tpl-filter)' ).forEach( function ( area ) {
+		if ( ! area.querySelector( '[class*="itmms-public-"]' ) ) {
+			area.remove();
+		}
+	} );
+
 	/* All / Notices / Events, and tabs: there every button has its own pane */
 	document.querySelectorAll( '.itmms-tpl-filter, .itmms-tpl-tabs' ).forEach( function ( section ) {
 		var links = linksOf( section );
@@ -61,7 +68,7 @@
 		// A section without content is left out of the page, so leave out its link too.
 		var links = linksOf( menu ).filter( function ( link ) {
 			var target = targetOf( link );
-			link.closest( '.wp-block-button' ).hidden = ! target;
+			link.closest( '.wp-block-button, .elementor-widget-button' ).hidden = ! target;
 			return target;
 		} );
 		var waiting = false;

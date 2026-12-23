@@ -257,10 +257,34 @@
 }
 
 .itmms-library__canvas {
+	position: relative;
+	min-height: 360px;
 	overflow: hidden;
 	border: 1px solid #dfe5e2;
 	border-radius: 8px;
 	background: #ffffff;
+}
+
+/* Seen until the preview has its height and covers it. */
+.itmms-library__canvas::before {
+	position: absolute;
+	top: 160px;
+	left: 50%;
+	box-sizing: border-box;
+	width: 28px;
+	height: 28px;
+	margin-left: -14px;
+	border: 3px solid #dfe5e2;
+	border-top-color: #0f5a48;
+	border-radius: 50%;
+	content: "";
+	animation: itmms-library-wait 0.9s linear infinite;
+}
+
+@keyframes itmms-library-wait {
+	to {
+		transform: rotate(360deg);
+	}
 }
 
 /* WordPress cuts previews at 2000px; show the whole page and scroll the window instead. */
