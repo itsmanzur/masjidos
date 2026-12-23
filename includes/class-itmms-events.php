@@ -89,6 +89,39 @@ final class ITMMS_Events {
 	}
 
 	/**
+	 * Return only events entered by people, without the automatic Islamic and Jumuah dates.
+	 *
+	 * @return array<int,array<string,mixed>>
+	 */
+	public static function stored( int $limit = 50 ): array {
+		global $wpdb;
+
+		$limit = max( 1, min( 200, $limit ) );
+		$cache_key = self::cache_key( 'stored:' . $limit );
+		$found = false;
+		$cached = wp_cache_get( $cache_key, self::CACHE_GROUP, false, $found );
+		if ( $found && is_array( $cached ) ) {
+			return $cached;
+		}
+
+		$table = esc_sql( self::table() );
+		// phpcs:disable WordPress.DB.PreparedSQL.InterpolatedNotPrepared -- WordPress 6.0 lacks %i; the internal table name is escaped above.
+		// phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery -- Cached query against the plugin's own table.
+		$rows = $wpdb->get_results(
+			$wpdb->prepare(
+				"SELECT * FROM {$table} ORDER BY start_time DESC, id DESC LIMIT %d",
+				$limit
+			),
+			ARRAY_A
+		);
+		// phpcs:enable WordPress.DB.PreparedSQL.InterpolatedNotPrepared
+		$events = array_map( [ self::class, 'normalize' ], is_array( $rows ) ? $rows : [] );
+		wp_cache_set( $cache_key, $events, self::CACHE_GROUP, MINUTE_IN_SECONDS );
+
+		return $events;
+	}
+
+	/**
 	 * Return upcoming and ongoing events.
 	 *
 	 * @return array<int,array<string,mixed>>
@@ -232,14 +265,9 @@ final class ITMMS_Events {
 		global $wpdb;
 
 		$data = self::sanitize( $input );
-		if ( '' === $data['title'] ) {
-			return new WP_Error( 'itmms_event_title', __( 'Event title is required.', 'masjidos' ), [ 'status' => 400 ] );
-		}
-		if ( empty( $data['start_time'] ) ) {
-			return new WP_Error( 'itmms_event_start_time', __( 'Event start time is required.', 'masjidos' ), [ 'status' => 400 ] );
-		}
-		if ( ! empty( $data['end_time'] ) && $data['end_time'] < $data['start_time'] ) {
-			return new WP_Error( 'itmms_event_dates', __( 'The event end time must be after its start time.', 'masjidos' ), [ 'status' => 400 ] );
+		$valid = self::check( $data );
+		if ( is_wp_error( $valid ) ) {
+			return $valid;
 		}
 
 		$data['created_by'] = get_current_user_id();
@@ -272,14 +300,9 @@ final class ITMMS_Events {
 		}
 
 		$data = self::sanitize( $input );
-		if ( '' === $data['title'] ) {
-			return new WP_Error( 'itmms_event_title', __( 'Event title is required.', 'masjidos' ), [ 'status' => 400 ] );
-		}
-		if ( empty( $data['start_time'] ) ) {
-			return new WP_Error( 'itmms_event_start_time', __( 'Event start time is required.', 'masjidos' ), [ 'status' => 400 ] );
-		}
-		if ( ! empty( $data['end_time'] ) && $data['end_time'] < $data['start_time'] ) {
-			return new WP_Error( 'itmms_event_dates', __( 'The event end time must be after its start time.', 'masjidos' ), [ 'status' => 400 ] );
+		$valid = self::check( $data );
+		if ( is_wp_error( $valid ) ) {
+			return $valid;
 		}
 
 		// phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- Custom table write.
@@ -312,6 +335,48 @@ final class ITMMS_Events {
 		}
 
 		return false !== $deleted;
+	}
+
+	/**
+	 * Check values without saving them.
+	 *
+	 * @param array<string,mixed> $input Raw event values.
+	 * @return true|WP_Error
+	 */
+	public static function validate( array $input ) {
+		return self::check( self::sanitize( $input ) );
+	}
+
+	/**
+	 * Check an update without saving it.
+	 *
+	 * @param array<string,mixed> $input Raw event values.
+	 * @return true|WP_Error
+	 */
+	public static function validate_update( int $id, array $input ) {
+		if ( ! self::find( $id ) ) {
+			return new WP_Error( 'itmms_event_missing', __( 'Event not found.', 'masjidos' ), [ 'status' => 404 ] );
+		}
+
+		return self::validate( $input );
+	}
+
+	/**
+	 * @param array<string,mixed> $data Sanitized values.
+	 * @return true|WP_Error
+	 */
+	private static function check( array $data ) {
+		if ( '' === $data['title'] ) {
+			return new WP_Error( 'itmms_event_title', __( 'Event title is required.', 'masjidos' ), [ 'status' => 400 ] );
+		}
+		if ( empty( $data['start_time'] ) ) {
+			return new WP_Error( 'itmms_event_start_time', __( 'Event start time is required.', 'masjidos' ), [ 'status' => 400 ] );
+		}
+		if ( ! empty( $data['end_time'] ) && $data['end_time'] < $data['start_time'] ) {
+			return new WP_Error( 'itmms_event_dates', __( 'The event end time must be after its start time.', 'masjidos' ), [ 'status' => 400 ] );
+		}
+
+		return true;
 	}
 
 	private static function table(): string {

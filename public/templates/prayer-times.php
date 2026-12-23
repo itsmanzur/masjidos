@@ -59,12 +59,11 @@ defined( 'ABSPATH' ) || exit;
 						<?php echo esc_html( $itmms_prayer_label ); ?>
 					</span>
 					<?php if ( $show_iqamah_column ) : ?>
-						<span class="itmms-public-prayer__iqamah">
-							<?php if ( ! $itmms_is_extra && ! empty( $itmms_prayer['iqamah'] ) ) : ?>
+						<?php // No whitespace when empty, so the :empty style can hide the box. ?>
+						<span class="itmms-public-prayer__iqamah"><?php if ( ! $itmms_is_extra && ! empty( $itmms_prayer['iqamah'] ) ) : ?>
 								<small><?php echo esc_html( $labels['iqamah'] ); ?></small>
 								<b><?php echo esc_html( ITMMS_Hijri::format_clock( (string) $itmms_prayer['iqamah'], $language ) ); ?></b>
-							<?php endif; ?>
-						</span>
+						<?php endif; ?></span>
 					<?php endif; ?>
 					<span class="itmms-public-prayer__time">
 						<time><?php echo esc_html( $itmms_prayer_clock ); ?></time>

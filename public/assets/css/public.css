@@ -519,6 +519,19 @@
 	font-size: 16px;
 }
 
+.itmms-public-prayer-lock__badge {
+	display: inline-block;
+	margin-inline-start: 6px;
+	padding: 1px 8px;
+	border-radius: 999px;
+	background: #f6ecd0;
+	color: #6b4e0b;
+	font-size: 11px;
+	font-weight: 700;
+	line-height: 1.6;
+	vertical-align: middle;
+}
+
 .itmms-public-prayer-lock p {
 	margin-top: 6px;
 	color: var(--itmms-public-muted, #667085);
@@ -2343,6 +2356,110 @@
 	line-height: 1.55;
 }
 
+/* Cards: light header and a responsive grid, coloured by notice type. */
+.itmms-public-announcements--cards .itmms-public-announcements__header {
+	align-items: center;
+	padding: 0 2px 16px;
+	border: 0;
+	border-radius: 0;
+	background: none;
+	color: var(--itmms-notice-text);
+}
+
+.itmms-public-announcements--cards .itmms-public-announcements__header::after {
+	display: none;
+}
+
+.itmms-public-announcements--cards .itmms-public-announcements__eyebrow {
+	color: var(--itmms-notice-muted);
+}
+
+.itmms-public-announcements--cards .itmms-public-announcements__header h2 {
+	color: var(--itmms-notice-text);
+}
+
+.itmms-public-announcements--cards .itmms-public-announcements__header > b {
+	padding: 6px 12px;
+	border-color: transparent;
+	background: #e8f3ef;
+	color: #134e42;
+	font-size: 12px;
+}
+
+.itmms-public-announcements--cards .itmms-public-announcements__list {
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+	gap: 16px;
+	padding: 0;
+	border: 0;
+	background: none;
+}
+
+.itmms-public-announcements--cards .itmms-public-announcements__item {
+	--itmms-card-tint: #e8f3ef;
+	--itmms-card-ink: #134e42;
+	padding: 20px;
+	border-radius: 14px;
+	transition: border-color 0.18s ease, box-shadow 0.18s ease, transform 0.18s ease;
+}
+
+.itmms-public-announcements--cards .itmms-public-announcements__item--urgent {
+	--itmms-card-tint: #fdecea;
+	--itmms-card-ink: #a5271b;
+	border-color: #f5cdc8;
+}
+
+.itmms-public-announcements--cards .itmms-public-announcements__item--jumuah {
+	--itmms-card-tint: #f8efd6;
+	--itmms-card-ink: #6b4e0b;
+}
+
+.itmms-public-announcements--cards .itmms-public-announcements__item::before {
+	display: none;
+}
+
+.itmms-public-announcements--cards .itmms-public-announcements__item:hover {
+	border-color: var(--itmms-card-ink);
+	box-shadow: 0 10px 24px rgba(16, 48, 40, 0.1);
+	transform: translateY(-2px);
+}
+
+.itmms-public-announcements--cards .itmms-public-announcements__item-head span {
+	padding: 4px 11px;
+	border-radius: 99px;
+	background: var(--itmms-card-tint);
+	color: var(--itmms-card-ink);
+	font-size: 12px;
+	font-weight: 700;
+	line-height: 1.4;
+	text-transform: none;
+}
+
+.itmms-public-announcements--cards .itmms-public-announcements__item-head time {
+	font-size: 12px;
+	font-weight: 500;
+}
+
+.itmms-public-announcements--cards .itmms-public-announcements__item h3 {
+	margin-top: 14px;
+	color: var(--itmms-notice-text);
+	font-size: 18px;
+	line-height: 1.4;
+}
+
+.itmms-public-announcements--cards .itmms-public-announcements__item p {
+	margin-top: 8px;
+	font-size: 14px;
+	line-height: 1.65;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.itmms-public-announcements--cards .itmms-public-announcements__item,
+	.itmms-public-announcements--cards .itmms-public-announcements__item:hover {
+		transform: none;
+		transition: none;
+	}
+}
+
 .itmms-public-announcements--ticker {
 	display: grid;
 	grid-template-columns: auto minmax(0, 1fr);
@@ -2467,7 +2584,8 @@
 }
 
 @container itmms-notices (max-width: 520px) {
-	.itmms-public-announcements__header {
+	.itmms-public-announcements__header,
+	.itmms-public-announcements--cards .itmms-public-announcements__header {
 		align-items: flex-start;
 		flex-direction: column;
 	}

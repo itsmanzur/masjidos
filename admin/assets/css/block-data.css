@@ -1,0 +1,457 @@
+/* Masjid information editing inside the block editor. */
+.itmms-data-canvas,
+.itmms-data-panel,
+.itmms-block-panel {
+	--itmms-line: #d5dfdb;
+	--itmms-line-hover: #9db8af;
+	--itmms-green: #0f6b56;
+	--itmms-ring: 0 0 0 3px rgba(15, 107, 86, 0.16);
+	--wp-components-color-accent: #0f6b56;
+	--wp-components-color-accent-darker-10: #0c5746;
+	--wp-components-color-accent-darker-20: #094336;
+}
+
+.itmms-data-canvas {
+	padding: 20px;
+	border: 1px solid var(--itmms-line);
+	border-radius: 12px;
+	background: #fff;
+	color: #1e1e1e;
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans Bengali", "Nirmala UI", Tahoma, sans-serif;
+	font-size: 14px;
+	line-height: 1.5;
+}
+
+.itmms-data-canvas *,
+.itmms-data-panel .itmms-data-prayer *,
+.itmms-data-panel .itmms-data-field * {
+	box-sizing: border-box;
+}
+
+.itmms-data-canvas > * + *,
+.itmms-data-list > * + *,
+.itmms-data-item > * + *,
+.itmms-data-panel .itmms-data-prayers + *,
+.itmms-data-panel .itmms-data-grid + *,
+.itmms-data-panel .itmms-data-item + * {
+	margin-top: 14px;
+}
+
+.itmms-data-canvas__title {
+	font-size: 20px;
+	font-weight: 600;
+}
+
+.itmms-data-canvas .itmms-data-prayers,
+.itmms-data-canvas .itmms-data-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(168px, 1fr));
+	gap: 12px;
+}
+
+.itmms-data-canvas .is-wide {
+	grid-column: 1 / -1;
+}
+
+.itmms-data-prayer {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+	padding: 14px;
+	border: 1px solid var(--itmms-line);
+	border-radius: 10px;
+	background: #f8fbfa;
+}
+
+.itmms-data-prayer__head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: 2px 8px;
+}
+
+.itmms-data-canvas .itmms-data-prayer__head {
+	flex-direction: column;
+}
+
+.itmms-data-prayer__head strong {
+	font-size: 14px;
+}
+
+.itmms-data-prayer__head .itmms-data-muted {
+	font-size: 12px;
+}
+
+.itmms-data-panel .itmms-data-prayers,
+.itmms-data-panel .itmms-data-grid {
+	display: flex;
+	flex-direction: column;
+	gap: 14px;
+}
+
+.itmms-data-item {
+	min-width: 0;
+	margin: 0;
+	padding: 14px;
+	border: 1px solid var(--itmms-line);
+	border-radius: 10px;
+}
+
+.itmms-data-item > legend {
+	padding: 0 6px;
+	font-weight: 600;
+}
+
+.itmms-data-item__head,
+.itmms-data-item.is-deleted {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px;
+}
+
+.itmms-data-item__head .components-button {
+	height: auto;
+	min-height: 32px;
+	font-weight: 600;
+	text-align: start;
+	white-space: normal;
+}
+
+.itmms-data-item__head:empty {
+	display: none;
+}
+
+.itmms-data-badge {
+	flex: none;
+	padding: 1px 8px;
+	border-radius: 10px;
+	background: #e6ebe9;
+	color: #2c3b36;
+	font-size: 12px;
+}
+
+.itmms-data-field {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	min-width: 0;
+	font-size: 13px;
+}
+
+.itmms-data-field small {
+	color: #8a2424;
+	font-size: 12px;
+}
+
+.itmms-data-canvas .itmms-data-field > input,
+.itmms-data-canvas .itmms-data-field > select,
+.itmms-data-canvas .itmms-data-field > textarea {
+	width: 100%;
+	min-height: 40px;
+	margin: 0;
+	padding: 6px 10px;
+	border: 1px solid var(--itmms-line);
+	border-radius: 8px;
+	box-shadow: none;
+	background: #fff;
+	color: #1e1e1e;
+	font: inherit;
+	font-size: 15px;
+}
+
+.itmms-data-canvas .itmms-data-field > input:hover,
+.itmms-data-canvas .itmms-data-field > select:hover,
+.itmms-data-canvas .itmms-data-field > textarea:hover {
+	border-color: var(--itmms-line-hover);
+}
+
+.itmms-data-canvas .itmms-data-field > input:focus,
+.itmms-data-canvas .itmms-data-field > select:focus,
+.itmms-data-canvas .itmms-data-field > textarea:focus {
+	border-color: var(--itmms-green);
+	outline: 2px solid transparent;
+	box-shadow: var(--itmms-ring);
+}
+
+/* Space above each card; the card itself resets the fieldset margin. */
+* + .itmms-data-item.itmms-data-item {
+	margin-top: 14px;
+}
+
+/* Hour, minute and AM/PM in one box. */
+.itmms-data-time {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 6px;
+	min-height: 40px;
+	padding: 3px 3px 3px 8px;
+	border: 1px solid var(--itmms-line);
+	border-radius: 8px;
+	background: #fff;
+}
+
+.itmms-data-time:hover {
+	border-color: var(--itmms-line-hover);
+}
+
+.itmms-data-time:focus-within {
+	border-color: var(--itmms-green);
+	box-shadow: var(--itmms-ring);
+}
+
+.itmms-data-time__clock {
+	display: inline-flex;
+	align-items: center;
+	color: #0f5a48;
+	font-size: 16px;
+	font-weight: 600;
+}
+
+.itmms-data-field .itmms-data-time input,
+.itmms-data-field .itmms-data-time input:focus {
+	width: 28px;
+	min-height: 30px;
+	padding: 0;
+	border: 0;
+	border-radius: 5px;
+	background: transparent;
+	box-shadow: none;
+	color: inherit;
+	font: inherit;
+	font-variant-numeric: tabular-nums;
+	text-align: center;
+}
+
+.itmms-data-field .itmms-data-time input:focus {
+	background: #e3f1ec;
+}
+
+.itmms-data-time__period {
+	display: inline-flex;
+	flex: none;
+	padding: 2px;
+	border-radius: 6px;
+	background: #edf3f1;
+}
+
+.itmms-data-time__period button {
+	min-width: 32px;
+	margin: 0;
+	padding: 5px 6px;
+	border: 0;
+	border-radius: 5px;
+	background: transparent;
+	color: #50605a;
+	font: inherit;
+	font-size: 12px;
+	font-weight: 600;
+	line-height: 1.5;
+	cursor: pointer;
+}
+
+.itmms-data-time__period button[aria-pressed="true"] {
+	background: var(--itmms-green);
+	color: #fff;
+}
+
+.itmms-data-time__period button:focus-visible {
+	outline: 2px solid var(--itmms-green);
+	outline-offset: 1px;
+}
+
+/* Five prayers in one row leave little space per card. */
+.itmms-data-canvas .itmms-data-time {
+	gap: 2px;
+	padding-left: 4px;
+}
+
+.itmms-data-canvas .itmms-data-field .itmms-data-time input {
+	width: 24px;
+}
+
+.itmms-data-canvas .itmms-data-time__period button {
+	min-width: 28px;
+	padding: 5px 4px;
+}
+
+/* WordPress controls in the sidebar: same soft border and focus ring. */
+.itmms-data-panel .components-text-control__input,
+.itmms-data-panel .components-textarea-control__input,
+.itmms-block-panel .components-text-control__input,
+.itmms-block-panel .components-textarea-control__input {
+	border-color: var(--itmms-line) !important;
+	border-radius: 8px !important;
+	box-shadow: none !important;
+}
+
+.itmms-data-panel .components-input-control__container,
+.itmms-block-panel .components-input-control__container {
+	border-radius: 8px;
+}
+
+.itmms-data-panel .components-input-control__backdrop,
+.itmms-block-panel .components-input-control__backdrop {
+	border-color: var(--itmms-line) !important;
+	border-radius: 8px !important;
+	box-shadow: none !important;
+}
+
+.itmms-data-panel .components-text-control__input:hover,
+.itmms-data-panel .components-textarea-control__input:hover,
+.itmms-data-panel .components-input-control__container:hover .components-input-control__backdrop,
+.itmms-block-panel .components-text-control__input:hover,
+.itmms-block-panel .components-textarea-control__input:hover,
+.itmms-block-panel .components-input-control__container:hover .components-input-control__backdrop {
+	border-color: var(--itmms-line-hover) !important;
+}
+
+.itmms-data-panel .components-text-control__input:focus,
+.itmms-data-panel .components-textarea-control__input:focus,
+.itmms-data-panel .components-input-control__container:focus-within .components-input-control__backdrop,
+.itmms-block-panel .components-text-control__input:focus,
+.itmms-block-panel .components-textarea-control__input:focus,
+.itmms-block-panel .components-input-control__container:focus-within .components-input-control__backdrop {
+	border-color: var(--itmms-green) !important;
+	box-shadow: var(--itmms-ring) !important;
+}
+
+/* Block settings: the same distance between all fields, whatever their type. */
+.itmms-block-panel > .components-base-control,
+.itmms-block-panel > .itmms-data-select {
+	margin: 0 0 18px !important;
+}
+
+.itmms-block-panel > .components-toggle-control {
+	margin-bottom: 14px !important;
+}
+
+.itmms-block-panel > :last-child {
+	margin-bottom: 0 !important;
+}
+
+.itmms-block-panel > .components-base-control > .components-base-control__field {
+	margin-bottom: 0;
+}
+
+/* Open list of a select. */
+.itmms-data-select [role="listbox"] {
+	padding: 4px;
+	border: 1px solid var(--itmms-line) !important;
+	border-radius: 10px !important;
+	box-shadow: 0 8px 24px rgba(16, 48, 40, 0.14) !important;
+}
+
+.itmms-data-select [role="option"] {
+	border-radius: 6px;
+}
+
+.itmms-data-select [role="option"][data-active-item],
+.itmms-data-select [role="option"]:hover {
+	background: #e8f3ef;
+}
+
+.itmms-data-select [role="option"][aria-selected="true"] {
+	color: var(--itmms-green);
+	font-weight: 600;
+}
+
+/* Pro badge next to an option name. */
+.itmms-data-select .components-custom-select-control__item-hint,
+.itmms-data-select .components-custom-select-control__hint {
+	flex: none;
+	margin-inline-start: 8px;
+	padding: 1px 8px;
+	border-radius: 999px;
+	background: #f6ecd0;
+	color: #6b4e0b;
+	font-size: 11px;
+	font-weight: 700;
+	line-height: 1.6;
+}
+
+/* Sidebar labels: calm and equal in every field. */
+.itmms-data-panel .components-base-control__label,
+.itmms-data-panel .components-input-control__label,
+.itmms-data-panel .itmms-data-select label,
+.itmms-data-panel .itmms-data-select span[id],
+.itmms-data-panel .itmms-data-image__label,
+.itmms-data-panel .itmms-data-field > span,
+.itmms-block-panel .components-base-control__label,
+.itmms-block-panel .components-input-control__label {
+	color: #3c4a45;
+	font-size: 12px;
+	font-weight: 500;
+	line-height: 1.5;
+	text-transform: none;
+}
+
+.itmms-data-canvas .itmms-data-prayer .itmms-data-field > input {
+	color: #0f5a48;
+	font-size: 18px;
+	font-weight: 600;
+}
+
+.itmms-data-muted {
+	color: #50575e;
+}
+
+.itmms-data-note {
+	margin: 0 0 14px;
+	padding: 10px 12px;
+	border-radius: 8px;
+	background: #f0f7f5;
+	color: #154c3f;
+	font-size: 13px;
+}
+
+.itmms-data-note.is-warning {
+	background: #fff4e5;
+	color: #6b3d00;
+}
+
+.itmms-data-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.itmms-data-image__label {
+	display: block;
+	margin-bottom: 6px;
+}
+
+.itmms-data-image img {
+	display: block;
+	max-width: 100%;
+	max-height: 140px;
+	margin-bottom: 8px;
+	border-radius: 8px;
+}
+
+.itmms-data-canvas .components-button,
+.itmms-data-panel .components-button:not(.components-panel__body-toggle):not(.is-link) {
+	border-radius: 8px;
+}
+
+.itmms-data-canvas .components-button.is-secondary:not(:focus):not(:hover),
+.itmms-data-panel .components-button.is-secondary:not(:focus):not(:hover) {
+	border-color: var(--itmms-line-hover);
+}
+
+.itmms-data-panel .itmms-data-save {
+	position: sticky;
+	z-index: 1;
+	bottom: 0;
+	margin: 16px -16px -16px;
+	padding: 12px 16px;
+	border-top: 1px solid var(--itmms-line);
+	background: #fff;
+}
+
+.itmms-data-save .components-button {
+	justify-content: center;
+	width: 100%;
+}

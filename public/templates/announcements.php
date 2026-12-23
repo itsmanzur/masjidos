@@ -1,6 +1,6 @@
 <?php
 /**
- * Template for active announcements list / ticker / banner / popup widget.
+ * Template for active announcements list / cards / ticker / banner / popup widget.
  *
  * @package MasjidOS
  */
@@ -19,7 +19,7 @@ if ( class_exists( 'ITMMS_Hijri' ) ) {
 }
 
 $itmms_ramadan_class = $itmms_is_ramadan ? 'is-ramadan' : '';
-$design = in_array( $design, [ 'ticker', 'banner', 'popup', 'list' ], true ) ? $design : 'list';
+$design = in_array( $design, [ 'ticker', 'banner', 'popup', 'cards', 'list' ], true ) ? $design : 'list';
 $itmms_editor_preview = method_exists( $this, 'is_editor_preview' ) && $this->is_editor_preview();
 
 $itmms_active_label = 1 === count( $notices )
@@ -113,8 +113,8 @@ $itmms_active_label = 1 === count( $notices )
 	</section>
 
 <?php else : ?>
-	<!-- DEFAULT LIST STYLE -->
-	<section class="itmms-public-announcements itmms-public-announcements--list <?php echo esc_attr( $itmms_ramadan_class ); ?> itmms-public-announcements--lang-<?php echo esc_attr( $language ); ?>">
+	<!-- LIST (DEFAULT) AND CARDS STYLE -->
+	<section class="itmms-public-announcements itmms-public-announcements--<?php echo esc_attr( $design ); ?> <?php echo esc_attr( $itmms_ramadan_class ); ?> itmms-public-announcements--lang-<?php echo esc_attr( $language ); ?>">
 		<header class="itmms-public-announcements__header">
 			<div>
 				<span class="itmms-public-announcements__eyebrow"><?php echo esc_html( $location ?: get_bloginfo( 'name' ) ); ?> <?php echo $this->render_admin_quick_edit( 'admin.php?page=masjidos#announcements', $language ); ?></span>

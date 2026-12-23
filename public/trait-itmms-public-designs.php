@@ -30,6 +30,11 @@ trait ITMMS_Public_Designs {
 				'tier'        => 'free',
 				'description' => __( 'Narrow prayer table for sidebars and smaller sections.', 'masjidos' ),
 			],
+			'minimal' => [
+				'label'       => __( 'Sakinah', 'masjidos' ),
+				'tier'        => 'pro',
+				'description' => __( 'Available in MasjidOS Pro.', 'masjidos' ),
+			],
 			'premium-card' => [
 				'label'       => __( 'Premium Card', 'masjidos' ),
 				'tier'        => 'pro',
@@ -152,6 +157,11 @@ trait ITMMS_Public_Designs {
 				'tier'        => 'free',
 				'description' => __( 'Readable public notice board.', 'masjidos' ),
 			],
+			'cards' => [
+				'label'       => __( 'Notice Cards', 'masjidos' ),
+				'tier'        => 'free',
+				'description' => __( 'Responsive card grid, coloured by notice type.', 'masjidos' ),
+			],
 			'ticker' => [
 				'label'       => __( 'Notice Ticker', 'masjidos' ),
 				'tier'        => 'free',
@@ -249,7 +259,7 @@ trait ITMMS_Public_Designs {
 		}
 
 		return '<div class="itmms-public-prayer-lock">' .
-			'<strong>' . esc_html( $label ) . '</strong>' .
+			'<strong>' . esc_html( $label ) . ' <span class="itmms-public-prayer-lock__badge">Pro</span></strong>' .
 			'<p>' . esc_html( $message ) . '</p>' .
 			'<code>' . esc_html( $shortcode ) . '</code>' .
 			$cta .

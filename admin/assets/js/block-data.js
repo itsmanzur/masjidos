@@ -1,0 +1,726 @@
+/**
+ * Edit masjid information (Iqamah, Jumuah, notices, events) inside the block editor.
+ *
+ * Each module is one record in the core data store. That way WordPress itself
+ * tracks unsaved changes, undo, the leave-page warning, and the save panel.
+ */
+( function ( wp ) {
+	'use strict';
+
+	var el = wp.element.createElement;
+	var useState = wp.element.useState;
+	var useEffect = wp.element.useEffect;
+	var useRef = wp.element.useRef;
+	var useSelect = wp.data.useSelect;
+	var useDispatch = wp.data.useDispatch;
+	var components = wp.components;
+	var MediaUpload = wp.blockEditor.MediaUpload;
+	var MediaUploadCheck = wp.blockEditor.MediaUploadCheck;
+	var __ = wp.i18n.__;
+	var sprintf = wp.i18n.sprintf;
+
+	var KIND = 'masjidos';
+	var NAME = 'editor-data';
+	var newItemCount = 0;
+
+	var titles = {
+		iqamah: __( 'Iqamah times', 'masjidos' ),
+		jumuah: __( 'Jumuah information', 'masjidos' ),
+		announcements: __( 'Notices', 'masjidos' ),
+		events: __( 'Events', 'masjidos' )
+	};
+
+	var prayers = [
+		[ 'fajr', __( 'Fajr', 'masjidos' ) ],
+		[ 'dhuhr', __( 'Dhuhr', 'masjidos' ) ],
+		[ 'asr', __( 'Asr', 'masjidos' ) ],
+		[ 'maghrib', __( 'Maghrib', 'masjidos' ) ],
+		[ 'isha', __( 'Isha', 'masjidos' ) ]
+	];
+
+	wp.data.dispatch( 'core' ).addEntities( [ {
+		kind: KIND,
+		name: NAME,
+		label: __( 'Masjid information (whole site)', 'masjidos' ),
+		baseURL: '/masjidos/v1/editor-data',
+		key: 'id',
+		getTitle: function ( record ) {
+			return titles[ record && record.id ] || '';
+		}
+	} ] );
+
+	function canEdit( id ) {
+		var permissions = ( window.itmmsBlockData || {} ).canEditData || {};
+		return !! permissions[ id ];
+	}
+
+	function useSiteData( id ) {
+		var state = useSelect( function ( select ) {
+			var core = select( 'core' );
+			var record = core.getEntityRecord( KIND, NAME, id );
+			return {
+				record: record ? core.getEditedEntityRecord( KIND, NAME, id ) : null,
+				failed: ! record && ( core.hasFinishedResolution( 'getEntityRecord', [ KIND, NAME, id ] ) || core.hasResolutionFailed( 'getEntityRecord', [ KIND, NAME, id ] ) ),
+				dirty: core.hasEditsForEntityRecord( KIND, NAME, id ),
+				saving: core.isSavingEntityRecord( KIND, NAME, id ),
+				error: core.getLastEntitySaveError( KIND, NAME, id )
+			};
+		}, [ id ] );
+		var core = useDispatch( 'core' );
+
+		return Object.assign( {}, state, {
+			edit: function ( edits ) {
+				core.editEntityRecord( KIND, NAME, id, edits );
+			},
+			save: function () {
+				core.saveEditedEntityRecord( KIND, NAME, id );
+			}
+		} );
+	}
+
+	/* Time field: hour, minute and AM/PM in one box, the same in every browser. */
+
+	function pad( number ) {
+		return ( '0' + number ).slice( -2 );
+	}
+
+	function toClock( total ) {
+		total = ( total % 1440 + 1440 ) % 1440;
+		return pad( Math.floor( total / 60 ) ) + ':' + pad( total % 60 );
+	}
+
+	function parseClock( value ) {
+		var match = /^(\d{2}):(\d{2})/.exec( value || '' );
+		return match ? Number( match[ 1 ] ) * 60 + Number( match[ 2 ] ) : null;
+	}
+
+	// Accepts Bengali and Arabic digits as well.
+	function toDigits( text ) {
+		return String( text ).replace( /[০-৯]/g, function ( digit ) {
+			return digit.charCodeAt( 0 ) - 0x09E6;
+		} ).replace( /[٠-٩]/g, function ( digit ) {
+			return digit.charCodeAt( 0 ) - 0x0660;
+		} ).replace( /\D/g, '' ).slice( 0, 2 );
+	}
+
+	function TimeField( props ) {
+		var total = parseClock( props.value );
+		var draftState = useState( null );
+		var draft = draftState[ 0 ];
+		var setDraft = draftState[ 1 ];
+		var periodState = useState( !! props.morning );
+		var isMorning = null === total ? periodState[ 0 ] : total < 720;
+		var shown = draft || {
+			hour: null === total ? '' : pad( Math.floor( total / 60 ) % 12 || 12 ),
+			minute: null === total ? '' : pad( total % 60 )
+		};
+
+		function commit( next, morning ) {
+			var hour = Number( next.hour );
+			var minute = Number( next.minute || 0 );
+			if ( '' === next.hour || hour > 23 || minute > 59 || ( 0 === hour && 2 > next.hour.length ) ) {
+				return;
+			}
+			// 13–23 and 00 can only be 24-hour input.
+			if ( hour >= 1 && hour <= 12 ) {
+				hour = hour % 12 + ( morning ? 0 : 12 );
+			}
+			props.onChange( toClock( hour * 60 + minute ) );
+		}
+
+		function part( name, label ) {
+			return el( 'input', {
+				type: 'text',
+				inputMode: 'numeric',
+				autoComplete: 'off',
+				'aria-label': label,
+				placeholder: '--',
+				value: shown[ name ],
+				onFocus: function ( event ) {
+					setDraft( shown );
+					event.target.select();
+				},
+				onChange: function ( event ) {
+					var next = Object.assign( {}, shown );
+					next[ name ] = toDigits( event.target.value );
+					setDraft( next );
+					commit( next, isMorning );
+				},
+				onBlur: function () {
+					if ( draft && '' === draft.hour && null !== total ) {
+						props.onChange( '' );
+					}
+					setDraft( null );
+				},
+				onKeyDown: function ( event ) {
+					var direction = 'ArrowUp' === event.key ? 1 : ( 'ArrowDown' === event.key ? -1 : 0 );
+					if ( ! direction || null === total ) {
+						return;
+					}
+					event.preventDefault();
+					setDraft( null );
+					props.onChange( toClock( total + direction * ( 'hour' === name ? 60 : 1 ) ) );
+				}
+			} );
+		}
+
+		function period( morning, label ) {
+			return el( 'button', {
+				type: 'button',
+				'aria-pressed': isMorning === morning,
+				onClick: function () {
+					periodState[ 1 ]( morning );
+					if ( null !== total && isMorning !== morning ) {
+						props.onChange( toClock( total + 720 ) );
+					}
+				}
+			}, label );
+		}
+
+		return el( 'div', { className: 'itmms-data-field' + ( props.wide ? ' is-wide' : '' ), role: 'group', 'aria-label': props.label },
+			el( 'span', { 'aria-hidden': true }, props.label ),
+			el( 'div', { className: 'itmms-data-time' },
+				el( 'span', { className: 'itmms-data-time__clock', dir: 'ltr' },
+					part( 'hour', __( 'Hour', 'masjidos' ) ),
+					el( 'span', { 'aria-hidden': true }, ':' ),
+					part( 'minute', __( 'Minute', 'masjidos' ) )
+				),
+				el( 'span', { className: 'itmms-data-time__period' },
+					period( true, __( 'AM', 'masjidos' ) ),
+					period( false, __( 'PM', 'masjidos' ) )
+				)
+			)
+		);
+	}
+
+	/**
+	 * Select with a list that can be styled. An option with `pro: true` gets a Pro badge.
+	 */
+	function Select( props ) {
+		var choices = props.options.map( function ( option ) {
+			return { key: String( option.value ), name: option.label, hint: option.pro ? 'Pro' : undefined };
+		} );
+		var value = String( props.value );
+		return el( 'div', { className: 'itmms-data-select' },
+			el( components.CustomSelectControl, {
+				label: props.label,
+				options: choices,
+				value: choices.filter( function ( choice ) {
+					return choice.key === value;
+				} )[ 0 ] || choices[ 0 ],
+				showSelectedHint: true,
+				onChange: function ( change ) {
+					props.onChange( change.selectedItem.key );
+				},
+				__next40pxDefaultSize: true
+			} )
+		);
+	}
+
+	/* Fields: WordPress controls in the sidebar, plain inputs on the canvas. */
+
+	function field( ui, props ) {
+		var onCanvas = 'canvas' === ui;
+		var type = props.type || 'text';
+		var help = props.required && ! String( props.value || '' ).trim() ? __( 'Title is required.', 'masjidos' ) : props.help;
+
+		if ( 'time' === type ) {
+			return el( TimeField, Object.assign( {}, props, { key: props.key || props.label } ) );
+		}
+
+		if ( ! onCanvas ) {
+			var common = {
+				key: props.key || props.label,
+				label: props.label,
+				value: props.value,
+				help: help,
+				onChange: props.onChange,
+				__nextHasNoMarginBottom: true
+			};
+			if ( 'textarea' === type ) {
+				return el( components.TextareaControl, Object.assign( common, { rows: 3 } ) );
+			}
+			common.__next40pxDefaultSize = true;
+			if ( props.options ) {
+				return el( Select, { key: common.key, label: props.label, value: props.value, options: props.options, onChange: props.onChange } );
+			}
+			return el( components.TextControl, Object.assign( common, { type: type, min: props.min, max: props.max } ) );
+		}
+
+		var inputProps = {
+			value: props.value,
+			onChange: function ( event ) {
+				props.onChange( event.target.value );
+			}
+		};
+		var input;
+		if ( props.options ) {
+			input = el( 'select', inputProps, props.options.map( function ( option ) {
+				return el( 'option', { key: option.value, value: option.value }, option.label );
+			} ) );
+		} else if ( 'textarea' === type ) {
+			input = el( 'textarea', Object.assign( inputProps, { rows: 2 } ) );
+		} else {
+			input = el( 'input', Object.assign( inputProps, { type: type, min: props.min, max: props.max } ) );
+		}
+		return el( 'label', { key: props.key || props.label, className: 'itmms-data-field' + ( props.wide ? ' is-wide' : '' ) },
+			el( 'span', null, props.label ),
+			input,
+			help ? el( 'small', null, help ) : null
+		);
+	}
+
+	function imageField( label, url, onChange ) {
+		if ( ! MediaUpload || ! MediaUploadCheck ) {
+			return null;
+		}
+		return el( 'div', { key: label, className: 'itmms-data-image' },
+			el( 'span', { className: 'itmms-data-image__label' }, label ),
+			url ? el( 'img', { src: url, alt: '' } ) : null,
+			el( 'div', { className: 'itmms-data-actions' },
+				el( MediaUploadCheck, null,
+					el( MediaUpload, {
+						allowedTypes: [ 'image' ],
+						onSelect: function ( media ) {
+							onChange( media.url );
+						},
+						render: function ( upload ) {
+							return el( components.Button, { variant: 'secondary', onClick: upload.open },
+								url ? __( 'Change image', 'masjidos' ) : __( 'Choose image', 'masjidos' )
+							);
+						}
+					} )
+				),
+				url ? el( components.Button, { variant: 'tertiary', onClick: function () { onChange( '' ); } }, __( 'Remove image', 'masjidos' ) ) : null
+			)
+		);
+	}
+
+	/* Iqamah */
+
+	function clampMinutes( value ) {
+		return Math.max( 0, Math.min( 180, parseInt( value, 10 ) || 0 ) );
+	}
+
+	function shiftRule( rule, minutes ) {
+		if ( 'fixed' === rule.mode ) {
+			var total = parseClock( rule.time );
+			return null === total ? rule : Object.assign( {}, rule, { time: toClock( total + minutes ) } );
+		}
+		if ( 'after_azan' === rule.mode ) {
+			return Object.assign( {}, rule, { minutes: clampMinutes( rule.minutes + minutes ) } );
+		}
+		if ( 'before_sunrise' === rule.mode ) {
+			return Object.assign( {}, rule, { minutes: clampMinutes( rule.minutes - minutes ) } );
+		}
+		return rule;
+	}
+
+	function iqamahForm( ui, data ) {
+		var record = data.record;
+
+		function setRule( key, patch ) {
+			var next = Object.assign( {}, record.prayers );
+			next[ key ] = Object.assign( {}, next[ key ], patch );
+			data.edit( { prayers: next } );
+		}
+
+		function shiftAll( minutes ) {
+			var next = {};
+			prayers.forEach( function ( prayer ) {
+				next[ prayer[ 0 ] ] = shiftRule( record.prayers[ prayer[ 0 ] ], minutes );
+			} );
+			data.edit( { prayers: next } );
+		}
+
+		var rows = prayers.map( function ( prayer ) {
+			var key = prayer[ 0 ];
+			var rule = record.prayers[ key ];
+			var fields = [];
+
+			if ( 'sidebar' === ui ) {
+				fields.push( field( ui, {
+					key: 'mode',
+					label: __( 'How to set Iqamah', 'masjidos' ),
+					value: rule.mode,
+					options: [
+						{ label: __( 'Fixed time', 'masjidos' ), value: 'fixed' },
+						{ label: __( 'Minutes after Azan', 'masjidos' ), value: 'after_azan' }
+					].concat( 'fajr' === key ? [ { label: __( 'Minutes before sunrise', 'masjidos' ), value: 'before_sunrise' } ] : [] ).concat( [
+						{ label: __( 'Do not show', 'masjidos' ), value: 'none' }
+					] ),
+					onChange: function ( value ) { setRule( key, { mode: value } ); }
+				} ) );
+			}
+			if ( 'fixed' === rule.mode ) {
+				fields.push( field( ui, {
+					key: 'time',
+					label: __( 'Iqamah', 'masjidos' ),
+					type: 'time',
+					morning: 'fajr' === key,
+					value: rule.time,
+					onChange: function ( value ) { setRule( key, { time: value } ); }
+				} ) );
+			} else if ( 'none' !== rule.mode ) {
+				fields.push( field( ui, {
+					key: 'minutes',
+					label: 'before_sunrise' === rule.mode ? __( 'Minutes before sunrise', 'masjidos' ) : __( 'Minutes after Azan', 'masjidos' ),
+					type: 'number',
+					min: 0,
+					max: 180,
+					value: rule.minutes,
+					onChange: function ( value ) { setRule( key, { minutes: clampMinutes( value ) } ); }
+				} ) );
+			} else if ( 'canvas' === ui ) {
+				fields.push( el( 'small', { key: 'none' }, __( 'Iqamah is not shown', 'masjidos' ) ) );
+			}
+			if ( 'sidebar' === ui && 'after_azan' === rule.mode ) {
+				fields.push( field( ui, {
+					key: 'round',
+					label: __( 'Round Azan up to', 'masjidos' ),
+					value: String( rule.round ),
+					options: [
+						{ label: __( 'No rounding', 'masjidos' ), value: '0' },
+						{ label: __( '5 minutes', 'masjidos' ), value: '5' },
+						{ label: __( '10 minutes', 'masjidos' ), value: '10' },
+						{ label: __( '15 minutes', 'masjidos' ), value: '15' }
+					],
+					onChange: function ( value ) { setRule( key, { round: Number( value ) } ); }
+				} ) );
+			}
+
+			return el( 'div', { key: key, className: 'itmms-data-prayer' },
+				el( 'div', { className: 'itmms-data-prayer__head' },
+					el( 'strong', null, prayer[ 1 ] ),
+					record.azan[ key ] ? el( 'span', { className: 'itmms-data-muted' },
+						/* translators: %s: Azan time. */
+						sprintf( __( 'Azan %s', 'masjidos' ), record.azan[ key ] )
+					) : null
+				),
+				fields
+			);
+		} );
+
+		return [
+			record.timetable_iqamah.length ? el( 'p', { key: 'timetable', className: 'itmms-data-note is-warning' },
+				sprintf(
+					/* translators: %s: comma-separated prayer names. */
+					__( 'Today these prayers use the imported timetable, not the times below: %s. Change them in the MasjidOS timetable.', 'masjidos' ),
+					prayers.filter( function ( prayer ) {
+						return record.timetable_iqamah.indexOf( prayer[ 0 ] ) !== -1;
+					} ).map( function ( prayer ) { return prayer[ 1 ]; } ).join( ', ' )
+				)
+			) : null,
+			el( 'div', { key: 'rows', className: 'itmms-data-prayers' }, rows ),
+			el( 'div', { key: 'shift', className: 'itmms-data-actions' },
+				el( components.Button, { variant: 'secondary', onClick: function () { shiftAll( 5 ); } }, __( 'All 5 minutes later', 'masjidos' ) ),
+				el( components.Button, { variant: 'secondary', onClick: function () { shiftAll( -5 ); } }, __( 'All 5 minutes earlier', 'masjidos' ) )
+			)
+		];
+	}
+
+	/* Jumuah */
+
+	function jumuahForm( ui, data ) {
+		var jumuah = data.record.jumuah;
+
+		function set( patch ) {
+			data.edit( { jumuah: Object.assign( {}, jumuah, patch ) } );
+		}
+		function setKhatib( patch ) {
+			set( { khatib: Object.assign( {}, jumuah.khatib, patch ) } );
+		}
+		function setSession( index, patch ) {
+			set( { sessions: jumuah.sessions.map( function ( session, position ) {
+				return position === index ? Object.assign( {}, session, patch ) : session;
+			} ) } );
+		}
+
+		return [
+			el( 'div', { key: 'main', className: 'itmms-data-grid' },
+				field( ui, { label: __( 'Khutbah topic', 'masjidos' ), value: jumuah.topic, wide: true, onChange: function ( value ) { set( { topic: value } ); } } ),
+				field( ui, { label: __( 'Khatib name', 'masjidos' ), value: jumuah.khatib.name, onChange: function ( value ) { setKhatib( { name: value } ); } } ),
+				field( ui, { label: __( 'Khutbah language', 'masjidos' ), value: jumuah.language, onChange: function ( value ) { set( { language: value } ); } } )
+			),
+			jumuah.sessions.map( function ( session, index ) {
+				return el( 'fieldset', { key: 'session-' + index, className: 'itmms-data-item' },
+					el( 'legend', null, session.label || sprintf(
+						/* translators: %d: Jumuah session number. */
+						__( 'Jumuah %d', 'masjidos' ), index + 1
+					) ),
+					el( 'div', { className: 'itmms-data-grid' },
+						'sidebar' === ui ? field( ui, { label: __( 'Session name', 'masjidos' ), value: session.label, onChange: function ( value ) { setSession( index, { label: value } ); } } ) : null,
+						field( ui, { label: __( 'Khutbah starts', 'masjidos' ), type: 'time', value: session.khutbah_time, onChange: function ( value ) { setSession( index, { khutbah_time: value } ); } } ),
+						field( ui, { label: __( 'Jamaat', 'masjidos' ), type: 'time', value: session.jamaat_time, onChange: function ( value ) { setSession( index, { jamaat_time: value } ); } } )
+					),
+					index > 0 ? el( components.Button, {
+						variant: 'tertiary',
+						isDestructive: true,
+						onClick: function () {
+							set( { sessions: jumuah.sessions.filter( function ( unused, position ) { return position !== index; } ) } );
+						}
+					}, __( 'Remove session', 'masjidos' ) ) : null
+				);
+			} ),
+			jumuah.sessions.length < 3 ? el( components.Button, {
+				key: 'add',
+				variant: 'secondary',
+				onClick: function () {
+					set( { sessions: jumuah.sessions.concat( [ {
+						/* translators: %d: Jumuah session number. */
+						label: sprintf( __( 'Jumuah %d', 'masjidos' ), jumuah.sessions.length + 1 ),
+						khutbah_time: '',
+						jamaat_time: ''
+					} ] ) } );
+				}
+			}, __( 'Add another Jumuah', 'masjidos' ) ) : null,
+			el( 'div', { key: 'more', className: 'itmms-data-grid' },
+				field( ui, { label: __( 'Note for visitors', 'masjidos' ), type: 'textarea', wide: true, value: jumuah.notice, onChange: function ( value ) { set( { notice: value } ); } } ),
+				'sidebar' === ui ? field( ui, { label: __( 'About the khatib', 'masjidos' ), type: 'textarea', value: jumuah.khatib.bio, onChange: function ( value ) { setKhatib( { bio: value } ); } } ) : null,
+				'sidebar' === ui ? imageField( __( 'Khatib photo', 'masjidos' ), jumuah.khatib.image_url, function ( url ) { setKhatib( { image_url: url } ); } ) : null
+			)
+		];
+	}
+
+	/* Notices and events */
+
+	function toInputDate( value ) {
+		return String( value || '' ).slice( 0, 16 ).replace( ' ', 'T' );
+	}
+
+	function defaultStart() {
+		var date = new Date( Date.now() + 86400000 );
+		date.setHours( 18, 0, 0, 0 );
+		return new Date( date.getTime() - date.getTimezoneOffset() * 60000 ).toISOString().slice( 0, 16 );
+	}
+
+	var lists = {
+		announcements: {
+			add: __( 'Add notice', 'masjidos' ),
+			empty: __( 'No notices yet.', 'masjidos' ),
+			create: function () {
+				return { title: '', content: '', announcement_type: 'general', priority: 0, start_date: '', end_date: '', is_active: true };
+			},
+			fields: function ( ui, item, set ) {
+				return [
+					field( ui, { label: __( 'Title', 'masjidos' ), value: item.title, required: true, wide: true, onChange: function ( value ) { set( { title: value } ); } } ),
+					field( ui, { label: __( 'Details', 'masjidos' ), type: 'textarea', value: item.content, wide: true, onChange: function ( value ) { set( { content: value } ); } } ),
+					field( ui, {
+						label: __( 'Type', 'masjidos' ),
+						value: item.announcement_type,
+						options: [
+							{ label: __( 'General', 'masjidos' ), value: 'general' },
+							{ label: __( 'Urgent', 'masjidos' ), value: 'urgent' },
+							{ label: __( 'Jumuah', 'masjidos' ), value: 'jumuah' }
+						],
+						onChange: function ( value ) { set( { announcement_type: value } ); }
+					} )
+				].concat( 'sidebar' !== ui ? [] : [
+					field( ui, { label: __( 'Show from', 'masjidos' ), type: 'datetime-local', value: toInputDate( item.start_date ), help: __( 'Leave empty to show it now.', 'masjidos' ), onChange: function ( value ) { set( { start_date: value } ); } } ),
+					field( ui, { label: __( 'Show until', 'masjidos' ), type: 'datetime-local', value: toInputDate( item.end_date ), help: __( 'Leave empty for no end date.', 'masjidos' ), onChange: function ( value ) { set( { end_date: value } ); } } ),
+					field( ui, { label: __( 'Priority (0–10)', 'masjidos' ), type: 'number', min: 0, max: 10, value: item.priority, onChange: function ( value ) { set( { priority: Math.max( 0, Math.min( 10, parseInt( value, 10 ) || 0 ) ) } ); } } ),
+					el( components.ToggleControl, { key: 'active', label: __( 'Show on the website', 'masjidos' ), checked: !! item.is_active, __nextHasNoMarginBottom: true, onChange: function ( value ) { set( { is_active: value } ); } } )
+				] );
+			}
+		},
+		events: {
+			add: __( 'Add event', 'masjidos' ),
+			empty: __( 'No events yet. Islamic days and Jumuah are added automatically.', 'masjidos' ),
+			create: function () {
+				return { title: '', description: '', start_time: defaultStart(), end_time: '', location: '', image_url: '' };
+			},
+			fields: function ( ui, item, set ) {
+				return [
+					field( ui, { label: __( 'Title', 'masjidos' ), value: item.title, required: true, wide: true, onChange: function ( value ) { set( { title: value } ); } } ),
+					field( ui, { label: __( 'Starts', 'masjidos' ), type: 'datetime-local', value: toInputDate( item.start_time ), onChange: function ( value ) { set( { start_time: value } ); } } ),
+					field( ui, { label: __( 'Ends', 'masjidos' ), type: 'datetime-local', value: toInputDate( item.end_time ), onChange: function ( value ) { set( { end_time: value } ); } } ),
+					field( ui, { label: __( 'Location', 'masjidos' ), value: item.location, onChange: function ( value ) { set( { location: value } ); } } )
+				].concat( 'sidebar' !== ui ? [] : [
+					field( ui, { label: __( 'Details', 'masjidos' ), type: 'textarea', value: item.description, onChange: function ( value ) { set( { description: value } ); } } ),
+					imageField( __( 'Image', 'masjidos' ), item.image_url, function ( url ) { set( { image_url: url } ); } )
+				] );
+			}
+		}
+	};
+
+	var statusLabels = {
+		inactive: __( 'Hidden', 'masjidos' ),
+		scheduled: __( 'Scheduled', 'masjidos' ),
+		expired: __( 'Expired', 'masjidos' ),
+		upcoming: __( 'Upcoming', 'masjidos' ),
+		ongoing: __( 'Ongoing', 'masjidos' ),
+		past: __( 'Past', 'masjidos' )
+	};
+
+	function sameItem( first, second ) {
+		return Object.keys( first ).every( function ( key ) {
+			return first[ key ] === second[ key ];
+		} );
+	}
+
+	function ListForm( props ) {
+		var ui = props.ui;
+		var data = props.data;
+		var list = lists[ props.id ];
+		var openState = useState( null );
+		var open = openState[ 0 ];
+		var setOpen = openState[ 1 ];
+		var changes = data.record.changes;
+
+		// Replaces one entry in the change list, or drops it when nothing differs any more.
+		function change( id, next ) {
+			var found = false;
+			var updated = changes.map( function ( entry ) {
+				if ( entry.id !== id ) {
+					return entry;
+				}
+				found = true;
+				return next;
+			} );
+			if ( ! found ) {
+				updated.push( next );
+			}
+			data.edit( { changes: updated.filter( Boolean ) } );
+		}
+
+		var rows = changes.filter( function ( entry ) {
+			return 'string' === typeof entry.id;
+		} ).reverse().map( function ( entry ) {
+			return { item: entry, isNew: true };
+		} ).concat( data.record.items.map( function ( item ) {
+			var entry = changes.filter( function ( candidate ) {
+				return candidate.id === item.id;
+			} )[ 0 ];
+			return { item: entry || item, original: item };
+		} ) );
+
+		return el( 'div', { className: 'itmms-data-list' },
+			el( components.Button, {
+				variant: 'secondary',
+				onClick: function () {
+					var id = 'new-' + ( ++newItemCount );
+					change( id, Object.assign( { id: id }, list.create() ) );
+					setOpen( id );
+				}
+			}, list.add ),
+			rows.length ? null : el( 'p', { className: 'itmms-data-muted' }, list.empty ),
+			rows.map( function ( row ) {
+				var item = row.item;
+
+				if ( item.deleted ) {
+					return el( 'div', { key: item.id, className: 'itmms-data-item is-deleted' },
+						el( 'del', null, row.original.title ),
+						el( components.Button, { variant: 'link', onClick: function () { change( item.id, null ); } }, __( 'Undo delete', 'masjidos' ) )
+					);
+				}
+
+				function set( patch ) {
+					var next = Object.assign( {}, item, patch );
+					change( item.id, row.original && sameItem( row.original, next ) ? null : next );
+				}
+
+				var isOpen = 'canvas' === ui || open === item.id;
+				var status = row.isNew ? __( 'New', 'masjidos' ) : statusLabels[ item.status ];
+
+				return el( 'div', { key: item.id, className: 'itmms-data-item' },
+					el( 'div', { className: 'itmms-data-item__head' },
+						'sidebar' === ui ? el( components.Button, {
+							variant: 'link',
+							'aria-expanded': isOpen,
+							onClick: function () { setOpen( isOpen ? null : item.id ); }
+						}, item.title || __( '(no title)', 'masjidos' ) ) : null,
+						status ? el( 'span', { className: 'itmms-data-badge' }, status ) : null
+					),
+					isOpen ? el( 'div', { className: 'itmms-data-grid' }, list.fields( ui, item, set ) ) : null,
+					isOpen ? el( components.Button, {
+						variant: 'tertiary',
+						isDestructive: true,
+						onClick: function () {
+							change( item.id, row.isNew ? null : { id: item.id, deleted: true } );
+						}
+					}, __( 'Delete', 'masjidos' ) ) : null
+				);
+			} )
+		);
+	}
+
+	function form( ui, id, data ) {
+		if ( 'iqamah' === id ) {
+			return iqamahForm( ui, data );
+		}
+		if ( 'jumuah' === id ) {
+			return jumuahForm( ui, data );
+		}
+		return el( ListForm, { key: 'list', ui: ui, id: id, data: data } );
+	}
+
+	function loading( data ) {
+		return data.failed
+			? el( 'p', { className: 'itmms-data-note is-warning' }, __( 'The information could not be loaded. Reload the editor and try again.', 'masjidos' ) )
+			: el( components.Spinner, null );
+	}
+
+	function errorNotice( data ) {
+		return data.error && data.dirty ? el( components.Notice, { key: 'error', status: 'error', isDismissible: false },
+			data.error.message || __( 'Saving failed. Please try again.', 'masjidos' )
+		) : null;
+	}
+
+	/**
+	 * Sidebar panel with every field.
+	 */
+	function sidebar( id, data ) {
+		return el( components.PanelBody, { key: 'site-data', title: titles[ id ], initialOpen: true, className: 'itmms-data-panel' },
+			el( 'p', { className: 'itmms-data-note' }, __( 'Changes here apply to the whole site, including other pages and the TV display.', 'masjidos' ) ),
+			errorNotice( data ),
+			data.record ? form( 'sidebar', id, data ) : loading( data ),
+			data.dirty ? el( 'div', { className: 'itmms-data-save' }, el( components.Button, {
+				variant: 'primary',
+				isBusy: data.saving,
+				disabled: data.saving,
+				onClick: data.save
+			}, __( 'Save for the whole site', 'masjidos' ) ) ) : null
+		);
+	}
+
+	/**
+	 * Quick editing on the page itself.
+	 */
+	function canvas( id, title, data ) {
+		return el( 'div', { key: 'data-canvas', className: 'itmms-data-canvas' },
+			el( 'div', { className: 'itmms-data-canvas__title' }, title || titles[ id ] ),
+			errorNotice( data ),
+			data.record ? form( 'canvas', id, data ) : loading( data )
+		);
+	}
+
+	/**
+	 * Whether the canvas shows the quick editor. Opens on the first change and
+	 * closes once the change is saved.
+	 */
+	function useEditing( data ) {
+		var state = useState( false );
+		var revision = data.record ? data.record.revision : '';
+		var previous = useRef( { revision: revision, dirty: data.dirty } );
+
+		useEffect( function () {
+			if ( previous.current.revision && previous.current.revision !== revision ) {
+				state[ 1 ]( false );
+			} else if ( data.dirty && ! previous.current.dirty ) {
+				state[ 1 ]( true );
+			}
+			previous.current = { revision: revision, dirty: data.dirty };
+		}, [ revision, data.dirty ] );
+
+		return state;
+	}
+
+	window.itmmsSiteData = {
+		Select: Select,
+		canEdit: canEdit,
+		use: useSiteData,
+		useEditing: useEditing,
+		sidebar: sidebar,
+		canvas: canvas
+	};
+} )( window.wp );

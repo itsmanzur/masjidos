@@ -161,11 +161,9 @@ final class ITMMS_Announcements {
 		global $wpdb;
 
 		$data = self::sanitize( $input );
-		if ( '' === $data['title'] ) {
-			return new WP_Error( 'itmms_notice_title', __( 'Notice title is required.', 'masjidos' ), [ 'status' => 400 ] );
-		}
-		if ( ! empty( $data['end_date'] ) && $data['end_date'] < $data['start_date'] ) {
-			return new WP_Error( 'itmms_notice_dates', __( 'The notice end date must be after its start date.', 'masjidos' ), [ 'status' => 400 ] );
+		$valid = self::check( $data );
+		if ( is_wp_error( $valid ) ) {
+			return $valid;
 		}
 
 		$data['created_by'] = get_current_user_id();
@@ -196,11 +194,9 @@ final class ITMMS_Announcements {
 		}
 
 		$data = self::sanitize( $input );
-		if ( '' === $data['title'] ) {
-			return new WP_Error( 'itmms_notice_title', __( 'Notice title is required.', 'masjidos' ), [ 'status' => 400 ] );
-		}
-		if ( ! empty( $data['end_date'] ) && $data['end_date'] < $data['start_date'] ) {
-			return new WP_Error( 'itmms_notice_dates', __( 'The notice end date must be after its start date.', 'masjidos' ), [ 'status' => 400 ] );
+		$valid = self::check( $data );
+		if ( is_wp_error( $valid ) ) {
+			return $valid;
 		}
 
 		// phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- Write to the plugin's own table; cache is invalidated below.
@@ -233,10 +229,49 @@ final class ITMMS_Announcements {
 	}
 
 	/**
+	 * Check values without saving them.
+	 *
+	 * @param array<string,mixed> $input Raw notice values.
+	 * @return true|WP_Error
+	 */
+	public static function validate( array $input ) {
+		return self::check( self::sanitize( $input ) );
+	}
+
+	/**
+	 * Check an update without saving it.
+	 *
+	 * @param array<string,mixed> $input Raw notice values.
+	 * @return true|WP_Error
+	 */
+	public static function validate_update( int $id, array $input ) {
+		if ( ! self::find( $id ) ) {
+			return new WP_Error( 'itmms_notice_missing', __( 'Notice not found.', 'masjidos' ), [ 'status' => 404 ] );
+		}
+
+		return self::validate( $input );
+	}
+
+	/**
 	 * @return string[]
 	 */
 	public static function types(): array {
 		return [ 'general', 'urgent', 'jumuah' ];
+	}
+
+	/**
+	 * @param array<string,mixed> $data Sanitized values.
+	 * @return true|WP_Error
+	 */
+	private static function check( array $data ) {
+		if ( '' === $data['title'] ) {
+			return new WP_Error( 'itmms_notice_title', __( 'Notice title is required.', 'masjidos' ), [ 'status' => 400 ] );
+		}
+		if ( ! empty( $data['end_date'] ) && $data['end_date'] < $data['start_date'] ) {
+			return new WP_Error( 'itmms_notice_dates', __( 'The notice end date must be after its start date.', 'masjidos' ), [ 'status' => 400 ] );
+		}
+
+		return true;
 	}
 
 	private static function table(): string {

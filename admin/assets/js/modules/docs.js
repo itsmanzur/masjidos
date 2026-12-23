@@ -289,6 +289,10 @@
 				__( 'Sorted by priority and start date', 'masjidos' ),
 				__( 'Includes notice type and publish date', 'masjidos' )
 			] ) +
+			docCard( __( 'Notice Cards', 'masjidos' ), __( 'Show notices side by side as cards, coloured by type.', 'masjidos' ), '[masjidos_announcements design="cards"]', [
+				__( 'Included in the free plugin', 'masjidos' ),
+				__( 'Cards stack into one column on phones', 'masjidos' )
+			] ) +
 			docCard( __( 'Notice Ticker', 'masjidos' ), __( 'Use a compact moving strip in a homepage or header area.', 'masjidos' ), '[masjidos_announcements design="ticker"]', [
 				__( 'Included in the free plugin', 'masjidos' ),
 				__( 'Pauses on hover and respects reduced-motion settings', 'masjidos' ),
@@ -461,6 +465,7 @@
 		}
 		if ( section._designs ) {
 			body += '<div class="itmms-pro-design-grid">' +
+				proDesignCard( __( 'Sakinah', 'masjidos' ), '[masjidos_prayer_times design="minimal"]' ) +
 				proDesignCard( __( 'Premium Card', 'masjidos' ), '[masjidos_prayer_times design="premium-card"]' ) +
 				proDesignCard( __( 'Mosque Display', 'masjidos' ), '[masjidos_prayer_times design="mosque-display"]' ) +
 				proDesignCard( __( 'Ramadan Special', 'masjidos' ), '[masjidos_prayer_times design="ramadan-special"]' ) +
@@ -764,7 +769,7 @@
 			'<div class="itmms-builder-head"><div><h3>' + esc( __( 'Notice Widget Generator', 'masjidos' ) ) + '</h3><p>' + esc( __( 'Create a public notice list or compact ticker from your active announcements.', 'masjidos' ) ) + '</p></div><button type="button" class="itmms-btn itmms-btn-primary" data-copy-generated-announcement-shortcode>' + esc( __( 'Copy Shortcode', 'masjidos' ) ) + '</button></div>' +
 			'<p class="itmms-docs-note">' + esc( __( 'Before testing this shortcode, publish at least one notice from the Notices screen and make sure its start time has arrived.', 'masjidos' ) ) + '</p>' +
 			'<div class="itmms-builder-grid">' +
-				'<label><span>' + esc( __( 'Design', 'masjidos' ) ) + '</span><select data-announcement-builder-design><option value="list">' + esc( __( 'List', 'masjidos' ) ) + '</option><option value="ticker">' + esc( __( 'Ticker', 'masjidos' ) ) + '</option><option value="banner">' + esc( __( 'Banner', 'masjidos' ) ) + '</option><option value="popup">' + esc( __( 'Popup Modal', 'masjidos' ) ) + '</option></select></label>' +
+				'<label><span>' + esc( __( 'Design', 'masjidos' ) ) + '</span><select data-announcement-builder-design><option value="list">' + esc( __( 'List', 'masjidos' ) ) + '</option><option value="cards">' + esc( __( 'Cards', 'masjidos' ) ) + '</option><option value="ticker">' + esc( __( 'Ticker', 'masjidos' ) ) + '</option><option value="banner">' + esc( __( 'Banner', 'masjidos' ) ) + '</option><option value="popup">' + esc( __( 'Popup Modal', 'masjidos' ) ) + '</option></select></label>' +
 				'<label><span>' + esc( __( 'Language', 'masjidos' ) ) + '</span><select data-announcement-builder-language><option value="en">' + esc( __( 'English', 'masjidos' ) ) + '</option><option value="bn">' + esc( __( 'Bangla', 'masjidos' ) ) + '</option><option value="ar">' + esc( __( 'Arabic', 'masjidos' ) ) + '</option></select></label>' +
 				'<label><span>' + esc( __( 'Type', 'masjidos' ) ) + '</span><select data-announcement-builder-type><option value="all">' + esc( __( 'All notices', 'masjidos' ) ) + '</option><option value="general">' + esc( __( 'General', 'masjidos' ) ) + '</option><option value="urgent">' + esc( __( 'Urgent', 'masjidos' ) ) + '</option><option value="jumuah">' + esc( __( 'Jumuah', 'masjidos' ) ) + '</option></select></label>' +
 				'<label><span>' + esc( __( 'Limit', 'masjidos' ) ) + '</span><input type="number" min="1" max="20" value="5" data-announcement-builder-limit></label>' +

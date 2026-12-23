@@ -81,7 +81,7 @@ The plugin is also translation-ready (`.pot` included) for community contributio
 
 = 📢 Notices, Events & Community =
 
-* Scheduled announcements: list, ticker, banner, and popup designs
+* Scheduled announcements: list, cards, ticker, banner, and popup designs
 * Events with dates, location, images, remaining-days badges, and iCal download
 * Islamic calendar with Hijri overlay, highlighted dates, and event markers
 

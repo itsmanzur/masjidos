@@ -19,6 +19,7 @@ final class ITMMS_REST {
 	use ITMMS_REST_Widgets;
 	use ITMMS_REST_Content;
 	use ITMMS_REST_Minbar;
+	use ITMMS_REST_Editor;
 
 	private const NAMESPACE = 'masjidos/v1';
 
@@ -106,6 +107,23 @@ final class ITMMS_REST {
 					'methods'             => WP_REST_Server::EDITABLE,
 					'callback'            => [ $this, 'update_settings' ],
 					'permission_callback' => [ $this, 'can_manage_settings' ],
+				],
+			]
+		);
+
+		register_rest_route(
+			self::NAMESPACE,
+			'/editor-data/(?P<id>iqamah|jumuah|announcements|events)',
+			[
+				[
+					'methods'             => WP_REST_Server::READABLE,
+					'callback'            => [ $this, 'get_editor_data' ],
+					'permission_callback' => [ $this, 'can_edit_editor_data' ],
+				],
+				[
+					'methods'             => WP_REST_Server::EDITABLE,
+					'callback'            => [ $this, 'update_editor_data' ],
+					'permission_callback' => [ $this, 'can_edit_editor_data' ],
 				],
 			]
 		);

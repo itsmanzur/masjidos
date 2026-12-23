@@ -428,6 +428,29 @@ trait ITMMS_Public_Blocks {
 	}
 
 	/**
+	 * Load bundled block editor strings for the MasjidOS interface language.
+	 * The bundled admin pack already contains every string used in admin/assets/js.
+	 */
+	private function add_block_editor_translations(): void {
+		$locale = ITMMS_Settings::ui_locale();
+		$path = ITMMS_PLUGIN_DIR . 'languages/masjidos-' . $locale . '-itmms-admin.json';
+		if ( 'en_US' === $locale || ! is_readable( $path ) ) {
+			return;
+		}
+
+		$pack = json_decode( (string) file_get_contents( $path ), true );
+		if ( empty( $pack['locale_data']['messages'] ) || ! is_array( $pack['locale_data']['messages'] ) ) {
+			return;
+		}
+
+		wp_add_inline_script(
+			'itmms-block-data',
+			sprintf( 'wp.i18n.setLocaleData( %s, "masjidos" );', wp_json_encode( $pack['locale_data']['messages'] ) ),
+			'before'
+		);
+	}
+
+	/**
 	 * Enqueue Gutenberg block editor assets.
 	 */
 	public function enqueue_block_editor_assets(): void {
@@ -438,10 +461,25 @@ trait ITMMS_Public_Blocks {
 			ITMMS_VERSION
 		);
 
+		wp_enqueue_style(
+			'itmms-block-data',
+			ITMMS_PLUGIN_URL . 'admin/assets/css/block-data.css',
+			[ 'wp-components' ],
+			ITMMS_VERSION
+		);
+
+		wp_register_script(
+			'itmms-block-data',
+			ITMMS_PLUGIN_URL . 'admin/assets/js/block-data.js',
+			[ 'wp-blocks', 'wp-components', 'wp-block-editor', 'wp-core-data', 'wp-data', 'wp-element', 'wp-i18n' ],
+			ITMMS_VERSION,
+			true
+		);
+
 		wp_enqueue_script(
 			'itmms-block-editor',
 			ITMMS_PLUGIN_URL . 'admin/assets/js/block-editor.js',
-			[ 'wp-blocks', 'wp-components', 'wp-block-editor', 'wp-element', 'wp-i18n', 'wp-server-side-render' ],
+			[ 'itmms-block-data', 'wp-blocks', 'wp-components', 'wp-block-editor', 'wp-element', 'wp-i18n', 'wp-server-side-render' ],
 			ITMMS_VERSION,
 			true
 		);
@@ -449,6 +487,7 @@ trait ITMMS_Public_Blocks {
 		if ( function_exists( 'wp_set_script_translations' ) ) {
 			wp_set_script_translations( 'itmms-block-editor', 'masjidos', ITMMS_PLUGIN_DIR . 'languages' );
 		}
+		$this->add_block_editor_translations();
 
 		$settings = class_exists( 'ITMMS_Settings' ) ? ITMMS_Settings::get_all() : [];
 		$modules  = isset( $settings['modules'] ) && is_array( $settings['modules'] ) ? $settings['modules'] : [];
@@ -470,6 +509,7 @@ trait ITMMS_Public_Blocks {
 					'duas_azkar'    => ! isset( $modules['duas_azkar'] ) || ! empty( $modules['duas_azkar'] ),
 					'jumuah'        => ! empty( $settings['jumuah']['enabled'] ),
 				],
+				'canEditData'         => ITMMS_Editor_Data::permissions(),
 				'adminUrls'           => [
 					'features'      => admin_url( 'admin.php?page=masjidos#features' ),
 					'prayer_times'  => admin_url( 'admin.php?page=masjidos#prayer-times' ),

@@ -6,7 +6,6 @@
 	var BlockControls = blockEditor.BlockControls;
 	var PanelBody = components.PanelBody;
 	var TextControl = components.TextControl;
-	var SelectControl = components.SelectControl;
 	var ToggleControl = components.ToggleControl;
 	var ToolbarGroup = components.ToolbarGroup;
 	var ToolbarButton = components.ToolbarButton;
@@ -20,6 +19,8 @@
 	var defaultLanguage = blockData.defaultLanguage || 'en';
 	var moduleStatus = blockData.moduleStatus || {};
 	var adminUrls = blockData.adminUrls || {};
+	var siteData = window.itmmsSiteData;
+	var SelectControl = siteData.Select;
 
 	var languageOptions = [
 		{ label: __( 'English', 'masjidos' ), value: 'en' },
@@ -207,10 +208,21 @@
 				var rows = config.previewRows( attributes );
 				var manageBox = quickManageNotice( config );
 
+				// Fixed per block type and user, so the hooks below always run in the same order.
+				var canEditData = !! ( config.dataKey && siteData && siteData.canEdit( config.dataKey ) );
+				var data = canEditData ? siteData.use( config.dataKey ) : null;
+				var editingState = canEditData ? siteData.useEditing( data ) : [ false, null ];
+				var isEditingData = editingState[ 0 ];
+				var setIsEditingData = editingState[ 1 ];
+
 				var canvasContent;
-				if ( isLivePreview && ServerSideRender ) {
+				if ( isEditingData ) {
+					canvasContent = siteData.canvas( config.dataKey, attributes.title, data );
+				} else if ( isLivePreview && ServerSideRender ) {
 					canvasContent = createElement( Disabled, { key: 'live-preview' },
 						createElement( ServerSideRender, {
+							// A new revision means the saved information changed: load the preview again.
+							key: data && data.record ? data.record.revision : 'preview',
 							block: config.name,
 							attributes: attributes
 						} )
@@ -221,6 +233,16 @@
 
 				return [
 					BlockControls && ToolbarGroup && ToolbarButton ? createElement( BlockControls, { key: 'toolbar' },
+						canEditData ? createElement( ToolbarGroup, null,
+							createElement( ToolbarButton, {
+								icon: 'edit',
+								text: isEditingData ? __( 'Show preview', 'masjidos' ) : __( 'Edit information', 'masjidos' ),
+								isPressed: isEditingData,
+								onClick: function () {
+									setIsEditingData( ! isEditingData );
+								}
+							} )
+						) : null,
 						createElement( ToolbarGroup, null,
 							createElement( ToolbarButton, {
 								icon: isLivePreview ? 'visibility' : 'exerpt-view',
@@ -233,10 +255,14 @@
 						)
 					) : null,
 					createElement( InspectorControls, { key: 'inspector' },
-						createElement( PanelBody, { title: config.panelTitle || __( 'Widget Settings', 'masjidos' ), initialOpen: true },
+						canEditData ? siteData.sidebar( config.dataKey, data ) : null,
+						createElement( PanelBody, { title: config.panelTitle || __( 'Widget Settings', 'masjidos' ), initialOpen: true, className: 'itmms-block-panel' },
 							[ manageBox ].concat( controls )
 						)
 					),
+					data && data.dirty && ! isEditingData ? createElement( 'p', { key: 'unsaved', className: 'itmms-data-note is-warning' },
+						__( 'Unsaved information is not in this preview yet. It appears after you save.', 'masjidos' )
+					) : null,
 					canvasContent
 				];
 			},
@@ -253,6 +279,7 @@
 		icon: 'clock',
 		keywords: [ 'prayer', 'mosque', 'masjid', 'namaz', 'iqamah' ],
 		moduleKey: 'prayer_times',
+		dataKey: 'iqamah',
 		manageUrl: adminUrls.prayer_times,
 		manageLabel: __( 'Configure Prayer Times', 'masjidos' ),
 		attributes: {
@@ -279,11 +306,11 @@
 					options: [
 						{ label: __( 'Classic', 'masjidos' ), value: 'classic' },
 						{ label: __( 'Compact', 'masjidos' ), value: 'compact' },
-						{ label: __( 'Minimal', 'masjidos' ), value: 'minimal' }
+						{ label: __( 'Sakinah', 'masjidos' ), value: 'minimal', pro: true }
 					].concat( blockData.proActive ? [
-						{ label: __( 'Pro: Premium Card', 'masjidos' ), value: 'premium-card' },
-						{ label: __( 'Pro: Mosque Display', 'masjidos' ), value: 'mosque-display' },
-						{ label: __( 'Pro: Ramadan Special', 'masjidos' ), value: 'ramadan-special' }
+						{ label: __( 'Premium Card', 'masjidos' ), value: 'premium-card', pro: true },
+						{ label: __( 'Mosque Display', 'masjidos' ), value: 'mosque-display', pro: true },
+						{ label: __( 'Ramadan Special', 'masjidos' ), value: 'ramadan-special', pro: true }
 					] : [] ),
 					onChange: function ( value ) { setAttributes( { design: value } ); }
 				} ),
@@ -407,9 +434,9 @@
 						{ label: __( 'Table', 'masjidos' ), value: 'table' },
 						{ label: __( 'Compact', 'masjidos' ), value: 'compact' }
 					].concat( blockData.proActive ? [
-						{ label: __( 'Pro: Premium Print', 'masjidos' ), value: 'premium-print' },
-						{ label: __( 'Pro: Mosque Board', 'masjidos' ), value: 'mosque-board' },
-						{ label: __( 'Pro: Ramadan Monthly', 'masjidos' ), value: 'ramadan-monthly' }
+						{ label: __( 'Premium Print', 'masjidos' ), value: 'premium-print', pro: true },
+						{ label: __( 'Mosque Board', 'masjidos' ), value: 'mosque-board', pro: true },
+						{ label: __( 'Ramadan Monthly', 'masjidos' ), value: 'ramadan-monthly', pro: true }
 					] : [] ),
 					onChange: function ( value ) { setAttributes( { design: value } ); }
 				} ),
@@ -447,6 +474,7 @@
 		description: __( 'Display Friday prayer sessions, khutbah times, and khatib details.', 'masjidos' ),
 		icon: 'groups',
 		moduleKey: 'jumuah',
+		dataKey: 'jumuah',
 		manageUrl: adminUrls.prayer_times,
 		manageLabel: __( 'Configure Jumuah Sessions', 'masjidos' ),
 		attributes: {
@@ -478,8 +506,8 @@
 						{ label: __( 'Classic', 'masjidos' ), value: 'classic' },
 						{ label: __( 'Compact', 'masjidos' ), value: 'compact' }
 					].concat( blockData.proActive ? [
-						{ label: __( 'Pro: Premium Sermon', 'masjidos' ), value: 'premium-sermon' },
-						{ label: __( 'Pro: Mosque Notice', 'masjidos' ), value: 'mosque-notice' }
+						{ label: __( 'Premium Sermon', 'masjidos' ), value: 'premium-sermon', pro: true },
+						{ label: __( 'Mosque Notice', 'masjidos' ), value: 'mosque-notice', pro: true }
 					] : [] ),
 					onChange: function ( value ) { setAttributes( { design: value } ); }
 				} ),
@@ -501,6 +529,7 @@
 		description: __( 'Show active mosque notices and announcements.', 'masjidos' ),
 		icon: 'megaphone',
 		moduleKey: 'announcements',
+		dataKey: 'announcements',
 		manageUrl: adminUrls.announcements,
 		manageLabel: __( 'Manage Notices', 'masjidos' ),
 		attributes: {
@@ -537,8 +566,8 @@
 						{ label: __( 'Banner', 'masjidos' ), value: 'banner' },
 						{ label: __( 'Popup', 'masjidos' ), value: 'popup' }
 					].concat( blockData.proActive ? [
-						{ label: __( 'Pro: Digital Board', 'masjidos' ), value: 'digital-board' },
-						{ label: __( 'Pro: Ramadan Banner', 'masjidos' ), value: 'ramadan-banner' }
+						{ label: __( 'Digital Board', 'masjidos' ), value: 'digital-board', pro: true },
+						{ label: __( 'Ramadan Banner', 'masjidos' ), value: 'ramadan-banner', pro: true }
 					] : [] ),
 					onChange: function ( value ) { setAttributes( { design: value } ); }
 				} ),
@@ -580,6 +609,7 @@
 		description: __( 'List upcoming mosque events and community gatherings.', 'masjidos' ),
 		icon: 'tickets-alt',
 		moduleKey: 'events',
+		dataKey: 'events',
 		manageUrl: adminUrls.events,
 		manageLabel: __( 'Manage Events', 'masjidos' ),
 		attributes: {
