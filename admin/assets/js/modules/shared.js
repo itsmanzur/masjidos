@@ -24,6 +24,15 @@
 	window.itmms.exitToWordPress = exitToWordPress;
 	window.itmms.primeWordPressExit = primeWordPressExit;
 	window.itmms.initials = initials;
+	window.itmms.proLinkAttributes = proLinkAttributes;
+
+	/**
+	 * Attributes of a link about Pro: the page inside MasjidOS, or the website once Pro is active.
+	 */
+	function proLinkAttributes( url ) {
+		var inside = ! ( data.pro && data.pro.active );
+		return ' href="' + esc( url ) + '"' + ( inside ? ' data-open-pro' : ' target="_blank" rel="noopener noreferrer"' );
+	}
 
 	function readViewState() {
 		var values = {
@@ -40,7 +49,7 @@
 			var docsTab = url.searchParams.get( 'itmms_docs' );
 			var minbarTab = url.searchParams.get( 'itmms_minbar' );
 
-			if ( [ 'welcome', 'dashboard', 'announcements', 'events', 'minbar', 'khutbah', 'features', 'modules', 'settings', 'docs' ].indexOf( activeTab ) !== -1 ) {
+			if ( [ 'welcome', 'dashboard', 'announcements', 'events', 'minbar', 'khutbah', 'features', 'modules', 'settings', 'docs', 'pro' ].indexOf( activeTab ) !== -1 ) {
 				values.activeTab = activeTab === 'khutbah' ? 'minbar' : activeTab;
 			}
 			if ( [ 'profile', 'calculation', 'timetable', 'adjustments', 'iqamah', 'jumuah', 'tv', 'public' ].indexOf( settingsTab ) !== -1 ) {

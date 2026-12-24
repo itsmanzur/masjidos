@@ -363,7 +363,7 @@
 		var pro = data.pro || {};
 		var url = data.proUrl || pro.url || '';
 		var cta = url
-			? '<p class="itmms-docs-pro-cta"><a class="itmms-btn itmms-btn-primary" href="' + esc( url ) + '" target="_blank" rel="noopener noreferrer">' +
+			? '<p class="itmms-docs-pro-cta"><a class="itmms-btn itmms-btn-primary"' + window.itmms.proLinkAttributes( url ) + '>' +
 				esc( pro.active ? ( pro.cta || __( 'Open Pro', 'masjidos' ) ) : ( pro.cta || __( 'Learn about MasjidOS Pro', 'masjidos' ) ) ) +
 			'</a></p>'
 			: '';

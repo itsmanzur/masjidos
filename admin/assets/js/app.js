@@ -104,6 +104,8 @@
 	var bindMinbarEvents = window.itmms.minbar.bindMinbarEvents;
 	var featuresHtml = window.itmms.features.featuresHtml;
 	var bindFeaturesEvents = window.itmms.features.bindFeaturesEvents;
+	var proHtml = window.itmms.pro.proHtml;
+	var bindProEvents = window.itmms.pro.bindProEvents;
 	
 	// Import sub-helpers
 	var prayerNameLabel = window.itmms.dashboard.prayerNameLabel;
@@ -147,6 +149,7 @@
 					) +
 					proNavHtml() +
 				'</nav>' +
+				proPageButton() +
 				'<div class="itmms-user-card"><div>' + esc( initials( userName ) ) + '</div><span><strong>' + esc( userName ) + '</strong><small>' + esc( __( 'Administrator', 'masjidos' ) ) + '</small></span></div>' +
 			'</aside>' +
 			'<main class="itmms-main">' +
@@ -171,12 +174,14 @@
 					'<div class="itmms-tab-content" id="itmms-tab-modules">' + modulesHtml() + '</div>' +
 					'<div class="itmms-tab-content" id="itmms-tab-settings">' + settingsHtml() + '</div>' +
 					'<div class="itmms-tab-content" id="itmms-tab-docs">' + docsHtml() + '</div>' +
+					'<div class="itmms-tab-content" id="itmms-tab-pro">' + proHtml() + '</div>' +
 				'</section>' +
 			'</main>' +
 		'</div>';
 
 		bindEvents();
 		bindFeaturesEvents();
+		bindProEvents( app );
 		if ( window.itmms.welcome && window.itmms.welcome.bindWelcomeEvents ) {
 			window.itmms.welcome.bindWelcomeEvents();
 		}
@@ -435,7 +440,6 @@
 
 	function proNavHtml() {
 		var extras = Array.isArray( data.adminNav ) ? data.adminNav : [];
-		var pro = data.pro || {};
 		var html = '';
 
 		if ( extras.length ) {
@@ -456,13 +460,15 @@
 			}
 		}
 
-		if ( ! pro.active && ( data.proUrl || pro.url ) ) {
-			html += navGroup( __( 'Pro', 'masjidos' ),
-				navLink( data.proUrl || pro.url, 'star', __( 'Learn about Pro', 'masjidos' ) )
-			);
-		}
-
 		return html;
+	}
+
+	/** Stays in view below the scrolling menu while Pro is not active. */
+	function proPageButton() {
+		if ( data.pro && data.pro.active ) {
+			return '';
+		}
+		return '<button type="button" class="itmms-nav-item itmms-nav-item--pro" data-tab="pro">' + icon( 'star' ) + '<span>' + esc( __( 'Pro features', 'masjidos' ) ) + '</span></button>';
 	}
 
 	function isPrayerSettingsTab( key ) {
@@ -480,6 +486,16 @@
 		if ( adminbarExit ) {
 			adminbarExit.addEventListener( 'click', exitToWordPress );
 		}
+
+		app.querySelectorAll( '[data-open-pro]' ).forEach( function ( link ) {
+			link.addEventListener( 'click', function ( event ) {
+				if ( event.ctrlKey || event.metaKey || event.shiftKey ) {
+					return;
+				}
+				event.preventDefault();
+				switchTab( 'pro', 'push' );
+			} );
+		} );
 
 		app.querySelectorAll( '[data-tab]' ).forEach( function ( btn ) {
 			btn.addEventListener( 'click', function () {
@@ -1632,7 +1648,7 @@
 		if ( tab === 'khutbah' ) {
 			tab = 'minbar';
 		}
-		if ( [ 'welcome', 'dashboard', 'announcements', 'events', 'minbar', 'features', 'modules', 'settings', 'docs' ].indexOf( tab ) === -1 ) {
+		if ( [ 'welcome', 'dashboard', 'announcements', 'events', 'minbar', 'features', 'modules', 'settings', 'docs', 'pro' ].indexOf( tab ) === -1 || ( tab === 'pro' && data.pro && data.pro.active ) ) {
 			tab = 'dashboard';
 		}
 		state.activeTab = tab;
@@ -1741,6 +1757,10 @@
 			features: {
 				title: __( 'Features', 'masjidos' ),
 				desc: __( 'Browse widgets, copy shortcodes, and preview before publishing.', 'masjidos' )
+			},
+			pro: {
+				title: __( 'Pro features', 'masjidos' ),
+				desc: __( 'See what MasjidOS Pro adds to the free plugin.', 'masjidos' )
 			},
 			modules: {
 				title: __( 'Modules', 'masjidos' ),

@@ -156,7 +156,7 @@
 		var proData = window.itmms.data || {};
 		var proUrl = proData.proUrl || ( proData.pro && proData.pro.url ) || '';
 		var proCta = proUrl
-			? '<p class="itmms-docs-pro-cta"><a class="itmms-btn itmms-btn-primary" href="' + esc( proUrl ) + '" target="_blank" rel="noopener noreferrer">' +
+			? '<p class="itmms-docs-pro-cta"><a class="itmms-btn itmms-btn-primary"' + window.itmms.proLinkAttributes( proUrl ) + '>' +
 				esc( __( 'Learn about MasjidOS Pro', 'masjidos' ) ) + '</a></p>'
 			: '';
 		var publicPanel = settingsPanel( __( 'Coming in Pro', 'masjidos' ), __( 'Finance and public transparency tools ship with MasjidOS Pro — not in the free plugin.', 'masjidos' ), [

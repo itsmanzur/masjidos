@@ -973,7 +973,7 @@ final class ITMMS_Templates {
 				 *
 				 * @param array{url:string,label:string} $unlock Link and text.
 				 */
-				'unlock'       => apply_filters( 'masjidos_templates_unlock', [ 'url' => masjidos_pro_url(), 'label' => __( 'See MasjidOS Pro', 'masjidos' ) ] ),
+				'unlock'       => apply_filters( 'masjidos_templates_unlock', [ 'url' => masjidos_pro_page_url(), 'label' => __( 'See MasjidOS Pro', 'masjidos' ) ] ),
 			]
 		);
 	}

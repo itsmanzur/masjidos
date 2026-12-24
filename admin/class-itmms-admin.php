@@ -295,7 +295,7 @@ final class ITMMS_Admin {
 			'itmms-admin-shared',
 			ITMMS_PLUGIN_URL . 'admin/assets/js/modules/shared.js',
 			[ 'wp-i18n' ],
-			ITMMS_VERSION,
+			ITMMS_VERSION . '.' . (string) @filemtime( ITMMS_PLUGIN_DIR . 'admin/assets/js/modules/shared.js' ),
 			true
 		);
 
@@ -379,6 +379,23 @@ final class ITMMS_Admin {
 			true
 		);
 
+		wp_register_script(
+			'itmms-admin-pro',
+			ITMMS_PLUGIN_URL . 'admin/assets/js/modules/pro.js',
+			[ 'itmms-admin-shared' ],
+			ITMMS_VERSION . '.' . (string) @filemtime( ITMMS_PLUGIN_DIR . 'admin/assets/js/modules/pro.js' ),
+			true
+		);
+
+		if ( ! masjidos_pro_is_active() ) {
+			wp_enqueue_style(
+				'itmms-pro-page',
+				ITMMS_PLUGIN_URL . 'admin/assets/css/pro-page.css',
+				[ 'itmms-admin' ],
+				ITMMS_VERSION . '.' . (string) @filemtime( ITMMS_PLUGIN_DIR . 'admin/assets/css/pro-page.css' )
+			);
+		}
+
 		wp_enqueue_script(
 			'itmms-public',
 			ITMMS_PLUGIN_URL . 'public/assets/js/public.js',
@@ -398,6 +415,7 @@ final class ITMMS_Admin {
 			'itmms-admin-minbar',
 			'itmms-admin-khutbah',
 			'itmms-admin-features',
+			'itmms-admin-pro',
 		];
 
 		/**
@@ -442,6 +460,7 @@ final class ITMMS_Admin {
 					(int) @filemtime( ITMMS_PLUGIN_DIR . 'languages/masjidos-bn_BD-itmms-admin.json' ),
 					(int) @filemtime( ITMMS_PLUGIN_DIR . 'languages/masjidos-ar-itmms-admin.json' )
 				),
+				'assetsUrl'    => ITMMS_PLUGIN_URL . 'admin/assets/',
 				'siteUrl'      => get_site_url(),
 				'adminUrl'     => admin_url(),
 				'siteTimezone' => wp_timezone_string(),
@@ -455,7 +474,7 @@ final class ITMMS_Admin {
 					'name' => wp_get_current_user()->display_name,
 				],
 				'pro'          => masjidos_pro_localize(),
-				'proUrl'       => masjidos_pro_url(),
+				'proUrl'       => masjidos_pro_page_url(),
 				'adminNav'     => $admin_nav,
 			]
 		);

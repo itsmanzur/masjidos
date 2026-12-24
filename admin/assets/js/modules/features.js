@@ -459,8 +459,8 @@
 
 		var actions = '';
 		if ( f.proLocked && f.proUrl ) {
-			actions += '<a class="itmms-feat-btn itmms-feat-btn--preview" href="' + esc( f.proUrl ) + '" target="_blank" rel="noopener noreferrer">' +
-				icon( 'external' ) + '<span>' + esc( __( 'Learn about Pro', 'masjidos' ) ) + '</span></a>';
+			actions += '<a class="itmms-feat-btn itmms-feat-btn--preview"' + window.itmms.proLinkAttributes( f.proUrl ) + '>' +
+				icon( 'star' ) + '<span>' + esc( __( 'Learn about Pro', 'masjidos' ) ) + '</span></a>';
 		} else {
 			if ( hasParams ) {
 				actions += '<button type="button" class="itmms-feat-btn itmms-feat-btn--ghost" data-feat-customize="' + esc( f.id ) + '" aria-expanded="false">' +

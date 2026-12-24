@@ -200,7 +200,7 @@
 			html += '<article class="itmms-pro-dash-card itmms-pro-dash-card--upsell">' +
 				'<h3>' + esc( __( 'MasjidOS Pro', 'masjidos' ) ) + ' <span class="itmms-feat-badge itmms-feat-badge--pro">Pro</span></h3>' +
 				'<p>' + esc( __( 'Premium designs and committee tools in a separate Pro plugin.', 'masjidos' ) ) + '</p>' +
-				( url ? '<a class="itmms-btn itmms-btn-primary itmms-btn-sm" href="' + esc( url ) + '" target="_blank" rel="noopener noreferrer">' + esc( __( 'Learn about Pro', 'masjidos' ) ) + '</a>' : '' ) +
+				( url ? '<a class="itmms-btn itmms-btn-primary itmms-btn-sm"' + window.itmms.proLinkAttributes( url ) + '>' + esc( __( 'Learn about Pro', 'masjidos' ) ) + '</a>' : '' ) +
 			'</article>';
 		}
 

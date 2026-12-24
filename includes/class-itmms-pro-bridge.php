@@ -25,7 +25,57 @@ function masjidos_pro_url(): string {
 	 *
 	 * @param string $url Absolute URL.
 	 */
-	return (string) apply_filters( 'masjidos_pro_url', 'https://masjidos.com/pro/' );
+	return (string) apply_filters( 'masjidos_pro_url', 'https://masjidos.thereadscope.com/#pro-suite' );
+}
+
+/**
+ * Page about Pro for the current user: inside MasjidOS while Pro is not active and
+ * the user can open MasjidOS, else the website.
+ */
+function masjidos_pro_page_url(): string {
+	if ( ! masjidos_pro_is_active() ) {
+		foreach ( [ 'manage_options', 'itmms_manage_prayers', 'itmms_manage_events', 'itmms_manage_announcements', 'itmms_view_reports', 'itmms_manage_settings' ] as $capability ) {
+			if ( current_user_can( $capability ) ) {
+				return admin_url( 'admin.php?page=masjidos&itmms_view=pro' );
+			}
+		}
+	}
+
+	return masjidos_pro_url();
+}
+
+/**
+ * Plans on the Pro page. Keep them in step with the prices of the checkout.
+ *
+ * @return array<int,array<string,mixed>>
+ */
+function masjidos_pro_plans(): array {
+	$checkout = 'https://checkout.freemius.com/plugin/42277/plan/73589/licenses/%d/?billing_cycle=annual';
+
+	/**
+	 * Filter the plans on the Pro page. An empty list hides prices and buttons.
+	 *
+	 * @param array<int,array<string,mixed>> $plans Plans with name, yearly price, number of sites and checkout URL.
+	 */
+	return array_values(
+		(array) apply_filters(
+			'masjidos_pro_plans',
+			[
+				[
+					'name'  => 'Pro',
+					'price' => '$49',
+					'sites' => 1,
+					'url'   => sprintf( $checkout, 1 ),
+				],
+				[
+					'name'  => 'Pro Network',
+					'price' => '$149',
+					'sites' => 10,
+					'url'   => sprintf( $checkout, 10 ),
+				],
+			]
+		)
+	);
 }
 
 /**
@@ -67,5 +117,7 @@ function masjidos_pro_localize(): array {
 			? __( 'Open Pro', 'masjidos' )
 			: __( 'Learn about Pro', 'masjidos' ),
 		'docs'    => $docs,
+		'plans'   => $active ? [] : masjidos_pro_plans(),
+		'siteUrl' => masjidos_pro_url(),
 	];
 }
