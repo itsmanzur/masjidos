@@ -20,7 +20,7 @@ $itmms_khatib_name = (string) ( $entry['khatib_name'] ?? '' );
 $itmms_topic       = (string) ( ( $entry['topic'] ?? '' ) ?: $itmms_labels['tba'] );
 $itmms_date_raw    = (string) ( $entry['scheduled_date'] ?? '' );
 $itmms_date_ts     = $itmms_date_raw ? strtotime( $itmms_date_raw ) : false;
-$itmms_date        = $itmms_date_ts ? ITMMS_Hijri::format_label( date_i18n( get_option( 'date_format' ), $itmms_date_ts ), $language ) : '';
+$itmms_date        = $itmms_date_ts ? ITMMS_Hijri::format_date( (string) get_option( 'date_format' ), (int) $itmms_date_ts, $language ) : '';
 $itmms_initials    = method_exists( $this, 'initials' ) ? $this->initials( $itmms_khatib_name ?: $itmms_labels['khatib'] ) : 'خ';
 ?>
 <section class="itmms-public-minbar itmms-public-minbar--this-week itmms-public-minbar--lang-<?php echo esc_attr( $language ); ?>" dir="<?php echo 'ar' === $language ? 'rtl' : 'ltr'; ?>">

@@ -35,6 +35,34 @@
 	outline-offset: 2px;
 }
 
+/*
+ * Themes without a theme.json get an extra box inside every group. The rules
+ * of the designs also reach through it, and these keep it out of the layout.
+ */
+.itmms-tpl-hero > .wp-block-group__inner-container.wp-block-group__inner-container,
+.itmms-tpl-arch > .wp-block-group__inner-container.wp-block-group__inner-container {
+	position: static;
+}
+
+.itmms-tpl-row > .wp-block-group__inner-container {
+	display: contents;
+}
+
+/* The spacing block themes give to the blocks of a group */
+.itmms-tpl :where(.wp-block-group__inner-container, .wp-block-group__inner-container .wp-block-column) > * {
+	margin-block: 1.2rem 0;
+}
+
+.itmms-tpl :where(.wp-block-group__inner-container, .wp-block-group__inner-container .wp-block-column) > :first-child,
+.itmms-tpl :where(.wp-block-group__inner-container) > :is(.itmms-tpl-hero__art, .itmms-tpl-arch__art) + * {
+	margin-block-start: 0;
+}
+
+/* A theme's own heading colour would be hard to read on a coloured section */
+.itmms-tpl:is(.has-text-color, .wp-block-cover) .wp-block-heading:not(.has-text-color) {
+	color: inherit;
+}
+
 /* Hero with a drawing behind the text */
 .itmms-tpl-hero,
 .itmms-tpl-arch,
@@ -43,17 +71,21 @@
 }
 
 .itmms-tpl-hero > :not(.itmms-tpl-hero__art),
-.itmms-tpl-arch > :not(.itmms-tpl-arch__art) {
+.itmms-tpl-hero > :where(.wp-block-group__inner-container) > :not(.itmms-tpl-hero__art),
+.itmms-tpl-arch > :not(.itmms-tpl-arch__art),
+.itmms-tpl-arch > :where(.wp-block-group__inner-container) > :not(.itmms-tpl-arch__art) {
 	position: relative;
 	z-index: 1;
 }
 
-.itmms-tpl-hero > :is(h1, p) {
+.itmms-tpl-hero > :is(h1, p),
+.itmms-tpl-hero > :where(.wp-block-group__inner-container) > :is(h1, p) {
 	box-sizing: border-box;
 	padding-inline-end: min(40%, 460px);
 }
 
-.itmms-tpl-hero > .itmms-tpl-hero__art {
+.itmms-tpl-hero > .itmms-tpl-hero__art,
+.itmms-tpl-hero > :where(.wp-block-group__inner-container) > .itmms-tpl-hero__art {
 	position: absolute;
 	inset-block-end: 0;
 	inset-inline-end: 0;
@@ -74,7 +106,8 @@
 	text-align: center;
 }
 
-.itmms-tpl-arch > .itmms-tpl-arch__art {
+.itmms-tpl-arch > .itmms-tpl-arch__art,
+.itmms-tpl-arch > :where(.wp-block-group__inner-container) > .itmms-tpl-arch__art {
 	position: absolute;
 	inset-block-end: 0;
 	left: 50%;
@@ -84,7 +117,8 @@
 	transform: translateX(-50%);
 }
 
-.itmms-tpl-street > .itmms-tpl-street__art {
+.itmms-tpl-street > .itmms-tpl-street__art,
+.itmms-tpl-street > :where(.wp-block-group__inner-container) > .itmms-tpl-street__art {
 	margin-block: clamp(20px, 4vw, 40px) 0;
 }
 
@@ -116,7 +150,8 @@
 	gap: 14px 24px;
 }
 
-.itmms-tpl-row > * {
+.itmms-tpl-row > *,
+.itmms-tpl-row > :where(.wp-block-group__inner-container) > * {
 	margin-block: 0 !important;
 }
 
@@ -284,11 +319,13 @@ ul.itmms-tpl-check {
 }
 
 @media (max-width: 781px) {
-	.itmms-tpl-hero > :is(h1, p) {
+	.itmms-tpl-hero > :is(h1, p),
+	.itmms-tpl-hero > :where(.wp-block-group__inner-container) > :is(h1, p) {
 		padding-inline-end: 0;
 	}
 
-	.itmms-tpl-hero > .itmms-tpl-hero__art {
+	.itmms-tpl-hero > .itmms-tpl-hero__art,
+	.itmms-tpl-hero > :where(.wp-block-group__inner-container) > .itmms-tpl-hero__art {
 		width: 118%;
 		opacity: 0.5;
 		inset-inline-end: -18%;

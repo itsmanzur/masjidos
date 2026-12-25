@@ -517,13 +517,7 @@ trait ITMMS_Public_Helpers {
 	 * @return array<int,string>
 	 */
 	private function month_names( string $language ): array {
-		$months = [
-			'en' => [ 1 => 'January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December' ],
-			'bn' => [ 1 => 'জানুয়ারি', 'ফেব্রুয়ারি', 'মার্চ', 'এপ্রিল', 'মে', 'জুন', 'জুলাই', 'আগস্ট', 'সেপ্টেম্বর', 'অক্টোবর', 'নভেম্বর', 'ডিসেম্বর' ],
-			'ar' => [ 1 => 'يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر' ],
-		];
-
-		return $months[ $language ] ?? $months['en'];
+		return ITMMS_Hijri::gregorian_months( $language );
 	}
 
 	/**
@@ -542,19 +536,7 @@ trait ITMMS_Public_Helpers {
 
 		// DateTime format('w'): 0 = Sunday … 6 = Saturday.
 		$index = (int) $dt->format( 'w' );
-		$full = [
-			'en' => [ 'Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday' ],
-			'bn' => [ 'রবিবার', 'সোমবার', 'মঙ্গলবার', 'বুধবার', 'বৃহস্পতিবার', 'শুক্রবার', 'শনিবার' ],
-			'ar' => [ 'الأحد', 'الإثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة', 'السبت' ],
-		];
-		$abbr = [
-			'en' => [ 'Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat' ],
-			'bn' => [ 'রবি', 'সোম', 'মঙ্গল', 'বুধ', 'বৃহঃ', 'শুক্র', 'শনি' ],
-			'ar' => [ 'أحد', 'إثن', 'ثلا', 'أرب', 'خمي', 'جمع', 'سبت' ],
-		];
-
-		$map = $short ? ( $abbr[ $language ] ?? $abbr['en'] ) : ( $full[ $language ] ?? $full['en'] );
-		return $map[ $index ] ?? '';
+		return ITMMS_Hijri::weekdays( $language, $short )[ $index ] ?? '';
 	}
 
 	/**
@@ -603,7 +585,7 @@ trait ITMMS_Public_Helpers {
 		return '<div class="itmms-public-announcement-empty">' .
 			'<strong>' . esc_html( $title ) . '</strong>' .
 			'<p>' . esc_html( $message ) . '</p>' .
-			'<code>[masjidos_announcements]</code>' .
+			'<code>&#091;masjidos_announcements&#093;</code>' .
 		'</div>';
 	}
 

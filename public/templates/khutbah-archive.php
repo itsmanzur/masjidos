@@ -72,7 +72,7 @@ $itmms_search_id  = 'itmms-khutbah-search-' . wp_unique_id();
 			<?php foreach ( $khutbahs as $itmms_khutbah ) : ?>
 				<?php
 				$itmms_date_ts        = strtotime( (string) $itmms_khutbah['date'] );
-				$itmms_date_formatted = $itmms_date_ts ? ITMMS_Hijri::format_label( date_i18n( get_option( 'date_format' ), $itmms_date_ts ), $language ) : '';
+				$itmms_date_formatted = $itmms_date_ts ? ITMMS_Hijri::format_date( (string) get_option( 'date_format' ), (int) $itmms_date_ts, $language ) : '';
 				$itmms_cat            = (string) ( $itmms_khutbah['category'] ?? '' );
 				?>
 				<article class="itmms-public-archive__item">

@@ -263,10 +263,15 @@ trait ITMMS_Public_Designs {
 			'</a></p>';
 		}
 
+		// Entities keep the example from running as a shortcode; visitors have no use for it.
+		$code = current_user_can( 'edit_posts' )
+			? '<code>' . str_replace( [ '[', ']' ], [ '&#091;', '&#093;' ], esc_html( $shortcode ) ) . '</code>'
+			: '';
+
 		return '<div class="itmms-public-prayer-lock">' .
 			'<strong>' . esc_html( $label ) . ' <span class="itmms-public-prayer-lock__badge">Pro</span></strong>' .
 			'<p>' . esc_html( $message ) . '</p>' .
-			'<code>' . esc_html( $shortcode ) . '</code>' .
+			$code .
 			$cta .
 		'</div>';
 	}

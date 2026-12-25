@@ -33,7 +33,7 @@ $itmms_masjid = (string) ( ITMMS_Settings::get_all()['masjid_name'] ?? get_blogi
 				<?php
 				$itmms_date_raw = (string) ( $itmms_row['scheduled_date'] ?? '' );
 				$itmms_date_ts  = $itmms_date_raw ? strtotime( $itmms_date_raw ) : false;
-				$itmms_date     = $itmms_date_ts ? ITMMS_Hijri::format_label( date_i18n( get_option( 'date_format' ), $itmms_date_ts ), $language ) : '';
+				$itmms_date     = $itmms_date_ts ? ITMMS_Hijri::format_date( (string) get_option( 'date_format' ), (int) $itmms_date_ts, $language ) : '';
 				$itmms_status   = (string) ( $itmms_row['status'] ?? 'scheduled' );
 				$itmms_is_plan  = ( 'planned' === $itmms_status );
 				?>

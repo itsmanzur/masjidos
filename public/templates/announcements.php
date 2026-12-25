@@ -76,7 +76,7 @@ $itmms_active_label = 1 === count( $notices )
 						<div class="itmms-public-announcements__banner-body"><?php echo nl2br( esc_html( (string) $itmms_notice['content'] ) ); ?></div>
 					<?php endif; ?>
 					<?php if ( $show_date ) : ?>
-						<time datetime="<?php echo esc_attr( str_replace( ' ', 'T', (string) $itmms_notice['start_date'] ) ); ?>"><?php echo esc_html( date_i18n( get_option( 'date_format' ), strtotime( (string) $itmms_notice['start_date'] ) ) ); ?></time>
+						<time datetime="<?php echo esc_attr( str_replace( ' ', 'T', (string) $itmms_notice['start_date'] ) ); ?>"><?php echo esc_html( ITMMS_Hijri::format_date( (string) get_option( 'date_format' ), (int) strtotime( (string) $itmms_notice['start_date'] ), $language ) ); ?></time>
 					<?php endif; ?>
 				</div>
 				<?php break; // Show only the top priority notice in banner mode ?>
@@ -127,7 +127,7 @@ $itmms_active_label = 1 === count( $notices )
 				<article class="itmms-public-announcements__item itmms-public-announcements__item--<?php echo esc_attr( (string) $itmms_notice['announcement_type'] ); ?>">
 					<div class="itmms-public-announcements__item-head">
 						<span><?php echo esc_html( $labels[ (string) $itmms_notice['announcement_type'] ] ?? $labels['general'] ); ?></span>
-						<?php if ( $show_date ) : ?><time datetime="<?php echo esc_attr( str_replace( ' ', 'T', (string) $itmms_notice['start_date'] ) ); ?>"><?php echo esc_html( date_i18n( get_option( 'date_format' ), strtotime( (string) $itmms_notice['start_date'] ) ) ); ?></time><?php endif; ?>
+						<?php if ( $show_date ) : ?><time datetime="<?php echo esc_attr( str_replace( ' ', 'T', (string) $itmms_notice['start_date'] ) ); ?>"><?php echo esc_html( ITMMS_Hijri::format_date( (string) get_option( 'date_format' ), (int) strtotime( (string) $itmms_notice['start_date'] ), $language ) ); ?></time><?php endif; ?>
 					</div>
 					<h3><?php echo esc_html( (string) $itmms_notice['title'] ); ?></h3>
 					<?php if ( '' !== (string) $itmms_notice['content'] ) : ?><p><?php echo nl2br( esc_html( (string) $itmms_notice['content'] ) ); ?></p><?php endif; ?>

@@ -213,9 +213,85 @@ final class ITMMS_Hijri {
 	}
 
 	/**
-	 * Localize digits inside a Gregorian date label for bn/ar.
+	 * Gregorian month names in a design's own language.
+	 *
+	 * @return array<int,string>
 	 */
-	public static function format_label( string $label, string $language ): string {
+	public static function gregorian_months( string $language, bool $short = false ): array {
+		$months = [
+			'en' => [ 1 => 'January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December' ],
+			'bn' => [ 1 => 'জানুয়ারি', 'ফেব্রুয়ারি', 'মার্চ', 'এপ্রিল', 'মে', 'জুন', 'জুলাই', 'আগস্ট', 'সেপ্টেম্বর', 'অক্টোবর', 'নভেম্বর', 'ডিসেম্বর' ],
+			'ar' => [ 1 => 'يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر' ],
+		];
+		if ( $short && 'bn' === $language ) {
+			return [ 1 => 'জানু', 'ফেব্রু', 'মার্চ', 'এপ্রিল', 'মে', 'জুন', 'জুলাই', 'আগস্ট', 'সেপ্টে', 'অক্টো', 'নভে', 'ডিসে' ];
+		}
+
+		return $months[ $language ] ?? $months['en'];
+	}
+
+	/**
+	 * Weekday names in a design's own language, Sunday first.
+	 *
+	 * @return array<int,string>
+	 */
+	public static function weekdays( string $language, bool $short = false ): array {
+		$full = [
+			'en' => [ 'Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday' ],
+			'bn' => [ 'রবিবার', 'সোমবার', 'মঙ্গলবার', 'বুধবার', 'বৃহস্পতিবার', 'শুক্রবার', 'শনিবার' ],
+			'ar' => [ 'الأحد', 'الإثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة', 'السبت' ],
+		];
+		$abbr = [
+			'en' => [ 'Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat' ],
+			'bn' => [ 'রবি', 'সোম', 'মঙ্গল', 'বুধ', 'বৃহঃ', 'শুক্র', 'শনি' ],
+			'ar' => [ 'أحد', 'إثن', 'ثلا', 'أرب', 'خمي', 'جمع', 'سبت' ],
+		];
+		$names = $short ? $abbr : $full;
+
+		return $names[ $language ] ?? $names['en'];
+	}
+
+	/**
+	 * A Gregorian date in the design's language, whatever the site language is.
+	 *
+	 * @param string $format    PHP date format.
+	 * @param int    $timestamp Local time, as strtotime() reads a stored date.
+	 * @param string $language  en, bn or ar. English follows the site language, like its labels.
+	 */
+	public static function format_date( string $format, int $timestamp, string $language ): string {
+		if ( ! in_array( $language, [ 'bn', 'ar' ], true ) ) {
+			return (string) date_i18n( $format, $timestamp );
+		}
+
+		$month   = (int) gmdate( 'n', $timestamp );
+		$weekday = (int) gmdate( 'w', $timestamp );
+		$label   = '';
+		$length  = strlen( $format );
+		for ( $i = 0; $i < $length; $i++ ) {
+			$char = $format[ $i ];
+			switch ( $char ) {
+				case '\\':
+					$label .= $format[ ++$i ] ?? '';
+					break;
+				case 'F':
+				case 'M':
+					$label .= self::gregorian_months( $language, 'M' === $char )[ $month ];
+					break;
+				case 'l':
+				case 'D':
+					$label .= self::weekdays( $language, 'D' === $char )[ $weekday ];
+					break;
+				case 'a':
+				case 'A':
+					$label .= self::format_clock( gmdate( 'A', $timestamp ), $language );
+					break;
+				case 'S':
+					break;
+				default:
+					$label .= ctype_alpha( $char ) ? gmdate( $char, $timestamp ) : $char;
+			}
+		}
+
 		return self::number( $label, $language );
 	}
 

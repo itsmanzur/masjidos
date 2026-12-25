@@ -54,7 +54,7 @@ $itmms_search_id = 'itmms-minbar-search-' . wp_unique_id();
 				<?php
 				$itmms_date_raw = (string) ( $itmms_row['date'] ?? '' );
 				$itmms_date_ts  = $itmms_date_raw ? strtotime( $itmms_date_raw ) : false;
-				$itmms_date     = $itmms_date_ts ? ITMMS_Hijri::format_label( date_i18n( get_option( 'date_format' ), $itmms_date_ts ), $language ) : '';
+				$itmms_date     = $itmms_date_ts ? ITMMS_Hijri::format_date( (string) get_option( 'date_format' ), (int) $itmms_date_ts, $language ) : '';
 				?>
 				<li class="itmms-public-minbar__list-item">
 					<div class="itmms-public-minbar__list-main">

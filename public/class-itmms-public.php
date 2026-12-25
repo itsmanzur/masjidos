@@ -123,10 +123,7 @@ final class ITMMS_Public {
 		$meta = $data['meta'];
 		$next = $data['next_prayer'];
 		$next_name = isset( $next['key'] ) ? $this->prayer_label( (string) $next['key'], $language, (string) ( $next['name'] ?? '' ) ) : (string) ( $next['name'] ?? '' );
-		$date_label = ITMMS_Hijri::format_label(
-			date_i18n( get_option( 'date_format' ), strtotime( (string) ( $data['date'] ?? 'now' ) ) ),
-			$language
-		);
+		$date_label = ITMMS_Hijri::format_date( (string) get_option( 'date_format' ), (int) strtotime( (string) ( $data['date'] ?? 'now' ) ), $language );
 		$show_hijri = 'no' !== strtolower( (string) $atts['hijri'] );
 		$hijri_label = $show_hijri ? $this->hijri_label_for_date( (string) ( $data['date'] ?? 'now' ), $settings, $language ) : '';
 		$show_qibla = 'yes' === strtolower( (string) $atts['qibla'] );
@@ -147,6 +144,13 @@ final class ITMMS_Public {
 		$trust_note = (string) ( $labels['moon_note'] ?? '' );
 
 		if ( empty( $designs[ $design ] ) || 'free' !== ( $designs[ $design ]['tier'] ?? 'free' ) ) {
+			$atts['language'] = $language;
+			foreach ( $data['prayers'] as $index => $prayer ) {
+				$data['prayers'][ $index ]['name'] = $this->prayer_label( (string) ( $prayer['key'] ?? '' ), $language, (string) ( $prayer['name'] ?? '' ) );
+			}
+			if ( is_array( $next ) ) {
+				$data['next_prayer']['name'] = $next_name;
+			}
 			$rendered = apply_filters( 'masjidos_render_prayer_widget_design', '', $design, $data, $atts, $designs );
 			if ( is_string( $rendered ) && '' !== $rendered ) {
 				return $this->safe_kses( $rendered );
@@ -252,6 +256,7 @@ final class ITMMS_Public {
 		}
 
 		if ( empty( $designs[ $design ] ) || 'free' !== ( $designs[ $design ]['tier'] ?? 'free' ) ) {
+			$atts['language'] = $language;
 			$rendered = apply_filters( 'masjidos_render_monthly_prayer_widget_design', '', $design, $data, $atts, $designs );
 			if ( is_string( $rendered ) && '' !== $rendered ) {
 				return $this->safe_kses( $rendered );
@@ -616,7 +621,7 @@ final class ITMMS_Public {
 			return '<div class="itmms-public-announcement-empty">' .
 				'<strong>' . esc_html__( 'Jumuah widget is disabled', 'masjidos' ) . '</strong>' .
 				'<p>' . esc_html__( 'Enable Jumuah in Prayer Setup → Jumuah, then publish this block or shortcode.', 'masjidos' ) . '</p>' .
-				'<code>[masjidos_jumuah]</code>' .
+				'<code>&#091;masjidos_jumuah&#093;</code>' .
 			'</div>';
 		}
 
@@ -624,6 +629,7 @@ final class ITMMS_Public {
 		$designs = $this->get_jumuah_designs();
 		$language = $this->normalize_language( (string) $atts['language'] );
 		$labels = $this->jumuah_labels( $language );
+		$atts['language'] = $language;
 		$show_meta = 'yes' === strtolower( (string) $atts['meta'] );
 		$is_compact = 'compact' === $design;
 		if ( ! $has_custom_title ) {

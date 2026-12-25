@@ -168,7 +168,7 @@ trait ITMMS_REST_Dashboard {
 			$upcoming_hijri = ITMMS_Hijri::for_date( $date, $hijri_adj, $ui_language );
 			$upcoming_days[] = [
 				'date'    => (string) ( $row['date'] ?? $date->format( 'Y-m-d' ) ),
-				'label'   => 'en' === $ui_language ? $date->format( 'D, M j' ) : date_i18n( 'D, M j', $date->getTimestamp() ),
+				'label'   => 'en' === $ui_language ? $date->format( 'D, M j' ) : ITMMS_Hijri::format_date( 'D, M j', (int) strtotime( $date->format( 'Y-m-d' ) ), $ui_language ),
 				'hijri'   => (string) ( $upcoming_hijri['label'] ?? '' ),
 				'is_today'=> 0 === $i,
 				'prayers' => [

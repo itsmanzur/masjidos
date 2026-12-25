@@ -184,7 +184,7 @@ $month_dropdown_names = [
 $active_dropdown_months = $month_dropdown_names[ $language ] ?? $month_dropdown_names['en'];
 
 // Formatted month title label
-$current_month_title = date_i18n( 'F Y', $month_start->getTimestamp() );
+$current_month_title = date_i18n( 'F Y', (int) gmmktime( 0, 0, 0, $month, 1, $year ) );
 if ( 'bn' === $language ) {
 	$current_month_title = $active_dropdown_months[ $month ] . ' ' . ITMMS_Hijri::number( (string) $year, 'bn' );
 } elseif ( 'ar' === $language ) {
