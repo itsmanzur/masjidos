@@ -233,7 +233,7 @@
 			error.hidden = true;
 		}
 
-		fetch( endpoint + '?' + params.toString(), {
+		fetch( endpoint + ( endpoint.indexOf( '?' ) === -1 ? '?' : '&' ) + params.toString(), {
 			credentials: 'same-origin',
 			headers: { Accept: 'application/json' }
 		} )
@@ -425,7 +425,7 @@
 		widget.classList.add( 'is-loading' );
 		widget.setAttribute( 'aria-busy', 'true' );
 
-		var url = endpoint + '?month=' + month + '&year=' + year + '&language=' + language + '&title=' + encodeURIComponent( title );
+		var url = endpoint + ( endpoint.indexOf( '?' ) === -1 ? '?' : '&' ) + 'month=' + month + '&year=' + year + '&language=' + language + '&title=' + encodeURIComponent( title );
 
 		fetch( url )
 			.then( function ( response ) {

@@ -740,15 +740,15 @@ final class ITMMS_Ask_Imam {
 	 */
 	private function enqueue_public_assets(): void {
 		wp_enqueue_style(
-			'itmms-public-font',
-			'https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap',
+			'itmms-fonts',
+			ITMMS_PLUGIN_URL . 'public/assets/css/tv-fonts.css',
 			[],
 			ITMMS_VERSION
 		);
 		wp_enqueue_style(
 			'itmms-public',
 			ITMMS_PLUGIN_URL . 'public/assets/css/public.css',
-			[ 'itmms-public-font' ],
+			[ 'itmms-fonts' ],
 			ITMMS_VERSION
 		);
 		wp_enqueue_script(

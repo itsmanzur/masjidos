@@ -281,7 +281,7 @@ msgstr "৪. প্রকাশ ও TV"
 msgid "5 minutes"
 msgstr "৫ মিনিট"
 
-#: admin/assets/js/block-editor.js:1089 admin/assets/js/modules/docs.js:1005 admin/assets/js/modules/docs.js:1040 admin/assets/js/modules/features.js:263 public/class-itmms-public.php:966 public/trait-itmms-public-blocks.php:261
+#: admin/assets/js/block-editor.js:1089 admin/assets/js/modules/docs.js:1005 admin/assets/js/modules/docs.js:1040 admin/assets/js/modules/features.js:263 public/class-itmms-public.php:972 public/trait-itmms-public-blocks.php:261
 msgid "99 Names of Allah"
 msgstr "আল্লাহর ৯৯ নাম"
 
@@ -681,7 +681,7 @@ msgstr "ঘোষণা"
 msgid "Announcements & Notices"
 msgstr "ঘোষণা ও নোটিশ"
 
-#: public/class-itmms-public.php:486
+#: public/class-itmms-public.php:491
 msgid "Announcements are disabled"
 msgstr "ঘোষণা মডিউল নিষ্ক্রিয়"
 
@@ -753,7 +753,7 @@ msgstr "এপ্রিল"
 msgid "Aqeedah"
 msgstr "আকিদা"
 
-#: admin/assets/js/app.js:202 admin/assets/js/article-editor.js:64 admin/assets/js/modules/docs.js:706 admin/assets/js/modules/docs.js:719 admin/assets/js/modules/docs.js:731 admin/assets/js/modules/docs.js:743 admin/assets/js/modules/docs.js:757 admin/assets/js/modules/docs.js:773 admin/assets/js/modules/docs.js:785 admin/assets/js/modules/features.js:23 admin/assets/js/modules/settings.js:39 includes/class-itmms-education.php:252 includes/class-itmms-education.php:397 includes/class-itmms-education.php:445 public/class-itmms-public.php:1097
+#: admin/assets/js/app.js:202 admin/assets/js/article-editor.js:64 admin/assets/js/modules/docs.js:706 admin/assets/js/modules/docs.js:719 admin/assets/js/modules/docs.js:731 admin/assets/js/modules/docs.js:743 admin/assets/js/modules/docs.js:757 admin/assets/js/modules/docs.js:773 admin/assets/js/modules/docs.js:785 admin/assets/js/modules/features.js:23 admin/assets/js/modules/settings.js:39 includes/class-itmms-education.php:252 includes/class-itmms-education.php:397 includes/class-itmms-education.php:445 public/class-itmms-public.php:1103
 msgid "Arabic"
 msgstr "আরবি"
 
@@ -961,7 +961,7 @@ msgstr "সুরার সুন্দর তিলাওয়াত স্ট্
 msgid "Audio Quran"
 msgstr "অডিও কুরআন"
 
-#: admin/assets/js/block-editor.js:1143 admin/assets/js/modules/docs.js:1009 admin/assets/js/modules/docs.js:1050 admin/assets/js/modules/features.js:276 includes/elementor/widgets/class-itmms-elementor-education.php:72 public/class-itmms-public.php:1018 public/trait-itmms-public-blocks.php:274
+#: admin/assets/js/block-editor.js:1143 admin/assets/js/modules/docs.js:1009 admin/assets/js/modules/docs.js:1050 admin/assets/js/modules/features.js:276 includes/elementor/widgets/class-itmms-elementor-education.php:72 public/class-itmms-public.php:1024 public/trait-itmms-public-blocks.php:274
 msgid "Audio Quran Player"
 msgstr "অডিও কুরআন প্লেয়ার"
 
@@ -1054,7 +1054,7 @@ msgstr "ব্যাকগ্রাউন্ড কালার"
 msgid "Balanced prayer times card with Qibla and meta panel."
 msgstr "কিবলা ও তথ্য প্যানেলসহ ভারসাম্যপূর্ণ নামাজের সময়ের কার্ড।"
 
-#: admin/assets/js/app.js:201 admin/assets/js/article-editor.js:63 admin/assets/js/modules/docs.js:706 admin/assets/js/modules/docs.js:719 admin/assets/js/modules/docs.js:731 admin/assets/js/modules/docs.js:743 admin/assets/js/modules/docs.js:757 admin/assets/js/modules/docs.js:773 admin/assets/js/modules/docs.js:785 admin/assets/js/modules/features.js:22 admin/assets/js/modules/features.js:241 admin/assets/js/modules/features.js:254 admin/assets/js/modules/features.js:267 admin/assets/js/modules/settings.js:38 includes/class-itmms-education.php:251 includes/class-itmms-education.php:396 includes/class-itmms-education.php:444 public/class-itmms-public.php:1096
+#: admin/assets/js/app.js:201 admin/assets/js/article-editor.js:63 admin/assets/js/modules/docs.js:706 admin/assets/js/modules/docs.js:719 admin/assets/js/modules/docs.js:731 admin/assets/js/modules/docs.js:743 admin/assets/js/modules/docs.js:757 admin/assets/js/modules/docs.js:773 admin/assets/js/modules/docs.js:785 admin/assets/js/modules/features.js:22 admin/assets/js/modules/features.js:241 admin/assets/js/modules/features.js:254 admin/assets/js/modules/features.js:267 admin/assets/js/modules/settings.js:38 includes/class-itmms-education.php:251 includes/class-itmms-education.php:396 includes/class-itmms-education.php:444 public/class-itmms-public.php:1102
 msgid "Bangla"
 msgstr "বাংলা"
 
@@ -1491,7 +1491,7 @@ msgstr "উইজেট লেবেল বদলায়। আর্টিকে
 msgid "Charcoal"
 msgstr "গাঢ় ধূসর"
 
-#: public/class-itmms-public.php:574
+#: public/class-itmms-public.php:579
 msgid "Check back later for community lectures, prayers, and charity events."
 msgstr "কমিউনিটির আলোচনা, নামাজ ও দান কার্যক্রমের জন্য পরে আবার দেখুন।"
 
@@ -1623,7 +1623,7 @@ msgstr "%2$s থেকে %1$d দিন মুছেছে।"
 msgid "Click a city preset or use your browser location to auto-fill coordinates, timezone, and calculation method."
 msgstr "একটি শহর বেছে নিন বা ব্রাউজারের অবস্থান ব্যবহার করুন; স্থানাঙ্ক, টাইমজোন ও গণনা পদ্ধতি নিজে থেকে বসে যাবে।"
 
-#: admin/assets/js/modules/shared.js:256
+#: admin/assets/js/modules/shared.js:260
 msgid "Click again to confirm"
 msgstr "নিশ্চিত করতে আবার ক্লিক করুন"
 
@@ -2015,7 +2015,7 @@ msgstr "কমিউনিটি পেজ বা মসজিদের নো�
 msgid "Create a public notice list or compact ticker from your active announcements."
 msgstr "সক্রিয় ঘোষণা থেকে পাবলিক নোটিশ তালিকা বা কমপ্যাক্ট টিকার তৈরি করুন।"
 
-#: public/class-itmms-public.php:516
+#: public/class-itmms-public.php:521
 msgid "Create a published notice whose start date has arrived and end date has not passed."
 msgstr "এমন একটি প্রকাশিত নোটিশ তৈরি করুন যার শুরুর তারিখ হয়েছে এবং শেষের তারিখ পার হয়নি।"
 
@@ -2307,7 +2307,7 @@ msgstr "ডিম শুরু"
 msgid "Disabled"
 msgstr "নিষ্ক্রিয়"
 
-#: admin/assets/js/modules/shared.js:220
+#: admin/assets/js/modules/shared.js:224
 msgid "Dismiss"
 msgstr "বন্ধ করুন"
 
@@ -2515,7 +2515,7 @@ msgstr "ইসলামিক বিশেষ দিন হাইলাইট �
 msgid "Duas"
 msgstr "দোয়া"
 
-#: admin/assets/js/block-editor.js:651 admin/assets/js/block-editor.js:740 admin/assets/js/modules/docs.js:626 admin/assets/js/modules/features.js:86 includes/class-itmms-duas-azkar.php:23 includes/class-itmms-settings.php:242 includes/elementor/widgets/class-itmms-elementor-custom-duas.php:68 includes/elementor/widgets/class-itmms-elementor-custom-duas.php:69 public/class-itmms-public.php:384 public/trait-itmms-public-blocks.php:150 public/trait-itmms-public-blocks.php:168
+#: admin/assets/js/block-editor.js:651 admin/assets/js/block-editor.js:740 admin/assets/js/modules/docs.js:626 admin/assets/js/modules/features.js:86 includes/class-itmms-duas-azkar.php:23 includes/class-itmms-settings.php:242 includes/elementor/widgets/class-itmms-elementor-custom-duas.php:68 includes/elementor/widgets/class-itmms-elementor-custom-duas.php:69 public/class-itmms-public.php:389 public/trait-itmms-public-blocks.php:150 public/trait-itmms-public-blocks.php:168
 msgid "Duas & Azkar"
 msgstr "দোয়া ও আজকার"
 
@@ -2527,7 +2527,7 @@ msgstr "দোয়া ও আজকার অ্যাট্রিবিউট"
 msgid "Duas & Azkar Generator"
 msgstr "দোয়া ও আজকার জেনারেটর"
 
-#: public/class-itmms-public.php:402
+#: public/class-itmms-public.php:407
 msgid "Duas & Azkar is disabled"
 msgstr "দোয়া ও আজকার নিষ্ক্রিয় আছে"
 
@@ -2583,7 +2583,7 @@ msgstr "যেমন: ইমাম / আলেমের নাম"
 msgid "e.g. Imam, Guest khatib"
 msgstr "যেমন: ইমাম, অতিথি খতিব"
 
-#: admin/assets/js/modules/announcements.js:84 admin/assets/js/modules/dashboard.js:295 admin/assets/js/modules/dashboard.js:412 admin/assets/js/modules/events.js:80 admin/assets/js/modules/minbar.js:247 admin/assets/js/modules/minbar.js:302 admin/assets/js/modules/minbar.js:484 admin/assets/js/modules/minbar.js:630 admin/assets/js/modules/settings.js:956 includes/class-itmms-ask-imam.php:440 includes/class-itmms-ask-imam.php:527 public/trait-itmms-public-helpers.php:635
+#: admin/assets/js/modules/announcements.js:84 admin/assets/js/modules/dashboard.js:295 admin/assets/js/modules/dashboard.js:412 admin/assets/js/modules/events.js:80 admin/assets/js/modules/minbar.js:247 admin/assets/js/modules/minbar.js:302 admin/assets/js/modules/minbar.js:484 admin/assets/js/modules/minbar.js:630 admin/assets/js/modules/settings.js:956 includes/class-itmms-ask-imam.php:440 includes/class-itmms-ask-imam.php:527 public/trait-itmms-public-helpers.php:617
 msgid "Edit"
 msgstr "সম্পাদনা"
 
@@ -2643,7 +2643,7 @@ msgstr "স্লট সম্পাদনা"
 msgid "Edit the full text ↗"
 msgstr "পুরো লেখা সম্পাদনা করুন ↗"
 
-#: public/trait-itmms-public-helpers.php:645
+#: public/trait-itmms-public-helpers.php:627
 msgid "Edit this module in MasjidOS Admin"
 msgstr "MasjidOS অ্যাডমিনে এই মডিউল এডিট করুন"
 
@@ -2695,7 +2695,7 @@ msgstr "এমেরাল্ড"
 msgid "Emerald (default)"
 msgstr "সবুজ (ডিফল্ট)"
 
-#: public/class-itmms-public.php:618
+#: public/class-itmms-public.php:623
 msgid "Enable Jumuah in Prayer Setup → Jumuah, then publish this block or shortcode."
 msgstr "Prayer Setup → Jumuah-এ জুমা চালু করুন, তারপর এই ব্লক বা শর্টকোড প্রকাশ করুন।"
 
@@ -2711,15 +2711,15 @@ msgstr "মডিউল চালু করুন →"
 msgid "Enable overnight dim (screen softens overnight)"
 msgstr "রাতের ডিম চালু করুন (স্ক্রিন নরম হয়)"
 
-#: public/class-itmms-public.php:487
+#: public/class-itmms-public.php:492
 msgid "Enable the Announcements module before using this shortcode."
 msgstr "এই শর্টকোড ব্যবহারের আগে ঘোষণা মডিউল সক্রিয় করুন।"
 
-#: public/class-itmms-public.php:403
+#: public/class-itmms-public.php:408
 msgid "Enable the Duas & Azkar module before using this shortcode."
 msgstr "এই shortcode ব্যবহারের আগে Duas & Azkar module সক্রিয় করুন।"
 
-#: public/class-itmms-public.php:552
+#: public/class-itmms-public.php:557
 msgid "Enable the Events module before using this shortcode."
 msgstr "এই শর্টকোড ব্যবহারের আগে Events মডিউল চালু করুন।"
 
@@ -2739,7 +2739,7 @@ msgstr "শেষ"
 msgid "Ends %s"
 msgstr "শেষ %s"
 
-#: admin/assets/js/app.js:200 admin/assets/js/article-editor.js:62 admin/assets/js/block-editor.js:26 admin/assets/js/modules/docs.js:706 admin/assets/js/modules/docs.js:719 admin/assets/js/modules/docs.js:731 admin/assets/js/modules/docs.js:743 admin/assets/js/modules/docs.js:757 admin/assets/js/modules/docs.js:773 admin/assets/js/modules/docs.js:785 admin/assets/js/modules/features.js:21 admin/assets/js/modules/features.js:241 admin/assets/js/modules/features.js:254 admin/assets/js/modules/features.js:267 admin/assets/js/modules/settings.js:37 includes/class-itmms-education.php:250 includes/class-itmms-education.php:395 includes/class-itmms-education.php:443 includes/elementor/class-itmms-elementor-widget-base.php:71 public/class-itmms-public.php:1095
+#: admin/assets/js/app.js:200 admin/assets/js/article-editor.js:62 admin/assets/js/block-editor.js:26 admin/assets/js/modules/docs.js:706 admin/assets/js/modules/docs.js:719 admin/assets/js/modules/docs.js:731 admin/assets/js/modules/docs.js:743 admin/assets/js/modules/docs.js:757 admin/assets/js/modules/docs.js:773 admin/assets/js/modules/docs.js:785 admin/assets/js/modules/features.js:21 admin/assets/js/modules/features.js:241 admin/assets/js/modules/features.js:254 admin/assets/js/modules/features.js:267 admin/assets/js/modules/settings.js:37 includes/class-itmms-education.php:250 includes/class-itmms-education.php:395 includes/class-itmms-education.php:443 includes/elementor/class-itmms-elementor-widget-base.php:71 public/class-itmms-public.php:1101
 msgid "English"
 msgstr "ইংরেজি"
 
@@ -2807,7 +2807,7 @@ msgstr "ইভেন্ট আপডেট হয়েছে।"
 msgid "Events"
 msgstr "ইভেন্ট"
 
-#: public/class-itmms-public.php:551
+#: public/class-itmms-public.php:556
 msgid "Events are disabled"
 msgstr "ইভেন্ট বন্ধ আছে"
 
@@ -3196,7 +3196,7 @@ msgstr "ফুলস্ক্রিন মসজিদ TV বোর্ড — �
 msgid "Funds and accounts"
 msgstr "তহবিল ও হিসাব"
 
-#: admin/assets/js/block-data.js:584 admin/assets/js/block-editor.js:569 admin/assets/js/modules/announcements.js:90 admin/assets/js/modules/docs.js:774 includes/elementor/widgets/class-itmms-elementor-announcements.php:113 public/class-itmms-public.php:1093 public/trait-itmms-public-helpers.php:485
+#: admin/assets/js/block-data.js:584 admin/assets/js/block-editor.js:569 admin/assets/js/modules/announcements.js:90 admin/assets/js/modules/docs.js:774 includes/elementor/widgets/class-itmms-elementor-announcements.php:113 public/class-itmms-public.php:1099 public/trait-itmms-public-helpers.php:485
 msgid "General"
 msgstr "সাধারণ"
 
@@ -3357,7 +3357,7 @@ msgstr "হাদিস"
 msgid "Hadith of Day"
 msgstr "দিনের হাদিস"
 
-#: admin/assets/js/block-editor.js:1041 admin/assets/js/modules/docs.js:1030 admin/assets/js/modules/features.js:250 includes/elementor/widgets/class-itmms-elementor-education.php:70 public/class-itmms-public.php:914 public/trait-itmms-public-blocks.php:248
+#: admin/assets/js/block-editor.js:1041 admin/assets/js/modules/docs.js:1030 admin/assets/js/modules/features.js:250 includes/elementor/widgets/class-itmms-elementor-education.php:70 public/class-itmms-public.php:920 public/trait-itmms-public-blocks.php:248
 msgid "Hadith of the Day"
 msgstr "দিনের হাদিস"
 
@@ -3846,7 +3846,7 @@ msgstr "ইশরাক"
 msgid "Ishraq Minutes After Sunrise"
 msgstr "সূর্যোদয়ের কত মিনিট পর ইশরাক"
 
-#: admin/assets/js/block-editor.js:1192 admin/assets/js/modules/docs.js:986 admin/assets/js/modules/features.js:289 public/class-itmms-public.php:1067 public/class-itmms-public.php:1090 public/class-itmms-public.php:1099 public/trait-itmms-public-blocks.php:286
+#: admin/assets/js/block-editor.js:1192 admin/assets/js/modules/docs.js:986 admin/assets/js/modules/features.js:289 public/class-itmms-public.php:1073 public/class-itmms-public.php:1096 public/class-itmms-public.php:1105 public/trait-itmms-public-blocks.php:286
 msgid "Islamic Articles"
 msgstr "ইসলামিক আর্টিকেল"
 
@@ -3854,7 +3854,7 @@ msgstr "ইসলামিক আর্টিকেল"
 msgid "Islamic Articles Grid"
 msgstr "ইসলামিক প্রবন্ধ গ্রিড"
 
-#: admin/assets/js/block-editor.js:338 admin/assets/js/modules/docs.js:235 admin/assets/js/modules/docs.js:616 admin/assets/js/modules/features.js:71 includes/elementor/widgets/class-itmms-elementor-islamic-calendar.php:67 includes/elementor/widgets/class-itmms-elementor-islamic-calendar.php:68 public/class-itmms-public.php:282 public/trait-itmms-public-blocks.php:79
+#: admin/assets/js/block-editor.js:338 admin/assets/js/modules/docs.js:235 admin/assets/js/modules/docs.js:616 admin/assets/js/modules/features.js:71 includes/elementor/widgets/class-itmms-elementor-islamic-calendar.php:67 includes/elementor/widgets/class-itmms-elementor-islamic-calendar.php:68 public/class-itmms-public.php:287 public/trait-itmms-public-blocks.php:79
 msgid "Islamic Calendar"
 msgstr "ইসলামিক ক্যালেন্ডার"
 
@@ -3976,7 +3976,7 @@ msgstr "জুমা জেনারেটর"
 msgid "Jumuah information"
 msgstr "জুমার তথ্য"
 
-#: admin/assets/js/block-editor.js:814 admin/assets/js/modules/docs.js:884 includes/elementor/widgets/class-itmms-elementor-minbar.php:72 public/class-itmms-public.php:682 public/class-itmms-public.php:696 public/trait-itmms-public-blocks.php:186
+#: admin/assets/js/block-editor.js:814 admin/assets/js/modules/docs.js:884 includes/elementor/widgets/class-itmms-elementor-minbar.php:72 public/class-itmms-public.php:688 public/class-itmms-public.php:702 public/trait-itmms-public-blocks.php:186
 msgid "Jumuah Khutbah Archive"
 msgstr "জুমার খুতবা আর্কাইভ"
 
@@ -3993,7 +3993,7 @@ msgstr "জুমার ভাষা ট্যাগ"
 msgid "Jumuah Notice"
 msgstr "জুমার নোটিশ"
 
-#: admin/assets/js/block-editor.js:470 admin/assets/js/modules/docs.js:588 includes/class-itmms-templates.php:471 public/class-itmms-public.php:598 public/trait-itmms-public-blocks.php:110 public/trait-itmms-public-helpers.php:253
+#: admin/assets/js/block-editor.js:470 admin/assets/js/modules/docs.js:588 includes/class-itmms-templates.php:471 public/class-itmms-public.php:603 public/trait-itmms-public-blocks.php:110 public/trait-itmms-public-helpers.php:253
 msgid "Jumuah Prayer"
 msgstr "জুমার নামাজ"
 
@@ -4021,7 +4021,7 @@ msgstr "জুমার সময়"
 msgid "Jumuah Widget"
 msgstr "জুমা উইজেট"
 
-#: public/class-itmms-public.php:617
+#: public/class-itmms-public.php:622
 msgid "Jumuah widget is disabled"
 msgstr "জুমা উইজেট বন্ধ আছে"
 
@@ -4652,7 +4652,7 @@ msgstr "মসজিদ"
 msgid "Masjid & Prayer"
 msgstr "মসজিদ ও নামাজ"
 
-#: admin/assets/js/app.js:116 admin/assets/js/modules/shared.js:285
+#: admin/assets/js/app.js:116 admin/assets/js/modules/shared.js:289
 msgid "Masjid Admin"
 msgstr "মসজিদ প্রশাসক"
 
@@ -4676,7 +4676,7 @@ msgstr "মসজিদের নাম"
 msgid "Masjid news"
 msgstr "মসজিদের খবর"
 
-#: admin/assets/js/block-editor.js:525 admin/assets/js/modules/docs.js:647 includes/class-itmms-templates.php:472 includes/elementor/widgets/class-itmms-elementor-announcements.php:68 includes/elementor/widgets/class-itmms-elementor-announcements.php:69 public/class-itmms-public.php:472 public/trait-itmms-public-blocks.php:123 public/trait-itmms-public-helpers.php:478
+#: admin/assets/js/block-editor.js:525 admin/assets/js/modules/docs.js:647 includes/class-itmms-templates.php:472 includes/elementor/widgets/class-itmms-elementor-announcements.php:68 includes/elementor/widgets/class-itmms-elementor-announcements.php:69 public/class-itmms-public.php:477 public/trait-itmms-public-blocks.php:123 public/trait-itmms-public-helpers.php:478
 msgid "Masjid Notices"
 msgstr "মসজিদের নোটিশ"
 
@@ -5060,7 +5060,7 @@ msgstr "মাস/বছর নেভিগেশন"
 msgid "Monthly Compact Design"
 msgstr "মাসিক কমপ্যাক্ট ডিজাইন"
 
-#: admin/assets/js/block-editor.js:394 admin/assets/js/modules/docs.js:602 includes/elementor/widgets/class-itmms-elementor-monthly-timetable.php:28 includes/elementor/widgets/class-itmms-elementor-monthly-timetable.php:68 includes/elementor/widgets/class-itmms-elementor-monthly-timetable.php:69 public/class-itmms-public.php:176 public/trait-itmms-public-blocks.php:93 public/trait-itmms-public-helpers.php:314
+#: admin/assets/js/block-editor.js:394 admin/assets/js/modules/docs.js:602 includes/elementor/widgets/class-itmms-elementor-monthly-timetable.php:28 includes/elementor/widgets/class-itmms-elementor-monthly-timetable.php:68 includes/elementor/widgets/class-itmms-elementor-monthly-timetable.php:69 public/class-itmms-public.php:180 public/trait-itmms-public-blocks.php:93 public/trait-itmms-public-helpers.php:314
 msgid "Monthly Prayer Timetable"
 msgstr "মাসিক নামাজের সময়সূচি"
 
@@ -5281,7 +5281,7 @@ msgstr "নিকাহ সার্টিফিকেট"
 msgid "No"
 msgstr "না"
 
-#: public/class-itmms-public.php:515
+#: public/class-itmms-public.php:520
 msgid "No active notices"
 msgstr "কোনো সক্রিয় নোটিশ নেই"
 
@@ -5301,7 +5301,7 @@ msgstr "Trash-এ কোনো আর্টিকেল পাওয়া যা�
 msgid "No articles found."
 msgstr "কোনো আর্টিকেল পাওয়া যায়নি।"
 
-#: public/class-itmms-public.php:1091
+#: public/class-itmms-public.php:1097
 msgid "No articles published yet."
 msgstr "এখনো কোনো প্রবন্ধ প্রকাশিত হয়নি।"
 
@@ -5445,7 +5445,7 @@ msgstr "কোনো সূরা নেই"
 msgid "No timetable entries found for this month."
 msgstr "এই মাসের জন্য কোনো সময়সূচি পাওয়া যায়নি।"
 
-#: public/class-itmms-public.php:573
+#: public/class-itmms-public.php:578
 msgid "No upcoming events"
 msgstr "কোনো আসন্ন ইভেন্ট নেই"
 
@@ -6614,7 +6614,7 @@ msgstr "কুরআন রেফারেন্স"
 msgid "Quran Verse"
 msgstr "কুরআনের আয়াত"
 
-#: admin/assets/js/block-editor.js:991 admin/assets/js/modules/docs.js:1020 admin/assets/js/modules/features.js:237 includes/elementor/widgets/class-itmms-elementor-education.php:69 public/class-itmms-public.php:860 public/trait-itmms-public-blocks.php:234
+#: admin/assets/js/block-editor.js:991 admin/assets/js/modules/docs.js:1020 admin/assets/js/modules/features.js:237 includes/elementor/widgets/class-itmms-elementor-education.php:69 public/class-itmms-public.php:866 public/trait-itmms-public-blocks.php:234
 msgid "Quran Verse of the Day"
 msgstr "দিনের কুরআনের আয়াত"
 
@@ -6679,7 +6679,7 @@ msgstr "রমজান মুবারক"
 msgid "Ramadan Special"
 msgstr "রমজান স্পেশাল"
 
-#: includes/class-itmms-duas-azkar.php:49 public/class-itmms-public.php:1092
+#: includes/class-itmms-duas-azkar.php:49 public/class-itmms-public.php:1098
 msgid "Read"
 msgstr "পড়েছি"
 
@@ -6813,7 +6813,7 @@ msgstr "সব ইমপোর্ট করা দিন প্রতিস্�
 msgid "Replace what is on this page"
 msgstr "এই পেজের সব বদলে দিন"
 
-#: admin/assets/js/modules/shared.js:159 admin/assets/js/modules/shared.js:167
+#: admin/assets/js/modules/shared.js:163 admin/assets/js/modules/shared.js:171
 msgid "Request failed"
 msgstr "অনুরোধ ব্যর্থ হয়েছে"
 
@@ -7065,7 +7065,7 @@ msgstr "ইভেন্ট খুঁজুন..."
 msgid "Search for MasjidOS in Gutenberg to insert any of the 19 Free + 9 Pro blocks with live ServerSideRender preview and sidebar controls."
 msgstr "Gutenberg-এ MasjidOS লিখে খুঁজে ১৯টি ফ্রি + ৯টি প্রো ব্লক লাইভ প্রিভিউ ও সাইডবার কন্ট্রোলসহ বসান।"
 
-#: admin/assets/js/block-editor.js:949 public/class-itmms-public.php:822 public/class-itmms-public.php:835 public/trait-itmms-public-blocks.php:222
+#: admin/assets/js/block-editor.js:949 public/class-itmms-public.php:828 public/class-itmms-public.php:841 public/trait-itmms-public-blocks.php:222
 msgid "Search Khutbah Archive"
 msgstr "খুতবা আর্কাইভে খুঁজুন"
 
@@ -7153,7 +7153,7 @@ msgstr "নিরাপত্তা পরীক্ষা ব্যর্থ হ
 msgid "See if the hall is free without a phone call"
 msgstr "হল খালি কি না, ফোন না করেই জানা যায়"
 
-#: includes/class-itmms-templates.php:976
+#: includes/class-itmms-templates.php:977
 msgid "See MasjidOS Pro"
 msgstr "MasjidOS Pro দেখুন"
 
@@ -7855,7 +7855,7 @@ msgstr "মৃদু"
 msgid "Sorted by priority and start date"
 msgstr "অগ্রাধিকার ও শুরুর তারিখ অনুযায়ী সাজানো"
 
-#: admin/assets/js/block-data.js:704 admin/assets/js/modules/dashboard.js:513 admin/assets/js/modules/settings.js:915 includes/class-itmms-duas-azkar.php:26 includes/class-itmms-duas-library.php:260 includes/class-itmms-duas-library.php:330 includes/class-itmms-education.php:460 public/class-itmms-public.php:1094 public/trait-itmms-public-helpers.php:155 public/trait-itmms-public-helpers.php:326 public/trait-itmms-public-helpers.php:426
+#: admin/assets/js/block-data.js:704 admin/assets/js/modules/dashboard.js:513 admin/assets/js/modules/settings.js:915 includes/class-itmms-duas-azkar.php:26 includes/class-itmms-duas-library.php:260 includes/class-itmms-duas-library.php:330 includes/class-itmms-education.php:460 public/class-itmms-public.php:1100 public/trait-itmms-public-helpers.php:155 public/trait-itmms-public-helpers.php:326 public/trait-itmms-public-helpers.php:426
 msgid "Source"
 msgstr "উৎস"
 
@@ -8276,7 +8276,7 @@ msgstr "এই প্রিভিউর মেয়াদ শেষ। টে�
 msgid "This week"
 msgstr "এই সপ্তাহ"
 
-#: admin/assets/js/block-editor.js:868 admin/assets/js/modules/docs.js:342 admin/assets/js/modules/docs.js:921 admin/assets/js/modules/features.js:167 includes/class-itmms-templates.php:474 public/class-itmms-public.php:734 public/class-itmms-public.php:746 public/trait-itmms-public-blocks.php:199
+#: admin/assets/js/block-editor.js:868 admin/assets/js/modules/docs.js:342 admin/assets/js/modules/docs.js:921 admin/assets/js/modules/features.js:167 includes/class-itmms-templates.php:474 public/class-itmms-public.php:740 public/class-itmms-public.php:752 public/trait-itmms-public-blocks.php:199
 msgid "This Week's Khatib"
 msgstr "এই সপ্তাহের খতিব"
 
@@ -8649,7 +8649,7 @@ msgstr "নামহীন খতিব"
 msgid "Upcoming"
 msgstr "আসন্ন"
 
-#: admin/assets/js/block-editor.js:605 admin/assets/js/modules/docs.js:872 includes/class-itmms-templates.php:473 includes/elementor/widgets/class-itmms-elementor-events.php:28 includes/elementor/widgets/class-itmms-elementor-events.php:68 includes/elementor/widgets/class-itmms-elementor-events.php:69 public/class-itmms-public.php:539 public/class-itmms-public.php:565 public/trait-itmms-public-blocks.php:138
+#: admin/assets/js/block-editor.js:605 admin/assets/js/modules/docs.js:872 includes/class-itmms-templates.php:473 includes/elementor/widgets/class-itmms-elementor-events.php:28 includes/elementor/widgets/class-itmms-elementor-events.php:68 includes/elementor/widgets/class-itmms-elementor-events.php:69 public/class-itmms-public.php:544 public/class-itmms-public.php:570 public/trait-itmms-public-blocks.php:138
 msgid "Upcoming Events"
 msgstr "আসন্ন ইভেন্ট"
 
@@ -8657,7 +8657,7 @@ msgstr "আসন্ন ইভেন্ট"
 msgid "Upcoming Islamic days"
 msgstr "আসন্ন ইসলামি দিবস"
 
-#: admin/assets/js/block-editor.js:904 admin/assets/js/modules/docs.js:346 admin/assets/js/modules/docs.js:925 admin/assets/js/modules/features.js:180 includes/elementor/widgets/class-itmms-elementor-minbar.php:74 public/class-itmms-public.php:768 public/class-itmms-public.php:781 public/trait-itmms-public-blocks.php:210
+#: admin/assets/js/block-editor.js:904 admin/assets/js/modules/docs.js:346 admin/assets/js/modules/docs.js:925 admin/assets/js/modules/features.js:180 includes/elementor/widgets/class-itmms-elementor-minbar.php:74 public/class-itmms-public.php:774 public/class-itmms-public.php:787 public/trait-itmms-public-blocks.php:210
 msgid "Upcoming Khutbahs"
 msgstr "আসন্ন খুতবাসমূহ"
 

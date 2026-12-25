@@ -769,6 +769,9 @@
 		var params = featState[ featId ] || {};
 		var queryString = f.restQuery ? f.restQuery( params ) : '';
 		var restBase = ( data.restUrl || '' ).replace( /\/$/, '' );
+		if ( restBase.indexOf( '?' ) !== -1 ) {
+			queryString = queryString.replace( '?', '&' );
+		}
 		var endpoint = restBase + '/' + f.restEndpoint + queryString;
 
 		fetch( endpoint, {

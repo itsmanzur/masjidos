@@ -3,7 +3,7 @@ Contributors: itsmanzur, readscope
 Tags: prayer times, mosque, islamic calendar, duas, quran
 Requires at least: 6.2
 Tested up to: 7.2
-Stable tag: 1.7.1
+Stable tag: 1.8.0
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -57,7 +57,7 @@ The plugin is also translation-ready (`.pot` included) for community contributio
 * Hanafi or standard Asr; per-prayer minute adjustments to match your printed board
 * Iqamah (Jamaat) times, Qibla direction, Hijri date with moon-sighting offset
 * Monthly timetable with navigation, print-friendly view, and compact designs
-* Shortcodes and Gutenberg **Prayer Times** block
+* Shortcodes and Gutenberg **Prayer Times** block, including the **Prayer Tiles** design with a countdown to the next jamaat
 
 **Use case:** Publish `[masjidos_prayer_times]` on the homepage and `[masjidos_monthly_prayer_times]` on a dedicated timetable page. Adjust +2 minutes on Maghrib if your committee board differs.
 
@@ -93,6 +93,16 @@ The plugin is also translation-ready (`.pot` included) for community contributio
 * List articles on any page with `[masjidos_articles]`
 
 **Use case:** Publish a Bangla article in Articles → Add New, then show `[masjidos_articles language="bn"]` on an Education page.
+
+= 🎨 Ready-Made Pages for Gutenberg and Elementor =
+
+* **Template library** — press the Templates button in the block editor or Elementor, choose a design, color and language (Bangla, English or Arabic), and insert it
+* Free designs: Noor, Mahalla, Jumuah & Khutbah, and a Prayer Times section
+* Designs are added as normal blocks or Elementor widgets, so every text, picture and color stays editable
+* **Styles** for every MasjidOS block and widget: colors, font, size, spacing, border, shadow and visibility
+* Edit Iqamah times, Jumuah, notices, events and khutbahs right next to the widget that shows them
+
+**Use case:** Create a page, press Templates, insert Noor, and replace the text with your masjid's own.
 
 = ⚙️ Administration That Feels Friendly =
 
@@ -254,6 +264,23 @@ Public widgets display only what an administrator has explicitly configured: pra
 
 == Changelog ==
 
+= 1.8.0 =
+* **Template library** — a Templates button in the block editor and in Elementor opens ready-made designs with a color choice, a design language (Bangla, English or Arabic) and a live preview. Free designs: Noor, Mahalla, Jumuah & Khutbah, and a Prayer Times section.
+* **Edit masjid information on the page** — change Iqamah times, Jumuah, notices, events, khutbahs and the khatib schedule beside the block or Elementor widget. Your own duas and articles can be edited this way in the block editor.
+* **Styles for every block and widget** — colors, font, size, spacing, width, border, shadow and visibility, with a button that copies the style to the other MasjidOS blocks on the page.
+* **New designs** — Prayer Tiles for prayer times, with a countdown to the next jamaat, and Cards for notices.
+* **MasjidOS Full Width page template** for block themes and classic themes such as Astra.
+* **Pro features page** — shows what MasjidOS Pro adds. It appears only while Pro is not active.
+* **Fix:** the brand color skipped several widgets and left fixed greens.
+* **Fix:** the notice count showed 0 in Bangla and Arabic.
+* **Fix:** empty Iqamah boxes appeared beside sunrise and Ishraq.
+* **Fix:** dua and Ask the Imam categories with Bangla or Arabic names could not be shown or filtered correctly.
+* **Fix:** dates and times in widgets now follow the widget's language.
+* **Fix:** MasjidOS screens could open blank at the top when the WordPress menu was taller than the browser window.
+* **Fix:** month navigation and widget previews now work on sites with plain permalinks.
+* **Privacy:** the Ask the Imam widget now uses the fonts bundled with the plugin instead of Google Fonts.
+* Updated Bangla and Arabic translations.
+
 = 1.7.1 =
 * **Fix:** the public prayer times REST API (`/prayer-times/today` and `/date`) returned the text "Array" for the Hijri date instead of the date details.
 * Tested with WordPress 7.2.
@@ -327,6 +354,9 @@ Public widgets display only what an administrator has explicitly configured: pra
 * Features page with live shortcode previews and Docs with shortcode generators.
 
 == Upgrade Notice ==
+
+= 1.8.0 =
+Adds ready-made page designs, on-page editing and style options for Gutenberg and Elementor. If you use MasjidOS Pro, update it to 1.1.0 as well.
 
 = 1.7.1 =
 Fixes the Hijri date in the public prayer times API. Tested with WordPress 7.2.

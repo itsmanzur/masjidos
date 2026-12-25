@@ -56,6 +56,12 @@ body.itmms-ui-rtl {
 		visibility 0.32s step-end;
 }
 
+/* WordPress lets a menu taller than the screen take up space in the page,
+   which would push the MasjidOS screen below the hidden menu. */
+.itmms-fullscreen:not(.itmms-wp-menu-open) #adminmenuwrap {
+	position: fixed !important;
+}
+
 .itmms-fullscreen #wpcontent,
 .itmms-fullscreen #wpfooter {
 	margin-left: 0 !important;

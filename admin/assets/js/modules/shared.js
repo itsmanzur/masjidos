@@ -147,6 +147,10 @@
 
 	function api( path, options ) {
 		options = options || {};
+		// With plain permalinks the REST address already has a query string.
+		if ( data.restUrl.indexOf( '?' ) !== -1 ) {
+			path = path.replace( '?', '&' );
+		}
 		options.headers = options.headers || {};
 		options.headers['X-WP-Nonce'] = data.nonce;
 		options.headers.Accept = options.csv ? 'text/csv' : 'application/json';
