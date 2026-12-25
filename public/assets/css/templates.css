@@ -36,6 +36,30 @@
 }
 
 /*
+ * The full width page in classic themes. Many of them open a narrow container
+ * in header.php; every box around the page that does not also hold the site
+ * header is widened, along with the space themes give to #primary.
+ */
+div:has(.itmms-page-full-width):not(:has(:is(header, [role="banner"]):not(.itmms-page-full-width *))) {
+	max-width: none !important;
+	margin-inline: 0 !important;
+	padding-inline: 0 !important;
+}
+
+.itmms-page-full-width {
+	float: none !important;
+	flex: 1 0 100%;
+	grid-column: 1 / -1;
+	box-sizing: border-box;
+	width: 100% !important;
+	min-width: 0;
+	max-width: none !important;
+	margin: 0 !important;
+	padding: 0 !important;
+	border: 0 !important;
+}
+
+/*
  * Themes without a theme.json get an extra box inside every group. The rules
  * of the designs also reach through it, and these keep it out of the layout.
  */
@@ -59,7 +83,8 @@
 }
 
 /* A theme's own heading colour would be hard to read on a coloured section */
-.itmms-tpl:is(.has-text-color, .wp-block-cover) .wp-block-heading:not(.has-text-color) {
+.itmms-tpl:is(.has-text-color, .wp-block-cover) .wp-block-heading:not(.has-text-color),
+.itmms-tpl .has-text-color .wp-block-heading:not(.has-text-color) {
 	color: inherit;
 }
 

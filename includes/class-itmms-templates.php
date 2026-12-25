@@ -846,6 +846,7 @@ final class ITMMS_Templates {
 	 */
 	public static function load_page_template( $template ) {
 		if ( ! wp_is_block_theme() && is_page() && self::PAGE_TEMPLATE === get_page_template_slug( get_queried_object_id() ) ) {
+			self::enqueue_style();
 			return ITMMS_PLUGIN_DIR . 'public/templates/page-full-width.php';
 		}
 		return $template;

@@ -38,6 +38,11 @@
 }
 
 /* Hero with a drawing behind the text */
+.e-con:is(.itmms-tpl-hero, .itmms-tpl-arch, .itmms-tpl-street, .mos-pro-d-split) {
+	--overflow: hidden;
+	overflow: hidden;
+}
+
 .e-con.itmms-tpl-hero > .e-con-inner > :not(.itmms-tpl-hero__art),
 .e-con.itmms-tpl-arch > .e-con-inner > :not(.itmms-tpl-arch__art) {
 	position: relative;
@@ -145,4 +150,21 @@ body:not(.elementor-editor-active) .e-con:is(.itmms-tpl-auto, .itmms-tpl-panel, 
 	.itmms-tpl-menu .itmms-tpl-chips .elementor-widget-button {
 		flex: none;
 	}
+}
+
+/*
+ * Elementor's own full width template also sits in the narrow container some
+ * classic themes open in header.php; see the full width page in templates.css.
+ */
+.elementor-template-full-width div:has([data-elementor-type="wp-page"] .itmms-tpl):not(:has(:is(header, [role="banner"]):not([data-elementor-type="wp-page"] *))) {
+	max-width: none !important;
+	margin-inline: 0 !important;
+	padding-inline: 0 !important;
+}
+
+.elementor-template-full-width [data-elementor-type="wp-page"]:has(.itmms-tpl) {
+	flex: 1 0 100%;
+	grid-column: 1 / -1;
+	width: 100%;
+	min-width: 0;
 }
